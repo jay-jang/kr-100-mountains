@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T18:51:45.309Z",
+  "generated_at": "2026-12-05T18:41:49.074Z",
   "generator": "scripts/collect-reviews.mjs",
   "what_this_is": "공개된 산행기·후기·공지에서 확인된 현장 정보를 항목별로 정리한 요약입니다. 원문 후기를 그대로 옮긴 것이 아니며, 항목마다 출처 URL을 달아 두었습니다.",
   "method": "서로 독립적인 두 조사가 같은 질문에 각자 답한 뒤, 모인 주장 목록을 두 조사 모두에게 다시 돌려 웹 근거로 확인·반박·판단불가를 판정합니다. 반박이 하나라도 나온 항목은 싣지 않고, 확인 2표는 교차검증(verified), 1표는 단일확인(single)으로 표시합니다. 출처 URL이 없는 항목은 애초에 저장하지 않습니다.",
@@ -16,8 +16,8 @@
   ],
   "stats": {
     "mountains": 149,
-    "notes": 1129,
-    "verified": 8
+    "notes": 1122,
+    "verified": 0
   },
   "mountains": [
     {
@@ -20208,37 +20208,20 @@
     {
       "id": "yeoninsan-gapyeong",
       "name": "연인산(가평)",
-      "collected_at": "2026-11-14",
+      "collected_at": "2026-12-05",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
           "route": "용추계곡-연인산 정상 코스",
-          "topic": "난이도",
-          "text": "용추계곡 초입 트레킹길은 완만하고 평탄하지만, 계곡 끝에서 연인산 정상(1,068m)까지 연결하는 등산로는 거리가 길어 왕복 시 많은 시간이 소요된다.",
-          "sentiment": "caution",
-          "as_of": "2022-07",
-          "sources": [
-            "https://koreahike.com/yeoninsan-hiking-guide",
-            "https://www.gijn.kr/news/articleView.html?idxno=412747"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "백둔리-소망능선-연인산 정상",
           "topic": "위험구간",
-          "text": "2024년 3월 게시된 후기에서는 등산로 시작 지점부터 눈이 얼어 미끄러웠고, 출발과 동시에 아이젠을 착용했다고 기록했다.",
+          "text": "경기도는 2026년 6월 안전 안내에서 전년도 수해로 용추계곡 지형이 달라져 수중 위험 요소가 많다고 경고했다.",
           "sentiment": "caution",
-          "as_of": "2024-03",
+          "as_of": "2026-06",
           "sources": [
-            "https://dahyesanta.tistory.com/12"
+            "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=70488",
+            "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=70488"
           ],
           "verify": {
             "level": "single",
@@ -20250,14 +20233,13 @@
         {
           "scope": "route",
           "route": "용추계곡-연인산 정상 코스",
-          "topic": "조망·볼거리",
-          "text": "용추계곡은 산행기와 경기도 소개에서 계곡 경관이 좋은 구간으로 함께 언급된다. 상류 명품계곡길에는 징검다리 11개와 출렁다리가 있다.",
-          "sentiment": "good",
-          "as_of": "2026-08",
+          "topic": "통제·예약",
+          "text": "경기도는 용추계곡 내 캠핑·차박·취사를 불법행위 단속 대상으로 명시했다.",
+          "sentiment": "caution",
+          "as_of": "2026-06",
           "sources": [
-            "https://www.gg.go.kr/contents/contents.do?ciIdx=987451&menuId=1534356",
-            "https://gnews.gg.go.kr/news/news_detail.do?SchMonth=&SchYear=&number=202608121323562759C049&page=1&s_code=C401",
-            "https://zznz.co.kr/archives/15580"
+            "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=70488",
+            "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=70488"
           ],
           "verify": {
             "level": "single",
@@ -20269,13 +20251,48 @@
         {
           "scope": "route",
           "route": "백둔리-소망능선-연인산 정상",
-          "topic": "조망·볼거리",
-          "text": "소망능선은 초중반 숲길 구간에서는 조망이 없으나 정상 부근에 다다르면 시야가 트여 명지산, 화악산, 북한산 등 시원한 산그리메 풍경을 조망할 수 있다.",
-          "sentiment": "good",
-          "as_of": "2025-10",
+          "topic": "계절·시기",
+          "text": "2026년 1월 24일 산행에서는 소망능선 초입부터 눈이 많이 쌓여 있어 아이젠을 착용하고 올랐다고 기록했다.",
+          "sentiment": "caution",
+          "as_of": "2026-01",
           "sources": [
-            "https://www.ytn.co.kr/_ln/0126_202011051305222146",
-            "https://kai36.tistory.com/560"
+            "https://maya627.tistory.com/469"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상은 사방으로 트이는 조망이 좋다는 평가가 반복되며, 2026년 1월 후기에서는 북동쪽 명지산과 화악산이 선명하게 보였다고 기록했다.",
+          "sentiment": "good",
+          "as_of": "2026-01",
+          "sources": [
+            "https://maya627.tistory.com/469",
+            "https://opennote46.tistory.com/595"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "용추계곡-연인산 정상 코스",
+          "topic": "통제·예약",
+          "text": "경기도는 수해로 이용이 중지됐던 용추계곡 소릿길·명품계곡길 탐방로 전 구간을 2026년 9월 11일 재개통했다고 밝혔다.",
+          "sentiment": "neutral",
+          "as_of": "2026-09",
+          "sources": [
+            "https://gnews.gg.go.kr/news/news_detail.do?SchMonth=&SchYear=&number=202609150914104897C049&page=1&s_code=C401",
+            "https://gnews.gg.go.kr/news/news_detail.do?number=202609150914104897C049&s_code=C049"
           ],
           "verify": {
             "level": "single",
@@ -20288,28 +20305,11 @@
           "scope": "route",
           "route": "백둔리-소망능선-연인산 정상",
           "topic": "난이도",
-          "text": "소망능선은 초입 잣나무숲부터 경사가 가파르며, 동굴을 지난 뒤 능선 갈림길까지도 급경사가 계속된다는 산행 기록이 있다.",
+          "text": "2025년 12월 산행 후기에서는 최단·쉬운 코스로 알려진 소망능선도 편도 3.1km에서 고도를 약 700m 높여야 하며, 초입 이후 정상 약 600m 전까지 오르막이 이어져 만만하지 않았다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2021-07",
+          "as_of": "2025-12",
           "sources": [
-            "https://zznz.co.kr/archives/15580"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용추계곡-연인산 정상 코스",
-          "topic": "난이도",
-          "text": "승안리 탐방안내소·용추계곡주차장에서 정상까지는 10km가 넘는 접근 구간과 정상 방향 약 2km의 가파른 연인능선이 부담으로 지적된다.",
-          "sentiment": "neutral",
-          "as_of": "2021-07",
-          "sources": [
-            "https://zznz.co.kr/archives/15580"
+            "https://opennote46.tistory.com/595"
           ],
           "verify": {
             "level": "single",
@@ -20322,28 +20322,11 @@
           "scope": "route",
           "route": "백둔리-소망능선-연인산 정상",
           "topic": "주차·교통",
-          "text": "백둔리 제2주차장과 제1주차장 사이 약 1.5km 도로는 폭이 좁아, 산행기에서는 버스는 아래쪽 제2주차장에 주차하고 승용차는 위쪽 제1주차장을 이용한다고 설명한다.",
+          "text": "2025년 12월 31일 평일 방문 후기에서는 백둔리 연인산 제1주차장에 차량이 4대뿐이었다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2021-07",
+          "as_of": "2025-12",
           "sources": [
-            "https://zznz.co.kr/archives/15580"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "백둔리-소망능선-연인산 정상",
-          "topic": "혼잡",
-          "text": "2024년 3월 게시된 소망능선 산행 후기에는 주말 낮 12시쯤 백둔리 주차장에 도착했을 때 차량이 꽤 많았다고 기록되어 있다.",
-          "sentiment": "neutral",
-          "as_of": "2024-03",
-          "sources": [
-            "https://dahyesanta.tistory.com/12"
+            "https://opennote46.tistory.com/595"
           ],
           "verify": {
             "level": "single",
@@ -20356,11 +20339,11 @@
           "scope": "route",
           "route": "백둔리-소망능선-연인산 정상",
           "topic": "편의시설",
-          "text": "백둔리 주차장 쪽 등산로 입구에 공중화장실이 있으며, 방문 후기는 화장실이 깔끔했다고 설명한다.",
+          "text": "2025년 12월 후기에서 백둔리 연인산 제1주차장에 깨끗하고 따뜻한 화장실이 있다고 확인했다.",
           "sentiment": "neutral",
-          "as_of": "2024-03",
+          "as_of": "2025-12",
           "sources": [
-            "https://dahyesanta.tistory.com/12"
+            "https://opennote46.tistory.com/595"
           ],
           "verify": {
             "level": "single",
@@ -20374,7 +20357,7 @@
     {
       "id": "yongbongsan-hongseong",
       "name": "용봉산(홍성)",
-      "collected_at": "2026-11-14",
+      "collected_at": "2026-12-05",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -20382,28 +20365,11 @@
           "scope": "route",
           "route": "용봉초등학교-정상-노적봉-악귀봉-병풍바위-구룡대",
           "topic": "위험구간",
-          "text": "최고봉에서 노적봉으로 이동하는 길에는 경사가 심한 내리막과 바위 오르막이 이어진다.",
+          "text": "노적봉과 정상 사이에는 경사진 암반과 돌계단을 지나 철제 난간을 붙잡고 오르는 구간이 현장 기사에 기록돼 있다.",
           "sentiment": "caution",
-          "as_of": "2024-06",
+          "as_of": "2023-03",
           "sources": [
-            "https://wonhaeng.tistory.com/526"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용봉초등학교-정상-노적봉-악귀봉-병풍바위-구룡대",
-          "topic": "위험구간",
-          "text": "악귀봉 정상석은 계단을 더 올라간 바위 절벽 끝에 있어 정상석 주변에서 발디딤과 추락에 주의해야 한다.",
-          "sentiment": "caution",
-          "as_of": "2024-06",
-          "sources": [
-            "https://wonhaeng.tistory.com/526"
+            "https://cc.newdaily.co.kr/site/data/html/2023/03/27/2023032700151.html"
           ],
           "verify": {
             "level": "single",
@@ -20416,66 +20382,12 @@
           "scope": "route",
           "route": "용봉초등학교-정상-노적봉-악귀봉-병풍바위-구룡대",
           "topic": "조망·볼거리",
-          "text": "노적봉에서 악귀봉으로 가는 길의 바위틈에서 옆으로 자라는 소나무는 2024년과 2026년 산행 후기에서 모두 주요 볼거리로 소개된다.",
+          "text": "악귀봉 주변의 물개바위·삽살개바위·두꺼비바위는 한국관광공사 여행기사와 현장 산행 기사에서 반복해서 소개하는 볼거리다.",
           "sentiment": "good",
-          "as_of": "2026-02",
+          "as_of": "2024-01",
           "sources": [
-            "https://ckc12190.tistory.com/621",
-            "https://wonhaeng.tistory.com/526"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "통제·예약",
-          "text": "홍성군은 용봉산 자연휴양림 조례 전면 개정을 통해 용봉산 입장료를 전면 무료화로 전환하였다.",
-          "sentiment": "neutral",
-          "as_of": "2024-08",
-          "sources": [
-            "https://www.ccnnews.co.kr/news/articleView.html?idxno=344052",
-            "https://www.dtnews24.com/news/articleView.html?idxno=776893"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용봉초교-용봉산 정상 코스",
-          "topic": "주차·교통",
-          "text": "들머리인 용봉초등학교 옆 옛 매표소 부근 공터에 주차가 가능하며, 포장도로를 따라 석불사 갈림길과 미륵불 방면으로 산행을 시작한다.",
-          "sentiment": "neutral",
-          "as_of": "2025-04",
-          "sources": [
-            "https://baweson-jincheon.tistory.com/m/174",
-            "https://baweson-jincheon.tistory.com/174"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용봉초교-용봉산 정상 코스",
-          "topic": "조망·볼거리",
-          "text": "용봉초등학교에서 투석봉으로 이어지는 첫 번째 넓은 조망 바위에 오르면 내포신도시와 백월산, 오서산 일대 풍경이 시원하게 조망된다.",
-          "sentiment": "good",
-          "as_of": "2025-04",
-          "sources": [
-            "https://baweson-jincheon.tistory.com/m/174",
-            "https://baweson-jincheon.tistory.com/174"
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8ea2f9a9-ec57-444f-a507-f5435b247421",
+            "https://cc.newdaily.co.kr/site/data/html/2023/03/27/2023032700151.html"
           ],
           "verify": {
             "level": "single",
@@ -20488,12 +20400,12 @@
           "scope": "route",
           "route": "용봉사-병풍바위 코스",
           "topic": "조망·볼거리",
-          "text": "병풍처럼 깎아지른 수직 절벽인 병풍바위와 용바위 일대에 서면 홍성 내포신도시와 주변 산그리메가 파노라마로 펼쳐진다.",
+          "text": "용봉사에서 올려다보는 병풍바위가 인상적인 경관으로 반복 소개되며, 한국관광공사 기사는 대웅전 계단 아래에서 지붕 너머로 보는 장면을 특히 좋게 평가했다.",
           "sentiment": "good",
-          "as_of": "2024-08",
+          "as_of": "2024-01",
           "sources": [
-            "https://ouo3405.tistory.com/998?category=594391",
-            "https://baweson-jincheon.tistory.com/111"
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8ea2f9a9-ec57-444f-a507-f5435b247421",
+            "https://cc.newdaily.co.kr/site/data/html/2023/03/27/2023032700151.html"
           ],
           "verify": {
             "level": "single",
@@ -20505,12 +20417,80 @@
         {
           "scope": "route",
           "route": "용봉초교-용봉산 정상 코스",
-          "topic": "주차·교통",
-          "text": "2026년 2월 산행기는 용봉초등학교 주차장을 출발점으로 이용했으며, 위치를 충남 홍성군 홍북읍 상하리 435-1로 기록했다.",
+          "topic": "난이도",
+          "text": "2026년 10월 25일 후기에서는 난이도를 '쉬움'으로 표시했지만, 용봉초등학교에서 올라가는 길은 오르막이 계속돼 실제로는 쉽지 않았다고 적었다.",
           "sentiment": "neutral",
-          "as_of": "2026-02",
+          "as_of": "2026-10",
           "sources": [
-            "https://ckc12190.tistory.com/621"
+            "https://ohiking.today/story/view/13016"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "주차·교통",
+          "text": "2023년 3월 현장 기사에서는 주말 용봉산 공용주차장이 단체 등산객 버스와 개인 승용차로 가득 찼다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2023-03",
+          "sources": [
+            "https://cc.newdaily.co.kr/site/data/html/2023/03/27/2023032700151.html"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "용봉초등학교-정상-노적봉-악귀봉-병풍바위-구룡대",
+          "topic": "혼잡",
+          "text": "2023년 3월 현장 기사에서는 악귀봉으로 오르는 바위틈 철제 계단이 한 사람씩 지나갈 정도로 좁아 병목이 발생했다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2023-03",
+          "sources": [
+            "https://cc.newdaily.co.kr/site/data/html/2023/03/27/2023032700151.html"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "편의시설",
+          "text": "2021년 12월 산행 후기에서는 용봉산자연휴양림에 입장하기 전 주차장 화장실을 이용할 수 있다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2021-12",
+          "sources": [
+            "https://jinnia.tistory.com/681"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "2023년 3월 27일 현장 기사에서는 용봉산 산비탈에 진달래가 만발한 모습을 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2023-03",
+          "sources": [
+            "https://cc.newdaily.co.kr/site/data/html/2023/03/27/2023032700151.html"
           ],
           "verify": {
             "level": "single",
@@ -20524,37 +20504,18 @@
     {
       "id": "yonghwasan",
       "name": "용화산",
-      "collected_at": "2026-11-14",
+      "collected_at": "2026-12-05",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
           "route": "큰고개 최단코스",
-          "topic": "위험구간",
-          "text": "2024년 5월 산행 후기에는 정상으로 오르는 길에 밧줄을 잡는 구간과 낭떠러지가 있는 지점이 기록되어 있다.",
-          "sentiment": "caution",
-          "as_of": "2024-05",
-          "sources": [
-            "https://kimgyuchun.tistory.com/343",
-            "https://ssinsaimdang.tistory.com/54"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "큰고개 최단코스",
-          "topic": "통제·예약",
-          "text": "2024년 2월에는 눈 때문에 큰고개 주차장 진입도로가 통제되어, 방문자가 통제 지점부터 주차장까지 약 1.07km를 걸어 접근했다.",
+          "topic": "주차·교통",
+          "text": "2024년 2월 산행에서는 눈 때문에 큰고개 주차장까지 차량으로 접근하지 못해 약 1km 아래에 주차하고, 경사진 눈길 차도를 걸어 올라갔다고 기록했다.",
           "sentiment": "caution",
           "as_of": "2024-02",
           "sources": [
-            "https://martionkwak.tistory.com/27",
             "https://martionkwak.tistory.com/27?category=1102727"
           ],
           "verify": {
@@ -20568,11 +20529,63 @@
           "scope": "route",
           "route": "큰고개 최단코스",
           "topic": "위험구간",
-          "text": "큰고개에서 정상을 향해 오르는 초반에 거대한 수직 암벽인 하늘벽이 나타나며, 쇠줄과 바위에 박힌 ㄷ자형 발판을 딛고 신중하게 올라야 한다.",
+          "text": "큰고개에서 정상으로 오르는 길에는 금속 발디딤쇠·계단·난간을 이용하는 급한 오르막이 이어진다고 겨울 산행 후기에 기록돼 있다.",
           "sentiment": "caution",
-          "as_of": "2022-10",
+          "as_of": "2024-02",
           "sources": [
-            "https://koreahike.com/%EC%9A%A9%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4"
+            "https://martionkwak.tistory.com/27?category=1102727"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "큰고개 최단코스",
+          "topic": "조망·볼거리",
+          "text": "큰고개와 정상 사이 능선의 큰 바위와 펼쳐지는 산줄기 조망이 좋다는 평가가 반복된다. 2026년 4월 후기에서는 출발 약 20~25분 뒤 능선에 올라서면서 시야가 크게 열린다고 기록했다.",
+          "sentiment": "good",
+          "as_of": "2026-04",
+          "sources": [
+            "https://sanongil.tistory.com/entry/%EC%9A%A9%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0-%ED%9B%84%EA%B8%B0-%EC%A7%A7%EC%9D%80-%EC%82%B0%ED%96%89%EC%9D%B4%EC%A7%80%EB%A7%8C-%EC%A0%88%EA%B2%BD%EC%9D%84-%EB%A7%8C%EB%82%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%ED%99%94%EC%B2%9C-%EB%AA%85%EC%82%B0",
+            "https://msk3031801.tistory.com/3008591"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "큰고개 최단코스",
+          "topic": "난이도",
+          "text": "2025년 5월 25일 후기에서는 정상까지 약 1km라는 설명만 보고 쉽게 생각했지만 초입부터 경사진 암릉을 올라 힘들었다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2025-05",
+          "sources": [
+            "https://msk3031801.tistory.com/3008591"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "큰고개 최단코스",
+          "topic": "주차·교통",
+          "text": "2025년 5월 산행 후기에서는 큰고개 주차장의 주차 가능 규모를 약 10대로 관찰했다.",
+          "sentiment": "neutral",
+          "as_of": "2025-05",
+          "sources": [
+            "https://msk3031801.tistory.com/3008591"
           ],
           "verify": {
             "level": "single",
@@ -20585,63 +20598,11 @@
           "scope": "route",
           "route": "큰고개 최단코스",
           "topic": "편의시설",
-          "text": "큰고개 주차장 들머리에 화장실이 설치되어 있으나 재래식 간이 화장실로 관리가 미흡하여 미리 다른 곳에서 화장실을 이용하고 오는 것이 권장된다.",
-          "sentiment": "caution",
-          "as_of": "2022-06",
-          "sources": [
-            "https://security-song.tistory.com/156"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "858봉 암릉 코스",
-          "topic": "난이도",
-          "text": "용화산 정상에서 득남바위를 거쳐 858봉으로 이어지는 능선 구간은 거친 급경사 암릉과 로프 구간이 연속으로 나타나는 상급 난이도 구간이다.",
-          "sentiment": "caution",
-          "as_of": "2022-10",
-          "sources": [
-            "https://koreahike.com/%EC%9A%A9%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "큰고개 최단코스",
-          "topic": "난이도",
-          "text": "2024년 2월 산행 기록에서 큰고개 주차장부터 정상까지는 약 1.13km였지만, 이동 구간의 약 70%가 오르막이고 철제 발판·계단·난간이 반복된다고 설명한다.",
+          "text": "2026년 4월 8일 방문 후기에서는 큰고개 주차장 옆에 수세식이 아닌 재래식 화장실이 있다고 확인했다.",
           "sentiment": "neutral",
-          "as_of": "2024-02",
+          "as_of": "2026-04",
           "sources": [
-            "https://martionkwak.tistory.com/27",
-            "https://martionkwak.tistory.com/27?category=1102727"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "조망·볼거리",
-          "text": "용화산 정상 표지석 주변은 나무에 둘러싸여 조망이 가려져 있으나, 만장봉과 능선 암릉 지점에서는 파로호와 춘천호 등 호반 풍경이 막힘없이 펼쳐진다.",
-          "sentiment": "good",
-          "as_of": "2022-10",
-          "sources": [
-            "https://koreahike.com/%EC%9A%A9%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4"
+            "https://sanongil.tistory.com/entry/%EC%9A%A9%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0-%ED%9B%84%EA%B8%B0-%EC%A7%A7%EC%9D%80-%EC%82%B0%ED%96%89%EC%9D%B4%EC%A7%80%EB%A7%8C-%EC%A0%88%EA%B2%BD%EC%9D%84-%EB%A7%8C%EB%82%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%ED%99%94%EC%B2%9C-%EB%AA%85%EC%82%B0"
           ],
           "verify": {
             "level": "single",
@@ -20655,7 +20616,7 @@
     {
       "id": "yongmunsan",
       "name": "용문산",
-      "collected_at": "2026-11-14",
+      "collected_at": "2026-12-05",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -20663,100 +20624,11 @@
           "scope": "route",
           "route": "용문사-마당바위-가섭봉 코스",
           "topic": "위험구간",
-          "text": "마당바위를 지나 상원사 방향 길과 만나는 삼거리까지는 경사가 더욱 가팔라지고 거친 너덜길이 이어진다는 산행 기록이 있다.",
+          "text": "마당바위 위 계곡길이 끝나는 지점 이후에는 경사가 심해지고, 안전줄에 의지하거나 두 손과 발을 함께 써서 바위를 올라야 하는 구간이 기록돼 있다.",
           "sentiment": "caution",
           "as_of": "2024-11",
           "sources": [
-            "https://hj030303.tistory.com/87?category=995528",
-            "https://khcbohome.tistory.com/11807473"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용문사-마당바위-가섭봉 코스",
-          "topic": "난이도",
-          "text": "용문사에서 마당바위를 지나 정상 가섭봉까지 완만하게 숨을 고를 구간이 거의 없이 가파른 오르막과 거친 돌밭 너덜길이 끊임없이 이어진다.",
-          "sentiment": "caution",
-          "as_of": "2022-06",
-          "sources": [
-            "https://www.namu.moe/w/%EC%9A%A9%EB%AC%B8%EC%82%B0/%EC%BD%94%EC%8A%A4",
-            "https://k-trekking.tistory.com/entry/%EC%9A%95-%EB%82%98%EC%98%A4%EB%8A%94-%EC%9A%A9%EB%AC%B8%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-feat-%EB%8B%A4%EC%8B%9C%EB%8A%94-%EB%A7%88%EC%A3%BC%EC%B9%98%EC%A7%80-%EB%A7%90%EC%9E%90"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용문산-마당바위-용문봉 원점회귀",
-          "topic": "위험구간",
-          "text": "용문봉 구간은 안전 로프나 계단 등 편의 시설이 전혀 설치되어 있지 않은 자연 그대로의 험준한 암봉이므로 안전사고에 각별한 주의가 필요하다.",
-          "sentiment": "caution",
-          "as_of": "2019-04",
-          "sources": [
-            "https://www.namu.moe/w/%EC%9A%A9%EB%AC%B8%EC%82%B0/%EC%BD%94%EC%8A%A4",
-            "https://chosh1953.tistory.com/591"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "상원사-장군봉-가섭봉 코스",
-          "topic": "위험구간",
-          "text": "장군봉에서 상원사로 내려간 방문자는 이 구간이 마당바위에서 가섭봉으로 오르는 길보다 더 거칠고 험했으며, 하산 속도를 내기 어려웠다고 기록했다.",
-          "sentiment": "caution",
-          "as_of": "2024-11",
-          "sources": [
-            "https://khcbohome.tistory.com/11807473"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "상원사-장군봉-가섭봉 코스",
-          "topic": "난이도",
-          "text": "상원사 들머리에서 장군봉으로 오르는 구간은 초반부터 경사가 매우 가파르게 치고 올라가며, 바위길이 이어져 상당한 체력을 요한다.",
-          "sentiment": "caution",
-          "as_of": "2020-09",
-          "sources": [
-            "https://cerat1.tistory.com/21"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "용문사-마당바위-가섭봉 코스",
-          "topic": "편의시설",
-          "text": "마당바위 위쪽에서 상원사 방향 길과 만나는 삼거리에는 쉬어 갈 수 있는 평상이 놓여 있었다.",
-          "sentiment": "neutral",
-          "as_of": "2024-11",
-          "sources": [
-            "https://byounghwanjin.tistory.com/13383625",
-            "https://khcbohome.tistory.com/11807473"
+            "https://wonhaeng.tistory.com/355215"
           ],
           "verify": {
             "level": "single",
@@ -20769,12 +20641,11 @@
           "scope": "mountain",
           "route": null,
           "topic": "통제·예약",
-          "text": "2023년 5월부터 문화재보호법 개정에 따라 용문산 관광단지 및 용문사의 문화재관람료(입장료)가 전면 폐지되어 무료 입장이 가능하다.",
-          "sentiment": "neutral",
-          "as_of": "2023-05",
+          "text": "2024년 11월 정상 접근 후기에서는 정상부 군 관련 건물과 시설의 사진 촬영이 금지된 곳이라고 기록했다.",
+          "sentiment": "caution",
+          "as_of": "2024-11",
           "sources": [
-            "https://mobile.newsis.com/view_amp.html?ar_id=NISX20230504_0002290954",
-            "https://www.ypsori.com/news/articleView.html?idxno=32806"
+            "https://wonhaeng.tistory.com/355215"
           ],
           "verify": {
             "level": "single",
@@ -20786,12 +20657,13 @@
         {
           "scope": "route",
           "route": "용문사-마당바위-가섭봉 코스",
-          "topic": "계절·시기",
-          "text": "2024년 11월 4일 산행에서는 용문사 은행나무의 노란 단풍이 절정인 모습이 관찰되었다.",
-          "sentiment": "neutral",
-          "as_of": "2024-11",
+          "topic": "조망·볼거리",
+          "text": "용문사 경내 은행나무와 주변 계곡의 가을 단풍은 산행 후기와 경기관광공사 여행기에서 반복해서 좋게 소개되는 볼거리다.",
+          "sentiment": "good",
+          "as_of": null,
           "sources": [
-            "https://khcbohome.tistory.com/11807473"
+            "https://ggtour.or.kr/recommend-travel/story/b96c738a-e69d-4370-8500-ac5590da067f",
+            "https://wonhaeng.tistory.com/355215"
           ],
           "verify": {
             "level": "single",
@@ -20802,13 +20674,81 @@
         },
         {
           "scope": "route",
-          "route": "상원사-장군봉-가섭봉 코스",
-          "topic": "혼잡",
-          "text": "상원사 기점 능선길은 용문사 코스에 비해 등산객이 적어 한적하지만, 주말 가섭봉 정상석 부근에는 인증 사진을 찍으려는 인파로 대기 줄이 늘어선다.",
+          "route": "용문사-마당바위-가섭봉 코스",
+          "topic": "난이도",
+          "text": "2024년 11월 10일 후기에서는 용문사~마당바위 약 1.5km를 '보통', 마당바위~가섭봉 약 1.5km를 '어려움'으로 구분해 정상 쪽에서 난도가 크게 높아진다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2020-09",
+          "as_of": "2024-11",
           "sources": [
-            "https://cerat1.tistory.com/21"
+            "https://wonhaeng.tistory.com/355215"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2024년 11월 10일 12시 42분 정상 도착 후기에서는 좁은 정상석 주변에 인증사진 대기자가 있었고, 바로 아래 데크도 등산객들로 붐볐다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2024-11",
+          "sources": [
+            "https://wonhaeng.tistory.com/355215"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "용문사-마당바위-가섭봉 코스",
+          "topic": "주차·교통",
+          "text": "2024년 11월 10일 후기에서는 용문산관광지 주차장에 오전 8시 55분 도착했을 때 이미 차량이 많았다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2024-11",
+          "sources": [
+            "https://wonhaeng.tistory.com/355215"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "용문사-마당바위-가섭봉 코스",
+          "topic": "주차·교통",
+          "text": "2024년 11월 산행 후기에서는 용문산관광지 주차요금 3,000원을 출차할 때 정산했다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2024-11",
+          "sources": [
+            "https://wonhaeng.tistory.com/355215"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "용문사-마당바위-가섭봉 코스",
+          "topic": "편의시설",
+          "text": "2024년 11월 산행 후기에서 용문산관광지 주차장에 화장실이 있는 것을 확인했다.",
+          "sentiment": "neutral",
+          "as_of": "2024-11",
+          "sources": [
+            "https://wonhaeng.tistory.com/355215"
           ],
           "verify": {
             "level": "single",
@@ -20822,149 +20762,43 @@
     {
       "id": "yumyeongsan",
       "name": "유명산",
-      "collected_at": "2026-11-14",
-      "checked_by": 2,
-      "verified": 8,
+      "collected_at": "2026-12-05",
+      "checked_by": 1,
+      "verified": 0,
       "notes": [
         {
           "scope": "mountain",
           "route": null,
-          "topic": "혼잡",
-          "text": "블랙야크 100대 명산 인증지로 찾는 이가 많아 주말 및 공휴일 피크 시간대에는 유명산 정상석 주변이 단체 등산객들로 매우 붐비며 사진 촬영 대기줄이 형성된다.",
-          "sentiment": "caution",
-          "as_of": "2025-08",
-          "sources": [
-            "https://taeaav.tistory.com/760",
-            "https://maxcamp.tistory.com/168",
-            "https://5ckorea.tistory.com/118"
-          ],
-          "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "유명계곡-정상 원점회귀",
-          "topic": "위험구간",
-          "text": "박쥐소에서 용소로 이어지는 계곡 탐방로는 오버행 절벽 바위 밑을 지나는 낙석 주의 구간과 미끄러운 바윗길이 이어지며, 계곡로 1.5km 지점 부근은 휴대전화 통화 및 데이터 통신이 끊기는 음영 구역이다.",
-          "sentiment": "caution",
-          "as_of": "2025-08",
-          "sources": [
-            "https://maxcamp.tistory.com/168",
-            "http://san.chosun.com/news/articleView.html?idxno=14574"
-          ],
-          "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "농다치고개-소구니산-유명산 정상",
-          "topic": "주차·교통",
-          "text": "농다치고개 들머리는 37번 국도변에 위치해 버스 등 대중교통 배차가 매우 드물고 접근이 불편하며, 고갯마루 공터와 갓길의 주차 가능 대수도 극히 제한적이다.",
-          "sentiment": "caution",
-          "as_of": "2021-01",
-          "sources": [
-            "https://fil-mountain-haroo.tistory.com/46",
-            "http://san.chosun.com/news/articleView.html?idxno=14574"
-          ],
-          "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
           "topic": "통제·예약",
-          "text": "국립유명산자연휴양림 공식 홈페이지는 휴무일을 매주 화요일로 안내한다.",
+          "text": "유명산자연휴양림의 일일 개장시간은 09:00~18:00으로 안내된다.",
           "sentiment": "caution",
           "as_of": null,
           "sources": [
+            "https://foresttrip.go.kr/indvz/main.do?hmpgId=0101",
             "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0101"
           ],
           "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "입구지계곡-대부산 연계 코스",
-          "topic": "조망·볼거리",
-          "text": "대부산 정상(743m)에서 유명산으로 이어지는 능선부에는 수만 평 규모의 억새밭과 패러글라이딩 활공장이 조성되어 있어 용문산 주봉과 백운봉, 남한강 일대가 시원하게 파노라마로 조망된다.",
-          "sentiment": "good",
-          "as_of": "2021-06",
-          "sources": [
-            "https://v.daum.net/v/20131031152016227",
-            "http://san.chosun.com/news/articleView.html?idxno=14574",
-            "https://khk9228.tistory.com/12885018"
-          ],
-          "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "농다치고개-소구니산-유명산 정상",
-          "topic": "난이도",
-          "text": "2021년 7월 산행기에서는 농다치고개 출발 직후부터 선어치고개 합류점까지 오르막이 이어져 여러 차례 쉬었다고 기록했다. 해당 구간은 휴식을 포함해 09:54부터 10:54까지 1시간이 걸렸다.",
-          "sentiment": "neutral",
-          "as_of": "2021-07",
-          "sources": [
-            "https://w55ri5.tistory.com/1584"
-          ],
-          "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
             "found_by": 1
           }
         },
         {
           "scope": "mountain",
           "route": null,
-          "topic": "혼잡",
-          "text": "2021년 7월 17일 토요일 11:42에 유명산 정상에 도착한 산행자는 사람이 많아 한쪽에서 기다린 뒤 정상석 인증사진을 촬영했다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2021-07",
+          "topic": "계절·시기",
+          "text": "휴양림 자생식물원과 산림복합체험센터는 2026년 12월 1일부터 2027년 3월 31일까지 동절기 운영을 중단한다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
           "sources": [
-            "https://w55ri5.tistory.com/1584"
+            "https://foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000051&hmpgId=0101&menuId=005001&twbbsId=278771",
+            "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000051&hmpgId=0101&menuId=005001&twbbsId=278771"
           ],
           "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "조망·볼거리",
-          "text": "2021년 7월 산행기에는 유명산 정상 전망데크에서 용문산·백운봉 방향 능선과 남한강을 바라본 기록이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2021-07",
-          "sources": [
-            "https://w55ri5.tistory.com/1584"
-          ],
-          "verify": {
-            "level": "verified",
-            "confirmed": 2,
-            "checked_by": 2,
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
             "found_by": 1
           }
         },
@@ -20972,53 +20806,35 @@
           "scope": "route",
           "route": "유명계곡-정상 원점회귀",
           "topic": "위험구간",
-          "text": "2025년 8월 산행기에서는 계곡 합수지점부터 하산하는 바위길이 매우 미끄러웠다고 기록했다. 스틱 끝이 바위틈에 깊이 빠지는 경우도 있어 주의가 필요한 구간으로 언급했다.",
+          "text": "최근 비로 수량이 늘어난 유명계곡을 내려온 산행기에서는 계곡 물보라 때문에 하산 중 미끄럼을 주의해야 한다고 기록했다.",
           "sentiment": "caution",
-          "as_of": "2025-08",
+          "as_of": "2024-07",
           "sources": [
-            "https://zzmz1.tistory.com/70",
-            "https://zzmz1.tistory.com/70?category=1241316"
+            "https://yyh911.tistory.com/701"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 2,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "유명계곡-정상 원점회귀",
-          "topic": "통제·예약",
-          "text": "2025년 8월 1일 산행기에서는 유명계곡 하산 중 만나는 용소에 수영금지 안내가 있었다고 기록했다.",
-          "sentiment": "caution",
-          "as_of": "2025-08",
-          "sources": [
-            "https://zzmz1.tistory.com/70",
-            "https://zzmz1.tistory.com/70?category=1241316"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 2,
+            "checked_by": 1,
             "found_by": 1
           }
         },
         {
           "scope": "mountain",
           "route": null,
-          "topic": "주차·교통",
-          "text": "국립유명산자연휴양림의 공식 일일 개장(입장) 시간은 오전 9시부터 오후 6시까지로, 매표소 개문 전인 이른 아침에는 차량 진입이 불가해 9시 이전 산행객은 입구 인근 상가나 사설 주차장, 마을 공터를 이용해야 한다.",
-          "sentiment": "caution",
-          "as_of": "2025-08",
+          "topic": "조망·볼거리",
+          "text": "정상에서 바라보는 용문산 산세는 한국관광공사 안내와 실제 산행기에서 반복해서 소개되는 조망이다.",
+          "sentiment": "good",
+          "as_of": "2026-08",
           "sources": [
-            "https://maxcamp.tistory.com/168",
-            "https://www.foresttrip.go.kr/pot/rm/ug/selectFcltUseGdncView.do?hmpgId=0101&menuId=004002008&ruleId=208"
+            "https://gapyeong.ai.kr/view.php?id=69",
+            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=600883ea-14cb-4c18-8d9f-9e18800754b1",
+            "https://tthegun.tistory.com/1017?category=1300331"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 2,
+            "checked_by": 1,
             "found_by": 1
           }
         },
@@ -21026,17 +20842,17 @@
           "scope": "mountain",
           "route": null,
           "topic": "편의시설",
-          "text": "2025년 8월 산행기에는 출발 전 유명산자연휴양림 제2매표소 쪽 식당에서 생수를 구입한 기록이 있다.",
+          "text": "2026년 12월 1일~2027년 3월 31일 동절기 시설 폐쇄 기간에는 관리사무실 또는 대형주차장 위생복합시설의 화장실을 이용하도록 안내한다.",
           "sentiment": "neutral",
-          "as_of": "2025-08",
+          "as_of": "2026-11",
           "sources": [
-            "https://zzmz1.tistory.com/70",
-            "https://zzmz1.tistory.com/70?category=1241316"
+            "https://foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000051&hmpgId=0101&menuId=005001&twbbsId=278771",
+            "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000051&hmpgId=0101&menuId=005001&twbbsId=278771"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 2,
+            "checked_by": 1,
             "found_by": 1
           }
         },
@@ -21044,34 +20860,84 @@
           "scope": "route",
           "route": "유명계곡-정상 원점회귀",
           "topic": "난이도",
-          "text": "휴양림 매표소에서 북릉을 타고 정상에 오르는 약 2km 오르막길은 완만하고 부드러운 흙길 위주이나, 정상에서 유명계곡으로 하산하는 약 4km 구간은 돌길과 너덜지대가 길게 이어져 발목 피로도가 훨씬 높다.",
+          "text": "정상에서 계곡 합수지점으로 내려가는 약 1.6km 구간은 산행기에서 예상보다 가파른 길로 평가됐다.",
           "sentiment": "neutral",
-          "as_of": "2025-08",
+          "as_of": "2024-07",
           "sources": [
-            "http://san.chosun.com/news/articleView.html?idxno=14574",
-            "https://maxcamp.tistory.com/168"
+            "https://yyh911.tistory.com/701"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 2,
+            "checked_by": 1,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "농다치고개-소구니산-유명산 정상",
-          "topic": "주차·교통",
-          "text": "2026년 2월 21일 산행기에는 아신역에서 농다치고개까지 택시를 이용했고 요금은 15,500원이었다고 기록돼 있다.",
+          "topic": "난이도",
+          "text": "농다치고개에서는 출발 직후 가파른 계단을 오르며, 소구니산까지 급경사 오르막이 반복된다는 산행 기록이 있다.",
           "sentiment": "neutral",
-          "as_of": "2026-02",
+          "as_of": "2019-10",
           "sources": [
-            "https://kyc7088.tistory.com/11326499"
+            "https://kdk4876.tistory.com/18172454"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 2,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "입구지계곡-대부산 연계 코스",
+          "topic": "난이도",
+          "text": "유명산 정상에서 활공장과 임도를 거쳐 대부산으로 향하는 구간은 완만한 길 뒤 대부산 정상 직전에 짧은 급경사 오르막이 나타난다.",
+          "sentiment": "neutral",
+          "as_of": "2025-05",
+          "sources": [
+            "https://mouner.tistory.com/3168"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2026년 8월 8일 오전 9시 9분에 출발한 산행기에는 자연휴양림 주차장에 차량이 가득했다고 기록돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-08",
+          "sources": [
+            "https://tthegun.tistory.com/1017?category=1300331"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "주차·교통",
+          "text": "2025년 5월 산행기에는 청량리역에서 유명산 입구 가일리까지 8005번 시내버스로 1시간 18분이 걸렸다고 기록돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2025-05",
+          "sources": [
+            "https://mouner.tistory.com/3168"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
             "found_by": 1
           }
         }
