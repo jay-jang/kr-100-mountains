@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T18:50:19.558Z",
+  "generated_at": "2026-12-10T18:59:03.260Z",
   "generator": "scripts/collect-reviews.mjs",
   "what_this_is": "공개된 산행기·후기·공지에서 확인된 현장 정보를 항목별로 정리한 요약입니다. 원문 후기를 그대로 옮긴 것이 아니며, 항목마다 출처 URL을 달아 두었습니다.",
   "method": "서로 독립적인 두 조사가 같은 질문에 각자 답한 뒤, 모인 주장 목록을 두 조사 모두에게 다시 돌려 웹 근거로 확인·반박·판단불가를 판정합니다. 반박이 하나라도 나온 항목은 싣지 않고, 확인 2표는 교차검증(verified), 1표는 단일확인(single)으로 표시합니다. 출처 URL이 없는 항목은 애초에 저장하지 않습니다.",
@@ -2263,20 +2263,36 @@
     {
       "id": "cheonggyesan-seoul",
       "name": "청계산(서울)",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "원터골입구-매봉-망경대 우회로-이수봉-옛골",
-          "topic": "통제·예약",
-          "text": "망경대 정상부는 군부대가 있어 출입이 금지돼 있다. 혈읍재에서 이수봉 방향으로 진행할 때는 망경대를 우회하는 길을 이용한다.",
+          "route": "원터골-매봉 코스",
+          "topic": "위험구간",
+          "text": "2022년 10월 후기에서는 매봉에서 원터골 입구로 바로 하산할 때 16번 이정표 이후 가파른 계단이 길게 이어져 무릎 부담이 컸다고 기록했다.",
           "sentiment": "caution",
-          "as_of": "2026-09",
+          "as_of": "2022-10",
           "sources": [
-            "https://mouner.tistory.com/m/3137",
-            "https://hyeon-gyu.tistory.com/12384985"
+            "https://nadragon.tistory.com/143"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "원터골입구-매봉-망경대 우회로-이수봉-옛골",
+          "topic": "위험구간",
+          "text": "2024년 12월 25일 후기에서는 망경대 군부대 철망 아래에서 혈읍재로 이어지는 우회 구간에 눈이 녹지 않고 얼어붙은 곳이 많았다고 기록했다.",
+          "sentiment": "caution",
+          "as_of": "2024-12",
+          "sources": [
+            "https://jiyun0373.tistory.com/934"
           ],
           "verify": {
             "level": "single",
@@ -2289,13 +2305,12 @@
           "scope": "route",
           "route": "원터골-매봉 코스",
           "topic": "조망·볼거리",
-          "text": "매봉 정상보다 직전에 지나는 매바위의 조망이 좋다는 평가가 여러 산행기에 나온다.",
+          "text": "매봉 직전의 매바위는 정상보다 전망이 인상적이라는 평가가 여러 산행 후기에서 반복된다.",
           "sentiment": "good",
           "as_of": "2026-08",
           "sources": [
-            "https://byeo.tistory.com/entry/2-%EC%B2%AD%EA%B3%84%EC%82%B0-%EB%A7%A4%EB%B4%89-11%EC%9B%94",
             "https://opennote46.tistory.com/792",
-            "https://readwritelearn.tistory.com/407"
+            "https://nadragon.tistory.com/143"
           ],
           "verify": {
             "level": "single",
@@ -2308,11 +2323,10 @@
           "scope": "route",
           "route": "원터골-매봉 코스",
           "topic": "난이도",
-          "text": "원터골에서 매봉으로 바로 오르는 길은 꾸준한 오르막이며, 헬기장까지가 특히 힘든 구간으로 기록돼 있다.",
+          "text": "2026년 8월 산행 후기에서는 원터골 입구 첫 갈림길의 왼쪽 매봉 직행로가 짧지만 오르막이 심하고, 헬기장까지 꾸준한 오르막이 이어졌다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2026-08",
           "sources": [
-            "https://pyongyangnaengmyeon.tistory.com/37",
             "https://opennote46.tistory.com/792"
           ],
           "verify": {
@@ -2326,12 +2340,11 @@
           "scope": "route",
           "route": "원터골-매봉 코스",
           "topic": "혼잡",
-          "text": "매봉 정상에서 기념사진을 찍으려면 대기줄을 서야 한다는 후기가 있다.",
+          "text": "2022년 10월 중순 산행 후기에는 매봉 정상석 앞에 인증사진을 찍으려는 줄이 길게 늘어서 있었다고 기록되어 있다.",
           "sentiment": "neutral",
-          "as_of": "2022-04",
+          "as_of": "2022-10",
           "sources": [
-            "https://byeo.tistory.com/entry/2-%EC%B2%AD%EA%B3%84%EC%82%B0-%EB%A7%A4%EB%B4%89-11%EC%9B%94",
-            "https://goodtravel.tistory.com/197"
+            "https://nadragon.tistory.com/143"
           ],
           "verify": {
             "level": "single",
@@ -2344,12 +2357,11 @@
           "scope": "route",
           "route": "원터골-매봉 코스",
           "topic": "주차·교통",
-          "text": "신분당선 청계산입구역 2번 출구에서 원터골 입구까지는 도보 약 10분으로 안내돼 있다.",
+          "text": "서초구 교통 안내는 신분당선 청계산입구역 2번 출구에서 원터골까지 도보 7분으로 안내한다.",
           "sentiment": "neutral",
-          "as_of": "2026-09",
+          "as_of": "2025-01",
           "sources": [
-            "https://pyongyangnaengmyeon.tistory.com/37",
-            "https://hyeon-gyu.tistory.com/12384985"
+            "https://www.seocho.go.kr/site/seocho/04/10405010704002015072403.jsp"
           ],
           "verify": {
             "level": "single",
@@ -2359,31 +2371,14 @@
           }
         },
         {
-          "scope": "route",
-          "route": "원터골-매봉 코스",
-          "topic": "주차·교통",
-          "text": "원터골 접근에 이용하는 청계산근린광장 공영주차장은 원지동 361-1에 있으며, 서초구 안내 요금은 5분당 100원이다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://www.seocho.go.kr/html/HowToLiveInSeocho/01.html"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "원터골-매봉 코스",
+          "scope": "mountain",
+          "route": null,
           "topic": "편의시설",
-          "text": "청계산근린광장 공영주차장 옆에 산행 전에 이용할 수 있는 화장실이 있다.",
+          "text": "서초구 공원시설 안내에는 천개사 입구와 주차장에 고정식 화장실이 있다고 명시되어 있다.",
           "sentiment": "neutral",
-          "as_of": "2023-12",
+          "as_of": "2026-02",
           "sources": [
-            "https://readwritelearn.tistory.com/407"
+            "https://www.seocho.go.kr/site/seocho/04/10405010701002015072403.jsp"
           ],
           "verify": {
             "level": "single",
@@ -2397,19 +2392,20 @@
     {
       "id": "cheonghwasan-sangju",
       "name": "청화산(상주)",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "청화산-조항산 종주",
+          "route": "청화산-시루봉-쌍룡계곡 코스",
           "topic": "위험구간",
-          "text": "갓바위재를 지나 조항산으로 오르는 구간부터 암릉이 시작돼 안전에 주의해야 한다는 산행 기록이 있다.",
+          "text": "2026년 8월 답사 기사에서는 도석재 이후 806봉을 돌아가는 구간의 길이 묻혀, 취재팀이 왼쪽 능선으로 올라가 등산로를 다시 찾아야 했다고 기록했다.",
           "sentiment": "caution",
-          "as_of": "2022-05",
+          "as_of": "2026-08",
           "sources": [
-            "https://noumajiji.tistory.com/1322?category=557696"
+            "https://www.kookje.co.kr/mobile/view.asp?gbn=v&key=20260806.22012000459",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20260806.22012000459&kid=2200"
           ],
           "verify": {
             "level": "single",
@@ -2420,13 +2416,14 @@
         },
         {
           "scope": "route",
-          "route": "청화산-조항산 종주",
+          "route": "청화산-시루봉-쌍룡계곡 코스",
           "topic": "위험구간",
-          "text": "청화산 아래 시루봉·조항산 갈림길에서 조항산은 좌측이고, 직진은 시루봉 방향이다. 이를 놓쳐 왕복 1.1km를 더 걸었다는 산행 기록이 있다.",
+          "text": "2019년 10월 후기에서는 시루봉 정상에서 밧줄을 잡고 내려왔으며, 아래에서 올려다본 바위 구간이 거의 수직으로 보였다고 기록했다.",
           "sentiment": "caution",
-          "as_of": "2022-05",
+          "as_of": "2019-10",
           "sources": [
-            "https://noumajiji.tistory.com/1322?category=557696"
+            "https://patten40.tistory.com/1489",
+            "https://patten40.tistory.com/m/1489"
           ],
           "verify": {
             "level": "single",
@@ -2436,10 +2433,10 @@
           }
         },
         {
-          "scope": "route",
-          "route": "늘재-청화산 정상 원점회귀",
+          "scope": "mountain",
+          "route": null,
           "topic": "통제·예약",
-          "text": "한국관광공사는 늘재 방면의 입산통제 구간과 기간이 해마다 달라 방문 전에 전화로 확인하도록 안내한다.",
+          "text": "한국관광공사는 늘재 방면의 입산통제 구간과 기간이 해마다 다르므로 방문 전에 전화로 확인하도록 안내한다.",
           "sentiment": "caution",
           "as_of": null,
           "sources": [
@@ -2456,49 +2453,13 @@
           "scope": "route",
           "route": "늘재-청화산 정상 원점회귀",
           "topic": "조망·볼거리",
-          "text": "정국기원단과 늘재 오름길의 조망처에서 바라보는 속리산 주능선이 여러 산행기에서 좋은 조망으로 언급된다.",
+          "text": "정국기원단 부근은 속리산 주능선을 바라보며 쉬어가는 조망 지점으로 여러 산행기에서 좋게 언급된다.",
           "sentiment": "good",
           "as_of": "2025-07",
           "sources": [
-            "https://h9714876.tistory.com/1872",
+            "https://boxer1234.tistory.com/532",
             "https://esanjsan.co.kr/%EC%B2%AD%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EB%8A%98%EC%9E%AC-%EC%B6%9C%EB%B0%9C-100%EB%8C%80-%EB%AA%85%EC%82%B0-%EC%82%B0%ED%96%89%EA%B8%B0-7",
-            "https://dada9094.tistory.com/12529226"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "청화산-조항산 종주",
-          "topic": "주차·교통",
-          "text": "청화산농원휴게소에서 늘재 들머리까지는 도보 약 500m이며, 휴게소에 주차한 뒤 걸어 올라간 산행 기록이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2022-10",
-          "sources": [
-            "https://jek1443.tistory.com/285?category=1027835",
-            "https://jek1443.tistory.com/285"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "늘재-청화산 정상 원점회귀",
-          "topic": "편의시설",
-          "text": "늘재에서 약 500m 떨어진 청화산농원휴게소에 화장실이 있다는 이용 기록이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2022-10",
-          "sources": [
-            "https://jek1443.tistory.com/285?category=1027835",
-            "https://jek1443.tistory.com/285"
+            "https://patten40.tistory.com/m/1489"
           ],
           "verify": {
             "level": "single",
@@ -2511,11 +2472,62 @@
           "scope": "route",
           "route": "늘재-청화산 정상 원점회귀",
           "topic": "난이도",
-          "text": "늘재 왕복을 4.0km·3시간으로 기록한 산행기는 정국기원단~원적사 갈림길에서 밧줄을 잡고 바위를 오르는 구간을 힘들게 묘사한다.",
+          "text": "2025년 7월 산행기는 늘재에서 원적사 갈림길까지 밧줄을 잡는 오르막이 반복된다고 기록하며, 왕복 코스의 난이도를 힘든 편으로 평가했다.",
           "sentiment": "neutral",
           "as_of": "2025-07",
           "sources": [
             "https://esanjsan.co.kr/%EC%B2%AD%ED%99%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EB%8A%98%EC%9E%AC-%EC%B6%9C%EB%B0%9C-100%EB%8C%80-%EB%AA%85%EC%82%B0-%EC%82%B0%ED%96%89%EA%B8%B0-7"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "청화산-조항산 종주",
+          "topic": "난이도",
+          "text": "2018년 9월 16일 늘재~청화산~조항산~의상저수지~옥량교 13.2km 산행 기록에서는 거의 쉬지 않고도 6시간 5분이 걸렸으며, 암릉 때문에 빠르게 걷기 어려웠다고 평가했다.",
+          "sentiment": "neutral",
+          "as_of": "2018-09",
+          "sources": [
+            "https://jblee508.tistory.com/417"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "늘재-청화산 정상 원점회귀",
+          "topic": "주차·교통",
+          "text": "2026년 6월 16일 늘재 원점회귀 산행 기록에는 청화산농원휴게소에서 무료로 주차했다고 안내되어 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-06",
+          "sources": [
+            "https://www.ramblr.com/web/mymap/trip/1338808/10690853"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "늘재-청화산 정상 원점회귀",
+          "topic": "편의시설",
+          "text": "2024년 12월 19일 산행 후기에는 늘재 들머리에 화장실이 없다고 기록되어 있다.",
+          "sentiment": "neutral",
+          "as_of": "2024-12",
+          "sources": [
+            "https://www.ramblr.com/web/mymap/trip/972830/7916833"
           ],
           "verify": {
             "level": "single",
@@ -2529,32 +2541,15 @@
     {
       "id": "cheongryangsan",
       "name": "청량산",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
-          "scope": "route",
-          "route": "입석-청량사-장인봉 코스",
-          "topic": "위험구간",
-          "text": "뒷실고개에서 청량사로 내려오는 길은 내리막이 계속된다. 실제 후기는 다리에 힘이 풀릴 때 위험할 수 있어 조심해서 내려왔다고 기록한다.",
-          "sentiment": "caution",
-          "as_of": "2026-09",
-          "sources": [
-            "https://kkj12486.tistory.com/94"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
           "scope": "mountain",
           "route": null,
           "topic": "통제·예약",
-          "text": "공원은 2026년 11월 1일~2027년 5월 15일 경일봉 갈림길~경일봉~자소봉 등 6개 노선, 총 11.5km를 입산통제한다고 공지했다. 통제기간은 향후 계획에 따라 변경될 수 있다.",
+          "text": "봉화군의 2026년 10월 23일 공지는 2026년 11월 1일~2027년 5월 15일 경일봉 갈림길~경일봉~자소봉 1.8km 등 6개 노선, 총 11.5km를 입산통제 대상으로 지정했다.",
           "sentiment": "caution",
           "as_of": "2026-10",
           "sources": [
@@ -2570,12 +2565,30 @@
         {
           "scope": "route",
           "route": "입석-응진전-김생굴-자소봉-하늘다리-장인봉",
-          "topic": "통제·예약",
-          "text": "2025년 10월 5일 공식 공지는 낙석으로 훼손된 탐방로를 보수하기 위해 청량사(청량정사)~김생굴 연결 구간을 별도 해제 시까지 통제한다고 알렸다.",
+          "topic": "위험구간",
+          "text": "자소봉 바로 아래에는 사다리처럼 가파른 철계단이 있으며, 2025년 4월 산행자는 난간을 양손으로 잡고 올라갔다고 기록했다.",
           "sentiment": "caution",
-          "as_of": "2025-10",
+          "as_of": "2025-04",
           "sources": [
-            "https://www.bonghwa.go.kr/mt/board/post/view.do?bcIdx=100&idx=74062&mid=0601000000"
+            "https://hangamja.tistory.com/2210"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "입석-청량사-장인봉 코스",
+          "topic": "편의시설",
+          "text": "청량사 경내에는 해우소 표지가 달린 화장실이 있으며, 2026년 산행 후기와 탐방 기록에서 위치가 확인된다.",
+          "sentiment": "neutral",
+          "as_of": "2026-11",
+          "sources": [
+            "https://ke33.tistory.com/320",
+            "https://www.ramblr.com/web/mymap/trip/1347807/10930396"
           ],
           "verify": {
             "level": "single",
@@ -2588,12 +2601,29 @@
           "scope": "route",
           "route": "입석-청량사-장인봉 코스",
           "topic": "조망·볼거리",
-          "text": "하늘다리에서 바라보는 기암절벽과 겹겹이 이어진 능선 조망이 여러 산행기에서 볼거리로 다뤄진다.",
+          "text": "청량사와 뒤편의 병풍 같은 바위봉우리가 어우러진 풍경은 2025년과 2026년 산행 후기에서 공통으로 좋게 평가된다.",
           "sentiment": "good",
           "as_of": "2026-11",
           "sources": [
-            "https://ke33.tistory.com/320",
-            "https://maxcamp.tistory.com/281"
+            "https://hangamja.tistory.com/2210",
+            "https://ke33.tistory.com/320"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "입석-응진전-김생굴-자소봉-하늘다리-장인봉",
+          "topic": "난이도",
+          "text": "2025년 4월 후기에서는 자소봉 이후에도 오르내림이 여러 번 반복돼 이정표에 표시된 거리보다 체감거리가 길었다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2025-04",
+          "sources": [
+            "https://hangamja.tistory.com/2210"
           ],
           "verify": {
             "level": "single",
@@ -2606,11 +2636,11 @@
           "scope": "route",
           "route": "입석-청량사-장인봉 코스",
           "topic": "난이도",
-          "text": "청량사~하늘다리 약 1.3km는 오르막이 이어지며, 뒷실고개를 거치는 이 구간에서 자주 쉬어야 했다는 후기가 있다.",
+          "text": "2026년 8월 산행 기록에 따르면 하늘다리에서 장인봉으로 진행할 때 급한 내리막을 지난 뒤 다시 급경사 오르막이 이어진다.",
           "sentiment": "neutral",
-          "as_of": "2026-09",
+          "as_of": "2026-08",
           "sources": [
-            "https://kkj12486.tistory.com/94"
+            "https://www.ramblr.com/web/mymap/trip/1347807/10930396"
           ],
           "verify": {
             "level": "single",
@@ -2623,7 +2653,7 @@
           "scope": "route",
           "route": "입석-청량사-장인봉 코스",
           "topic": "편의시설",
-          "text": "입석 주차장 옆 등산 안내도 주변의 기와지붕 건물이 출발 지점 화장실이다.",
+          "text": "2026년 11월 게시된 산행기는 입석주차장 옆 등산 안내도 주변의 기와지붕 건물을 출발 전 이용할 수 있는 화장실로 안내한다.",
           "sentiment": "neutral",
           "as_of": "2026-11",
           "sources": [
@@ -2637,14 +2667,14 @@
           }
         },
         {
-          "scope": "route",
-          "route": "입석-청량사-장인봉 코스",
-          "topic": "편의시설",
-          "text": "청량사 경내에는 해우소 표지가 달린 화장실이 있다.",
+          "scope": "mountain",
+          "route": null,
+          "topic": "주차·교통",
+          "text": "봉화군이 게시한 2024년 10월 기준 시간표에서 봉화발 청량산행 버스는 06:20·08:35·13:30·17:40의 하루 4회로 안내된다.",
           "sentiment": "neutral",
-          "as_of": "2026-11",
+          "as_of": "2024-10",
           "sources": [
-            "https://ke33.tistory.com/320"
+            "https://www.bonghwa.go.kr/mt/contents.do?mid=0105000000"
           ],
           "verify": {
             "level": "single",
@@ -2658,15 +2688,15 @@
     {
       "id": "cheongwansan",
       "name": "천관산",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
-          "scope": "mountain",
-          "route": null,
+          "scope": "route",
+          "route": "탑산사-구룡봉-연대봉 코스",
           "topic": "계절·시기",
-          "text": "연대봉~환희대 능선은 그늘이 부족해 여름에 상당히 덥다는 후기가 있다.",
+          "text": "2026년 9월 산행 후기는 연대봉에서 환희대로 이어지는 능선에 그늘이 부족해 여름에는 상당히 더운 구간이라고 설명한다.",
           "sentiment": "caution",
           "as_of": "2026-09",
           "sources": [
@@ -2680,15 +2710,16 @@
           }
         },
         {
-          "scope": "mountain",
-          "route": null,
+          "scope": "route",
+          "route": "구룡봉 코스",
           "topic": "조망·볼거리",
-          "text": "연대봉~환희대의 억새 능선과 주변 기암 조망은 여러 산행기에서 주요 볼거리로 꼽힌다.",
+          "text": "환희대에서 구룡봉으로 이어지는 구간은 진죽봉의 기암능선 조망이 인상적이라는 평가가 여러 산행 후기에서 반복된다.",
           "sentiment": "good",
           "as_of": "2026-09",
           "sources": [
-            "https://maxcamp.tistory.com/352",
-            "https://kingcima.tistory.com/288"
+            "https://shwkdrns5353.tistory.com/1322",
+            "https://jungwa686.tistory.com/15973616",
+            "https://maxcamp.tistory.com/352"
           ],
           "verify": {
             "level": "single",
@@ -2701,11 +2732,11 @@
           "scope": "route",
           "route": "금강굴 코스",
           "topic": "난이도",
-          "text": "산행 후기는 양근암·금수굴 코스와 비교해 금강굴 코스가 조금 더 길고 어려운 편이라고 평가한다.",
+          "text": "2022년 9월 29일 후기는 장천재를 지난 금강굴 방향의 연속된 가파른 오르막이 사전에 읽었던 후기보다 힘들게 느껴졌다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2025-10",
+          "as_of": "2022-09",
           "sources": [
-            "https://kingcima.tistory.com/288"
+            "https://jungwa686.tistory.com/15973616"
           ],
           "verify": {
             "level": "single",
@@ -2718,7 +2749,7 @@
           "scope": "route",
           "route": "탑산사-구룡봉-연대봉 코스",
           "topic": "주차·교통",
-          "text": "2026년 9월 11일 탑산사 출발 산행 기록에서 탑산사 주차장 주차요금은 무료였다.",
+          "text": "2026년 9월 11일 산행 후기는 탑산사 주차장의 주차 가능 규모를 약 10~15대로 추산했다.",
           "sentiment": "neutral",
           "as_of": "2026-09",
           "sources": [
@@ -2734,8 +2765,25 @@
         {
           "scope": "route",
           "route": "탑산사-구룡봉-연대봉 코스",
+          "topic": "혼잡",
+          "text": "2026년 2월 28일 오전 9시에 산행을 시작한 후기에는 탑산사 주차장에 차들이 가득했다고 기록되어 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-02",
+          "sources": [
+            "https://ohiking.today/story/view/8397"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "탑산사-구룡봉-연대봉 코스",
           "topic": "편의시설",
-          "text": "탑산사 주차장에서 구룡봉 하산길 방향으로 약 30m 들어가면 화장실이 있다.",
+          "text": "2026년 9월 후기에서는 탑산사 주차장에서 구룡봉으로 향하는 쪽 약 30m 안쪽에 화장실이 있다고 안내했다.",
           "sentiment": "neutral",
           "as_of": "2026-09",
           "sources": [
@@ -2749,27 +2797,10 @@
           }
         },
         {
-          "scope": "route",
-          "route": "금강굴 코스",
-          "topic": "편의시설",
-          "text": "장천재를 지난 뒤 금수굴·금강굴로 갈라지는 2·3코스 갈림길 전에 화장실이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
-          "sources": [
-            "https://4000nom.tistory.com/1355"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
           "scope": "mountain",
           "route": null,
           "topic": "계절·시기",
-          "text": "한국관광공사의 일반 안내는 천관산 억새가 9월 중순에 피기 시작해 10월 중순에 절정을 이룬다고 설명한다.",
+          "text": "한국관광공사는 천관산 억새가 대체로 9월 중순에 피기 시작해 10월 중순에 장관을 이룬다고 안내한다.",
           "sentiment": "neutral",
           "as_of": null,
           "sources": [
@@ -2783,14 +2814,14 @@
           }
         },
         {
-          "scope": "mountain",
-          "route": null,
-          "topic": "계절·시기",
-          "text": "2026년 10월 18일 산행 기록에서는 환희대에 도착했을 때 억새꽃이 이미 진 상태였다고 전한다.",
+          "scope": "route",
+          "route": "탑산사-구룡봉-연대봉 코스",
+          "topic": "편의시설",
+          "text": "2026년 9월 후기에서는 연대봉~환희대 사이 억새 능선길 중간중간에 데크 쉼터가 있다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2026-10",
+          "as_of": "2026-09",
           "sources": [
-            "https://4000nom.tistory.com/1355"
+            "https://maxcamp.tistory.com/352"
           ],
           "verify": {
             "level": "single",
@@ -2804,16 +2835,103 @@
     {
       "id": "cheonhwangsan",
       "name": "천황산",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
+          "route": "얼음골 케이블카 코스",
+          "topic": "난이도",
+          "text": "2025년 1월 19일 산행 기록에서는 케이블카 상부승강장에서 10시 3분 출발해 샘물상회터를 거쳐 천황산 정상에 10시 50분 도착했다.",
+          "sentiment": "neutral",
+          "as_of": "2025-01",
+          "sources": [
+            "https://koreamountains.tistory.com/7885301?category=1276963",
+            "https://koreamountains.tistory.com/7885301"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "천황산 정상의 탁 트인 능선 조망이 여러 산행기에서 호평받으며, 2026년 6월 기록에는 간월산·신불산·영축산 능선을 바라본 풍경이 소개돼 있다.",
+          "sentiment": "good",
+          "as_of": "2026-06",
+          "sources": [
+            "https://duga.tistory.com/4705",
+            "https://koreamountains.tistory.com/7885301"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
           "route": "표충사 코스",
-          "topic": "위험구간",
-          "text": "2025년 2월 9일 산행기에는 한계암 부근 다리를 지나 표충사로 내려가는 금강동천 구간에 낙석 위험구간이 기록돼 있다.",
-          "sentiment": "caution",
+          "topic": "난이도",
+          "text": "한계암을 지난 뒤에는 정상 가까이까지 조망 없는 오르막이 이어진다고 산행기에 기록돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-06",
+          "sources": [
+            "https://duga.tistory.com/4705"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "표충사-천황산-천황재-재약산-표충사",
+          "topic": "난이도",
+          "text": "2026년 6월 3일 표충사에서 한계암·천황산·천황재·재약산·층층폭포를 거친 원점회귀 기록은 12.6km, 휴식과 폭포 구경을 포함해 6시간 30분이었다.",
+          "sentiment": "neutral",
+          "as_of": "2026-06",
+          "sources": [
+            "https://duga.tistory.com/4705"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2026년 6월 3일 산행기는 영남알프스 7봉 인증 방문객으로 천황산 정상이 붐볐다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-06",
+          "sources": [
+            "https://duga.tistory.com/4705"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "표충사 코스",
+          "topic": "주차·교통",
+          "text": "2025년 2월 9일 방문자는 표충사 주차장에서 주차비 4,000원을 지불했으며, 차량 크기에 따라 요금이 다르다고 덧붙였다.",
+          "sentiment": "neutral",
           "as_of": "2025-02",
           "sources": [
             "https://ddangddangei.tistory.com/473"
@@ -2828,121 +2946,12 @@
         {
           "scope": "route",
           "route": "표충사 코스",
-          "topic": "난이도",
-          "text": "2026년 10월 4일 산행기에서는 한계암을 지난 뒤 길고 가파른 오르막이 이어져 허벅지 부담이 큰 구간으로 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
-          "sources": [
-            "https://kingcima.tistory.com/343?category=1287403",
-            "https://kingcima.tistory.com/343"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "얼음골 케이블카 코스",
-          "topic": "혼잡",
-          "text": "2026년 10월 1일 방문 후기에서는 오후 1시 하산 당시 케이블카 주차장이 거의 만차에 가까웠다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
-          "sources": [
-            "https://givingdream.tistory.com/entry/BAC-%EB%AA%85%EC%82%B0-100-%EC%98%81%EB%82%A8%EC%95%8C%ED%94%84%EC%8A%A4-%EC%B2%9C%ED%99%A9%EC%82%B0-%EC%82%AC%EC%9E%90%EB%B4%89%C2%B7%EC%9E%AC%EC%95%BD%EC%82%B0-%EC%88%98%EB%AF%B8%EB%B4%89-%EC%97%B0%EA%B3%84%EC%82%B0%ED%96%89%EF%BD%9C%EC%96%BC%EC%9D%8C%EA%B3%A8%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4-%EC%9D%B4%EC%9A%A9-%ED%9B%84%EA%B8%B0%EC%99%80-%EA%B0%80%EC%9D%84-%EC%96%B5%EC%83%88-%EC%BD%94%EC%8A%A4",
-            "https://givingdream.tistory.com/39"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "얼음골 케이블카 코스",
-          "topic": "주차·교통",
-          "text": "2026년 10월 1일 방문자는 얼음골케이블카 주차장을 무료로 이용했다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
-          "sources": [
-            "https://givingdream.tistory.com/entry/BAC-%EB%AA%85%EC%82%B0-100-%EC%98%81%EB%82%A8%EC%95%8C%ED%94%84%EC%8A%A4-%EC%B2%9C%ED%99%A9%EC%82%B0-%EC%82%AC%EC%9E%90%EB%B4%89%C2%B7%EC%9E%AC%EC%95%BD%EC%82%B0-%EC%88%98%EB%AF%B8%EB%B4%89-%EC%97%B0%EA%B3%84%EC%82%B0%ED%96%89%EF%BD%9C%EC%96%BC%EC%9D%8C%EA%B3%A8%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4-%EC%9D%B4%EC%9A%A9-%ED%9B%84%EA%B8%B0%EC%99%80-%EA%B0%80%EC%9D%84-%EC%96%B5%EC%83%88-%EC%BD%94%EC%8A%A4",
-            "https://givingdream.tistory.com/39"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "얼음골 케이블카 코스",
           "topic": "편의시설",
-          "text": "2026년 10월 방문 후기에서 케이블카 하부승강장과 상부승강장 양쪽의 화장실을 확인했다.",
+          "text": "표충사 주차장에 화장실이 있는 것이 2025년 2월 산행기의 설명과 사진으로 확인된다.",
           "sentiment": "neutral",
-          "as_of": "2026-10",
+          "as_of": "2025-02",
           "sources": [
-            "https://givingdream.tistory.com/entry/BAC-%EB%AA%85%EC%82%B0-100-%EC%98%81%EB%82%A8%EC%95%8C%ED%94%84%EC%8A%A4-%EC%B2%9C%ED%99%A9%EC%82%B0-%EC%82%AC%EC%9E%90%EB%B4%89%C2%B7%EC%9E%AC%EC%95%BD%EC%82%B0-%EC%88%98%EB%AF%B8%EB%B4%89-%EC%97%B0%EA%B3%84%EC%82%B0%ED%96%89%EF%BD%9C%EC%96%BC%EC%9D%8C%EA%B3%A8%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4-%EC%9D%B4%EC%9A%A9-%ED%9B%84%EA%B8%B0%EC%99%80-%EA%B0%80%EC%9D%84-%EC%96%B5%EC%83%88-%EC%BD%94%EC%8A%A4",
-            "https://givingdream.tistory.com/39"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "표충사-천황산-천황재-재약산-표충사",
-          "topic": "조망·볼거리",
-          "text": "천황산과 재약산 사이 천황재의 억새밭은 한국관광공사 기사와 2026년 10월 산행기에서 공통으로 인상적인 볼거리로 소개된다.",
-          "sentiment": "good",
-          "as_of": "2026-10",
-          "sources": [
-            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=15b4dbde-d67d-4296-b8f7-20b7b8094dc4",
-            "https://kingcima.tistory.com/343"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "혼잡",
-          "text": "2026년 10월 4일 산행기에서는 표충사에서 올라가는 동안에는 사람이 많지 않았지만 천황산 정상에 도착하자 붐볐다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
-          "sources": [
-            "https://kingcima.tistory.com/343?category=1287403",
-            "https://kingcima.tistory.com/343"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "표충사-천황산-천황재-재약산-표충사",
-          "topic": "난이도",
-          "text": "2026년 10월 산행기에서는 재약산에서 사자평으로 내려가는 계단이 매우 길고 중간에 별도 쉼터가 없어 계단 위에서 쉬는 탐방객들이 있었다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
-          "sources": [
-            "https://kingcima.tistory.com/343?category=1287403",
-            "https://kingcima.tistory.com/343"
+            "https://ddangddangei.tistory.com/473"
           ],
           "verify": {
             "level": "single",
@@ -2956,19 +2965,18 @@
     {
       "id": "cheonjusan",
       "name": "천주산",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
           "route": "굴현고개-용지봉 코스",
-          "topic": "주차·교통",
-          "text": "굴현고개는 도로가 좁고 차량 통행이 많아 버스 정차와 산행 준비 시 교통사고 위험을 조심해야 하는 들머리로 기록돼 있다.",
+          "topic": "위험구간",
+          "text": "2023년 4월 2일 산행기는 들머리인 굴현고개 도로변에 정차하면 교통사고 위험이 있다고 주의를 준다.",
           "sentiment": "caution",
-          "as_of": "2024-03",
+          "as_of": "2023-04",
           "sources": [
-            "https://jblee508.tistory.com/1093",
             "https://4000nom.tistory.com/1205"
           ],
           "verify": {
@@ -2982,12 +2990,13 @@
           "scope": "route",
           "route": "굴현고개-용지봉 코스",
           "topic": "난이도",
-          "text": "굴현고개에서 천주봉까지의 초반 오르막은 2023년과 2024년 산행기 모두 급경사가 계속되는 힘든 구간으로 기록했다.",
+          "text": "굴현고개에서 천주봉으로 오르는 초반 구간은 매우 가파르다고 산행기와 지역신문이 공통으로 설명한다.",
           "sentiment": "neutral",
-          "as_of": "2024-03",
+          "as_of": "2025-07",
           "sources": [
-            "https://jblee508.tistory.com/1093",
-            "https://4000nom.tistory.com/1205"
+            "https://www.knnews.co.kr/news/articleView.php?gubun=local&idxno=1466315",
+            "https://4000nom.tistory.com/1205",
+            "https://www.knnews.co.kr/news/articleView.php?idxno=1466315"
           ],
           "verify": {
             "level": "single",
@@ -2997,10 +3006,28 @@
           }
         },
         {
-          "scope": "route",
-          "route": "달천계곡 원점회귀 코스",
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "2026년 4월 3일 산행기는 진달래가 95% 이상 개화했다고 기록했고, 4월 10일 산행기에서도 정상 부근의 만개한 진달래가 확인된다.",
+          "sentiment": "neutral",
+          "as_of": "2026-04",
+          "sources": [
+            "https://duga.tistory.com/4659",
+            "https://choews1019.tistory.com/15854770"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
           "topic": "조망·볼거리",
-          "text": "용지봉 정상 주변 진달래 군락은 2026년 4월 3일과 4월 10일 산행기에서 모두 꽃 풍경이 좋은 지점으로 소개됐다.",
+          "text": "용지봉 정상 부근과 능선의 진달래 군락은 서로 다른 산행기에서 주요 볼거리로 반복해서 호평받는다.",
           "sentiment": "good",
           "as_of": "2026-04",
           "sources": [
@@ -3016,13 +3043,14 @@
         },
         {
           "scope": "route",
-          "route": "굴현고개-용지봉 코스",
+          "route": "달천계곡 원점회귀 코스",
           "topic": "편의시설",
-          "text": "2024년 3월 30일 산행기 기준으로 굴현고개 들머리에는 화장실이 없고, 진행 중 만나는 만남의 광장에는 화장실이 있다.",
+          "text": "달천약수터는 달천공원 주차장에서 약 1,200m 올라간 지점에 있다고 지역신문이 안내한다.",
           "sentiment": "neutral",
-          "as_of": "2024-03",
+          "as_of": "2025-07",
           "sources": [
-            "https://jblee508.tistory.com/1093"
+            "https://www.knnews.co.kr/news/articleView.php?gubun=local&idxno=1466315",
+            "https://www.knnews.co.kr/news/articleView.php?idxno=1466315"
           ],
           "verify": {
             "level": "single",
@@ -3034,12 +3062,12 @@
         {
           "scope": "route",
           "route": "달천계곡 원점회귀 코스",
-          "topic": "편의시설",
-          "text": "2024년 3월 산행기에서 달천계곡 주차장의 공용화장실을 확인했다.",
+          "topic": "난이도",
+          "text": "만남의 광장에서 용지봉 진달래 군락지 방향으로 올라가는 구간은 급한 오르막으로 기록돼 있다.",
           "sentiment": "neutral",
-          "as_of": "2024-03",
+          "as_of": "2026-04",
           "sources": [
-            "https://jblee508.tistory.com/1093"
+            "https://duga.tistory.com/4659"
           ],
           "verify": {
             "level": "single",
@@ -3052,45 +3080,11 @@
           "scope": "route",
           "route": "달천계곡 원점회귀 코스",
           "topic": "주차·교통",
-          "text": "진달래가 만개했던 2026년 4월 3일 산행기에서는 달천계곡 주차장이 거의 만차였다고 기록했다.",
+          "text": "진달래가 만개했던 2026년 4월 3일 방문기에서는 달천계곡 주차장이 거의 만차였다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2026-04",
           "sources": [
             "https://duga.tistory.com/4659"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "계절·시기",
-          "text": "2026년 4월 3일 방문자는 천주산 진달래가 95% 이상 피었다고 기록했다. 해당 연도의 현장 관찰에 따른 개화 상태다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
-          "sources": [
-            "https://duga.tistory.com/4659"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "혼잡",
-          "text": "진달래가 만발했던 2023년 4월 2일 일요일 산행기에서는 탐방객이 많았으며, 오전 10시 15분경 만남의 광장도 붐볐다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2023-04",
-          "sources": [
-            "https://4000nom.tistory.com/1205"
           ],
           "verify": {
             "level": "single",
@@ -3104,19 +3098,20 @@
     {
       "id": "cheonmasan",
       "name": "천마산",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "천마산관리소-깔딱고개-뾰족봉-천마산 정상",
+          "route": "수진사 코스",
           "topic": "위험구간",
-          "text": "2023년 2월 2일 산행기에서는 뾰족봉 위의 눈이 얼어 빙판이 됐고, 이른 아침 바위와 등산로 모두 얼어 있었다고 기록했다.",
+          "text": "수진사 쪽은 꺽정바위 부근부터 바위 구간과 계단이 나타나며, 한국관광공사도 천마의집 위 정상 방향을 험한 바윗길로 안내한다.",
           "sentiment": "caution",
-          "as_of": "2023-02",
+          "as_of": "2026-05",
           "sources": [
-            "https://landyplay.com/%EC%B2%9C%EB%A7%88%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EA%B4%80%EB%A6%AC%EC%82%AC%EB%AC%B4%EC%86%8C-%EA%B9%94%EB%94%B1%EA%B3%A0%EA%B0%9C-%EB%BE%B0%EC%A1%B1%EB%B4%89-%EC%B2%9C%EB%A7%88"
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=5df25969-d771-43f3-896b-b363063d0fa5",
+            "https://yunupa.tistory.com/entry/%EA%B2%BD%EA%B8%B0%EB%8F%84-%EB%82%A8%EC%96%91%EC%A3%BC%EC%97%90-%EC%9C%84%EC%B9%98%ED%95%9C-%EC%B2%9C%EB%A7%88%EC%82%B0812m-%EB%93%B1%EC%82%B0-%ED%9B%84%EA%B8%B0"
           ],
           "verify": {
             "level": "single",
@@ -3126,14 +3121,15 @@
           }
         },
         {
-          "scope": "route",
-          "route": "수진사 코스",
-          "topic": "편의시설",
-          "text": "2025년 2월 2일 산행 후기에서는 초입에서 약 500m 지점에 있다고 안내된 화장실이 실제로는 폐쇄돼 있었다고 기록했다.",
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "남양주시는 천마산이 기상 여건에 따라 출입 통제될 수 있다고 안내한다.",
           "sentiment": "caution",
-          "as_of": "2025-02",
+          "as_of": "2025-09",
           "sources": [
-            "https://dttip.tistory.com/37"
+            "https://www.nyj.go.kr/culture/viewTnResrceU.do?cpn=44&key=305&resrceNo=21",
+            "https://www.nyj.go.kr/culture/contents.do?key=4315"
           ],
           "verify": {
             "level": "single",
@@ -3145,13 +3141,49 @@
         {
           "scope": "route",
           "route": "관리사무소 코스",
-          "topic": "계절·시기",
-          "text": "2024년 10월 28일 산행기에는 관리사무소에서 정상으로 오르는 길 곳곳에 단풍이 물든 모습이 기록돼 있다.",
+          "topic": "주차·교통",
+          "text": "남양주시 공식 안내에 기재된 천마산 관리사무소 주차장 규모는 55면이다.",
           "sentiment": "neutral",
-          "as_of": "2024-10",
+          "as_of": null,
           "sources": [
-            "https://am25jj.tistory.com/m/6960527",
-            "https://am25jj.tistory.com/6960527"
+            "https://www.nyj.go.kr/culture/viewTnResrceU.do?cpn=44&key=305&resrceNo=21",
+            "https://www.nyj.go.kr/culture/viewTnResrceU.do?cpn=47&key=4506&resrceNo=21"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "수진사 코스",
+          "topic": "주차·교통",
+          "text": "남양주시 공식 교통안내는 경춘선 평내호평역에서 165번 버스로 환승해 수진사입구에서 내리는 접근 방법을 제시한다.",
+          "sentiment": "neutral",
+          "as_of": "2025-09",
+          "sources": [
+            "https://www.nyj.go.kr/www/viewTnResrceU.do?cpn=12&key=2483&resrceNo=491",
+            "https://www.nyj.go.kr/culture/contents.do?key=4315"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "편의시설",
+          "text": "공식 시설 안내의 화장실은 호평동 1곳·팔현리 1곳·묵현리 3곳으로 총 5곳이다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.nyj.go.kr/culture/viewTnResrceU.do?cpn=44&key=305&resrceNo=21",
+            "https://www.nyj.go.kr/culture/viewTnResrceU.do?cpn=47&key=4506&resrceNo=21"
           ],
           "verify": {
             "level": "single",
@@ -3164,11 +3196,28 @@
           "scope": "route",
           "route": "천마산관리소-깔딱고개-뾰족봉-천마산 정상",
           "topic": "난이도",
-          "text": "2023년 2월 산행기는 코스 난이도를 중간 정도로 평가하면서도, 깔딱샘에서 상여바위까지를 가장 힘든 구간으로 꼽았다. 깔딱고개 막바지에는 가파른 계단이 이어진다.",
+          "text": "2021년 3월 산행기에서는 깔딱샘 바로 위에서 깔딱고개까지 급경사 계단을 올라야 하는 구간으로 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2023-02",
+          "as_of": "2021-03",
           "sources": [
-            "https://landyplay.com/%EC%B2%9C%EB%A7%88%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EA%B4%80%EB%A6%AC%EC%82%AC%EB%AC%B4%EC%86%8C-%EA%B9%94%EB%94%B1%EA%B3%A0%EA%B0%9C-%EB%BE%B0%EC%A1%B1%EB%B4%89-%EC%B2%9C%EB%A7%88"
+            "https://w55ri5.tistory.com/1547?category=755772"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2026년 3월 28일 토요일 방문기에서는 정상에 단체·가족 등산객이 많아 정상석 인증사진을 찍으려면 줄을 서야 했다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-03",
+          "sources": [
+            "https://sanongil.tistory.com/entry/%EC%B2%9C%EB%A7%88%EC%82%B0-%EB%93%B1%EC%82%B0-%ED%9B%84%EA%B8%B0-1%EC%9D%BC-2%EC%82%B0%EC%9D%98-%EC%8B%9C%EC%9E%91-%EA%B0%80%EB%B3%8D%EA%B2%8C-%EB%8B%A4%EB%85%80%EC%98%A4%EA%B8%B0-%EC%A2%8B%EC%9D%80-%EB%82%A8%EC%96%91%EC%A3%BC-%EB%AA%85%EC%82%B0"
           ],
           "verify": {
             "level": "single",
@@ -3180,63 +3229,12 @@
         {
           "scope": "route",
           "route": "관리사무소 코스",
-          "topic": "편의시설",
-          "text": "남양주시 공식 등산 안내도에는 관리소에서 깔딱고개로 가는 길의 체력단련장 부근에 간이화장실이 표시돼 있다.",
+          "topic": "난이도",
+          "text": "정상으로 가는 길의 뾰족봉에는 직접 오르는 길 외에 우회 데크길도 있으며, 2026년 3월 방문자는 이 우회로를 이용했다.",
           "sentiment": "neutral",
-          "as_of": "2025-09",
+          "as_of": "2026-03",
           "sources": [
-            "https://www.nyj.go.kr/culture/contents.do?key=4315"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "수진사 코스",
-          "topic": "주차·교통",
-          "text": "남양주시 공식 교통 안내는 경춘선 평내호평역에서 165번 버스로 환승해 수진사입구에서 내리는 접근 방법을 제시한다.",
-          "sentiment": "neutral",
-          "as_of": "2025-09",
-          "sources": [
-            "https://www.nyj.go.kr/culture/contents.do?key=4315"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "천마의집 코스",
-          "topic": "편의시설",
-          "text": "남양주시 공식 등산 안내도에는 천마의집과 체력단련장 부근에 간이화장실이 표시돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2025-09",
-          "sources": [
-            "https://www.nyj.go.kr/culture/contents.do?key=4315"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "수진사 코스",
-          "topic": "주차·교통",
-          "text": "2025년 2월 2일 일요일 방문자는 오전 10시에 도착한 수진사 공영주차장의 주차 공간이 여유 있는 편이었다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2025-02",
-          "sources": [
-            "https://dttip.tistory.com/37"
+            "https://sanongil.tistory.com/entry/%EC%B2%9C%EB%A7%88%EC%82%B0-%EB%93%B1%EC%82%B0-%ED%9B%84%EA%B8%B0-1%EC%9D%BC-2%EC%82%B0%EC%9D%98-%EC%8B%9C%EC%9E%91-%EA%B0%80%EB%B3%8D%EA%B2%8C-%EB%8B%A4%EB%85%80%EC%98%A4%EA%B8%B0-%EC%A2%8B%EC%9D%80-%EB%82%A8%EC%96%91%EC%A3%BC-%EB%AA%85%EC%82%B0"
           ],
           "verify": {
             "level": "single",
@@ -10208,7 +10206,7 @@
     {
       "id": "hanrasan",
       "name": "한라산",
-      "collected_at": "2026-11-19",
+      "collected_at": "2026-12-10",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -10216,30 +10214,12 @@
           "scope": "route",
           "route": "영실 코스",
           "topic": "통제·예약",
-          "text": "영실 탐방로는 윗세오름과 남벽분기점으로 이어지는 코스로, 이 탐방로를 통해 백록담 정상까지 올라갈 수는 없다.",
+          "text": "영실에서 남벽분기점까지 탐방할 수 있지만, 백록담 정상으로 이어지는 구간은 안전상의 이유로 통제돼 정상까지 갈 수 없다.",
           "sentiment": "caution",
           "as_of": null,
           "sources": [
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=60&mid=EN010101",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=60"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "영실 코스",
-          "topic": "위험구간",
-          "text": "공식 안내는 영실 병풍바위 상단에서 탐방로를 벗어나면 낙석과 추락 위험이 있다고 경고한다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=60&mid=EN010101",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=60"
+            "https://m.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019973&menuId=DOM_000001917011000000",
+            "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019973&menuId=DOM_000001718001000000"
           ],
           "verify": {
             "level": "single",
@@ -10252,12 +10232,12 @@
           "scope": "route",
           "route": "성판악 코스",
           "topic": "계절·시기",
-          "text": "공식 탐방로 안내상 동절기인 10~3월에는 진달래밭통제소에서 오전 11시 30분부터 정상 방향 탐방이 통제된다.",
+          "text": "동절기인 10~3월에는 진달래밭통제소에서 정상 방향으로 진행할 수 있는 마감 시각이 오전 11시 30분으로 안내된다.",
           "sentiment": "caution",
           "as_of": null,
           "sources": [
             "https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=ko_KR",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=enUS"
+            "https://visithalla.jeju.go.kr/contents/contents.do?id=61"
           ],
           "verify": {
             "level": "single",
@@ -10270,11 +10250,11 @@
           "scope": "route",
           "route": "성판악 코스",
           "topic": "통제·예약",
-          "text": "2025년 4월 23일 공식 공지는 성판악 코스의 탐방예약 운영구간을 진달래밭~백록담으로 안내한다.",
+          "text": "2025년 5월 3일부터 진달래밭대피소까지는 입산시간 내 예약 없이 탐방할 수 있지만, 대피소에서 백록담으로 진행하려면 사전예약 확인을 받아야 한다.",
           "sentiment": "caution",
-          "as_of": "2025-04",
+          "as_of": "2025-05",
           "sources": [
-            "https://visithalla.jeju.go.kr/board/boardView.do?bbsId=notice&seq=1284"
+            "https://jeju.go.kr/hallasan/notice/faq.htm"
           ],
           "verify": {
             "level": "single",
@@ -10287,29 +10267,11 @@
           "scope": "route",
           "route": "관음사 코스",
           "topic": "통제·예약",
-          "text": "2025년 4월 23일 공식 공지는 관음사 코스의 탐방예약 운영구간을 삼각봉~백록담으로 안내한다.",
+          "text": "2025년 5월 3일부터 삼각봉대피소까지는 입산시간 내 예약 없이 탐방할 수 있지만, 삼각봉대피소에서 백록담으로 이어지는 구간은 사전예약자만 진행할 수 있다.",
           "sentiment": "caution",
-          "as_of": "2025-04",
+          "as_of": "2025-05",
           "sources": [
-            "https://visithalla.jeju.go.kr/board/boardView.do?bbsId=notice&seq=1284"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "성판악 코스",
-          "topic": "난이도",
-          "text": "공식 안내는 경사가 대체로 완만하더라도 왕복 19.2km를 걸어야 하므로 체력 안배가 중요하다고 설명한다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=ko_KR",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=enUS"
+            "https://jeju.go.kr/hallasan/notice/faq.htm"
           ],
           "verify": {
             "level": "single",
@@ -10321,13 +10283,12 @@
         {
           "scope": "route",
           "route": "관음사 코스",
-          "topic": "난이도",
-          "text": "공식 안내는 용진각계곡 이후 왕관릉을 경사가 가팔라 호흡을 조절해야 할 정도로 힘든 구간으로 설명한다.",
-          "sentiment": "neutral",
+          "topic": "위험구간",
+          "text": "관리소는 관음사 하산길에서 다리골절이나 체력 소모에 따른 탈진 사고가 발생할 수 있다고 경고한다.",
+          "sentiment": "caution",
           "as_of": null,
           "sources": [
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=62&language=ko_KR",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=62&language=enUS"
+            "https://www.jeju.go.kr/hallasan/info/info/realtime/course06.htm"
           ],
           "verify": {
             "level": "single",
@@ -10338,32 +10299,66 @@
         },
         {
           "scope": "route",
-          "route": "관음사 코스",
-          "topic": "주차·교통",
-          "text": "공식 탐방로 안내에 기재된 관음사 경유 475번 버스의 배차 간격은 45~90분이다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=62&language=ko_KR",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=62&language=enUS"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "성판악 코스",
+          "route": "영실 코스",
           "topic": "편의시설",
-          "text": "공식 안내에 기재된 화장실 위치는 성판악사무실, 속밭대피소, 진달래밭대피소다.",
+          "text": "공식 안내는 영실물과 윗세오름 노루샘에서 식수를 구할 수 있으나 건기에는 마르는 경우가 있다고 명시한다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.jeju.go.kr/hallasan/info/info/realtime/course02.htm"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2026년 7월 보도에서는 백록담 동능 정상 표지석 인증사진을 위해 겨울철에도 1~2시간씩 줄을 서는 상황이 반복된다고 전했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-07",
+          "sources": [
+            "https://www.khan.co.kr/article/202607221721001",
+            "https://newsnjeju.com/news/articleView.html?idxno=293779"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "영실 코스",
+          "topic": "조망·볼거리",
+          "text": "영실기암과 선작지왓의 독특한 경관은 국립공원 안내와 제주 공식 관광정보에서 공통으로 주요 볼거리로 소개된다.",
+          "sentiment": "good",
+          "as_of": null,
+          "sources": [
+            "https://www.jeju.go.kr/hallasan/info/info/realtime/course02.htm",
+            "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000019973&menuId=DOM_000001718001000000"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "성판악 코스",
+          "topic": "난이도",
+          "text": "경사는 대체로 완만하지만 같은 길로 왕복하면 19.2km를 걸어야 하므로, 공식 안내도 체력 안배가 중요하다고 강조한다.",
           "sentiment": "neutral",
           "as_of": null,
           "sources": [
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=ko_KR",
-            "https://visithalla.jeju.go.kr/contents/contents.do?id=61&language=enUS"
+            "https://www.jeju.go.kr/hallasan/info/info/realtime/course07.htm"
           ],
           "verify": {
             "level": "single",
@@ -10376,7 +10371,7 @@
           "scope": "route",
           "route": "성판악 코스",
           "topic": "주차·교통",
-          "text": "2026년 6월 5일 공식 공지에 따르면 성판악지소 주차장의 최대 주차 가능 대수는 156대다.",
+          "text": "2026년 6월 공식 주차 공지에 기재된 성판악지소 주차장 수용 규모는 최대 156대다.",
           "sentiment": "neutral",
           "as_of": "2026-06",
           "sources": [
