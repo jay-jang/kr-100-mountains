@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T18:59:37.019Z",
+  "generated_at": "2026-12-13T18:49:09.929Z",
   "generator": "scripts/collect-reviews.mjs",
   "what_this_is": "공개된 산행기·후기·공지에서 확인된 현장 정보를 항목별로 정리한 요약입니다. 원문 후기를 그대로 옮긴 것이 아니며, 항목마다 출처 URL을 달아 두었습니다.",
   "method": "서로 독립적인 두 조사가 같은 질문에 각자 답한 뒤, 모인 주장 목록을 두 조사 모두에게 다시 돌려 웹 근거로 확인·반박·판단불가를 판정합니다. 반박이 하나라도 나온 항목은 싣지 않고, 확인 2표는 교차검증(verified), 1표는 단일확인(single)으로 표시합니다. 출처 URL이 없는 항목은 애초에 저장하지 않습니다.",
@@ -16,7 +16,7 @@
   ],
   "stats": {
     "mountains": 149,
-    "notes": 1122,
+    "notes": 1117,
     "verified": 0
   },
   "mountains": [
@@ -5451,56 +5451,19 @@
     {
       "id": "deokyusan",
       "name": "덕유산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "삼공리-백련사-향적봉 코스",
-          "topic": "위험구간",
-          "text": "2026년 2월 게시된 산행기에서는 향적봉에서 백련사로 내려가는 길에 녹지 않은 눈이 남아 미끄러웠으며, 아이젠을 착용하고 천천히 하산했다고 기록했다.",
-          "sentiment": "caution",
-          "as_of": "2026-02",
-          "sources": [
-            "https://smileolleh.tistory.com/621",
-            "https://smileolleh.tistory.com/621?category=1020916"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "향적봉-중봉-동엽령 능선",
-          "topic": "계절·시기",
-          "text": "2026년 3월 현장 기사는 향적봉에서 중봉으로 이어지는 구간이 봄철 산불방지 통제 대상이며, 중봉 탐방은 5월부터 가능하다고 안내했다.",
-          "sentiment": "caution",
-          "as_of": "2026-03",
-          "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?mid=a10219000000&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79&section_id=",
-            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
           "route": "설천봉(곤돌라)-향적봉 코스",
           "topic": "통제·예약",
-          "text": "관광곤돌라는 10월부터 이듬해 2월까지 주말·공휴일에 사전예약제로 운영한다. 예약은 탑승일을 포함해 2주 전 17시부터 가능하다.",
+          "text": "2026년 5월 19일~6월 22일에는 설천봉~향적봉 0.6km에 탐방로 예약제가 시행됐으며, 운영시간은 10~15시, 수용인원은 하루 1,350명이었다.",
           "sentiment": "caution",
-          "as_of": null,
+          "as_of": "2026-05",
           "sources": [
-            "https://mdysresort.com/gondora/20011525_reserve_gondora1.asp",
-            "https://www.mdysresort.com/gondora/intro_gon.asp"
+            "https://res.knps.or.kr/bbs/notice/20260604065540115.pdf"
           ],
           "verify": {
             "level": "single",
@@ -5510,16 +5473,14 @@
           }
         },
         {
-          "scope": "mountain",
-          "route": null,
-          "topic": "조망·볼거리",
-          "text": "향적봉에서 겹겹이 이어지는 주변 산 능선을 내려다보는 조망은 겨울 산행기와 현장 기사에서 공통으로 호평한 볼거리다.",
-          "sentiment": "good",
-          "as_of": "2026-03",
+          "scope": "route",
+          "route": "안성탐방지원센터-동엽령-중봉-향적봉",
+          "topic": "통제·예약",
+          "text": "2026년 5월 19일~6월 22일에는 안성탐방지원센터~동엽령 4.4km에 탐방로 예약제가 시행됐으며, 운영시간은 10~15시, 수용인원은 하루 360명이었다.",
+          "sentiment": "caution",
+          "as_of": "2026-05",
           "sources": [
-            "https://runflower.tistory.com/51",
-            "https://onecblog.tistory.com/26",
-            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79"
+            "https://res.knps.or.kr/bbs/notice/20260604065540115.pdf"
           ],
           "verify": {
             "level": "single",
@@ -5532,12 +5493,30 @@
           "scope": "route",
           "route": "구천동탐방지원센터-백련사-향적봉",
           "topic": "난이도",
-          "text": "구천동에서 백련사까지 약 6km는 완만하지만, 백련사와 향적봉 사이는 급경사 계단이 이어져 체력 부담이 커진다.",
+          "text": "백련사까지는 완만하지만, 백련사~향적봉 2.5km는 급경사 나무계단 구간으로 공단 안내상 약 1시간 30분이 걸린다.",
           "sentiment": "neutral",
-          "as_of": "2026-03",
+          "as_of": null,
           "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?mid=a10219000000&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79&section_id=",
-            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79"
+            "https://deogyu.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V002",
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V002"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "설천봉(곤돌라)-향적봉 코스",
+          "topic": "계절·시기",
+          "text": "설천봉~향적봉 구간의 겨울 상고대와 설경은 공단 코스 안내와 겨울 산행기에서 공통으로 좋은 평가를 받는다.",
+          "sentiment": "good",
+          "as_of": "2025-01",
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V003",
+            "https://pp02.proprietor01.com/283"
           ],
           "verify": {
             "level": "single",
@@ -5550,46 +5529,12 @@
           "scope": "mountain",
           "route": null,
           "topic": "편의시설",
-          "text": "2026년 3월 현장 기사에 따르면 향적봉 정상에서 약 150m 떨어진 향적봉대피소에서 물을 구입할 수 있다.",
+          "text": "2026년 3월 기사에 따르면 향적봉 아래 향적봉대피소에서 물과 컵라면, 초코바 등을 판매한다.",
           "sentiment": "neutral",
           "as_of": "2026-03",
           "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?mid=a10219000000&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79&section_id=",
-            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "혼잡",
-          "text": "2024년 2월 공개된 겨울 산행기에는 향적봉 정상석에서 인증사진을 찍기 위해 약 30분 기다린 사례가 기록돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2024-02",
-          "sources": [
-            "https://onecblog.tistory.com/26"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "구천동탐방지원센터-백련사-향적봉",
-          "topic": "주차·교통",
-          "text": "2024년 2월 공개된 산행기에서는 구천동 쪽 삼공주차장을 무료로 이용했다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2024-02",
-          "sources": [
-            "https://onecblog.tistory.com/26"
+            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79",
+            "https://gonggam.korea.kr/newsContentView.es?mid=a12700000000&news_id=0a25e140-a01b-4c22-a884-b0e9494f8e79&section_id="
           ],
           "verify": {
             "level": "single",
@@ -5603,19 +5548,18 @@
     {
       "id": "dobongsan",
       "name": "도봉산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
           "route": "원도봉탐방지원센터-망월사-포대능선-신선대",
-          "topic": "통제·예약",
-          "text": "Y계곡은 주말·공휴일에 포대능선에서 신선대 방향으로만 통행할 수 있다.",
+          "topic": "위험구간",
+          "text": "포대능선 Y계곡은 거의 수직인 바위벽을 쇠줄과 철난간에 의지해 내려갔다 다시 올라오는 구간이다. 입구에 우회로가 있다.",
           "sentiment": "caution",
           "as_of": "2026-11",
           "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=&mid=a12502000000&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de&section_id=NCCD_CULTURE",
             "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de"
           ],
           "verify": {
@@ -5627,13 +5571,13 @@
         },
         {
           "scope": "route",
-          "route": "송추분소-여성봉-오봉",
-          "topic": "위험구간",
-          "text": "여성봉에서 오봉탐방지원센터 방향으로 내려가는 초반 약 200m에는 급경사와 철제로프 구간이 많다. 공단은 겨울철 미끄럼에 대비해 아이젠 착용을 안내한다.",
+          "route": "원도봉탐방지원센터-망월사-포대능선-신선대",
+          "topic": "통제·예약",
+          "text": "2026년 11월 기사에 따르면 Y계곡은 주말과 공휴일에 일방통행으로 운영되며, 포대능선에서 신선대 방향으로만 진입할 수 있다.",
           "sentiment": "caution",
-          "as_of": null,
+          "as_of": "2026-11",
           "sources": [
-            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V004"
+            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de"
           ],
           "verify": {
             "level": "single",
@@ -5646,29 +5590,10 @@
           "scope": "route",
           "route": "도봉탐방지원센터-신선대 코스",
           "topic": "난이도",
-          "text": "2026년 11월 현장 기사는 마당바위를 거치는 신선대 왕복길에 가파른 바윗길이 많아, 최단 코스라는 이유로 쉽게 생각하기 어렵다고 설명했다.",
+          "text": "천축사·마당바위를 거쳐 신선대로 오르는 길은 가파른 바윗길이 많아, 정상까지 거리가 짧아도 쉽게 생각하면 어려울 수 있다고 기사에서 설명한다.",
           "sentiment": "neutral",
           "as_of": "2026-11",
           "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=&mid=a12502000000&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de&section_id=NCCD_CULTURE",
-            "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "원도봉탐방지원센터-망월사-포대능선-신선대",
-          "topic": "혼잡",
-          "text": "포대능선에서 신선대로 이어지는 Y계곡은 바윗길이 협소해 탐방객 정체가 자주 발생한다고 현장 기사가 설명한다.",
-          "sentiment": "neutral",
-          "as_of": "2026-11",
-          "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=&mid=a12502000000&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de&section_id=NCCD_CULTURE",
             "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de"
           ],
           "verify": {
@@ -5682,11 +5607,10 @@
           "scope": "route",
           "route": "도봉탐방지원센터-신선대 코스",
           "topic": "주차·교통",
-          "text": "수도권 전철 1·7호선 도봉산역에서 도봉탐방지원센터까지는 도보 약 15분으로 안내돼 있다.",
+          "text": "수도권 전철 1·7호선 도봉산역에서 도봉탐방지원센터까지는 도보 약 15분으로 안내된다.",
           "sentiment": "neutral",
           "as_of": "2026-11",
           "sources": [
-            "https://gonggam.korea.kr/newsContentView.es?code_cd=&content=&mid=a12502000000&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de&section_id=NCCD_CULTURE",
             "https://gonggam.korea.kr/newsContentView.es?mid=a12605000000&section_id=NCCD_CULTURE_TOTAL&news_id=1be79927-eeea-4e25-b91e-3fd95dc460de"
           ],
           "verify": {
@@ -5698,14 +5622,13 @@
         },
         {
           "scope": "route",
-          "route": "오봉 코스",
-          "topic": "조망·볼거리",
-          "text": "오봉 전망대에서 다섯 바위봉우리를 바라보는 경관은 공단 코스 안내와 실제 산행기에서 공통으로 소개하는 볼거리다.",
-          "sentiment": "good",
-          "as_of": "2026-04",
+          "route": "송추분소-여성봉-오봉",
+          "topic": "난이도",
+          "text": "2023년 3월 여성봉 산행기에서는 초반의 완만한 길과 달리 여성봉 직전 약 500m에 암릉이 연속돼 체력 소모가 컸다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2023-03",
           "sources": [
-            "https://lifensook.tistory.com/529",
-            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121500&vcursId=121500V004"
+            "https://bluelinux.tistory.com/429"
           ],
           "verify": {
             "level": "single",
@@ -5717,29 +5640,12 @@
         {
           "scope": "route",
           "route": "송추분소-여성봉-오봉",
-          "topic": "주차·교통",
-          "text": "2026년 4월 게시된 산행기는 송추 제2주차장 하루 주차요금을 주중 4,000원, 주말·공휴일·성수기 5,000원으로 안내했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
-          "sources": [
-            "https://lifensook.tistory.com/529"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "오봉 코스",
           "topic": "편의시설",
-          "text": "2026년 4월 게시된 산행기에서 송추계곡 하단의 화장실을 하산 후 이용한 사실이 확인된다.",
+          "text": "2023년 3월 산행기에서 송추제2주차장과 오봉탐방지원센터의 화장실 이용이 확인된다.",
           "sentiment": "neutral",
-          "as_of": "2026-04",
+          "as_of": "2023-03",
           "sources": [
-            "https://lifensook.tistory.com/529"
+            "https://bluelinux.tistory.com/429"
           ],
           "verify": {
             "level": "single",
@@ -5753,39 +5659,56 @@
     {
       "id": "dongaksan-gokseong",
       "name": "동악산(곡성)",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "도림사-형제봉-배넘어재-동악산 원점회귀",
-          "topic": "위험구간",
-          "text": "배넘어재에서 동악산 정상으로 접근할 때 마지막 약 500m는 계단 오르막이며, 산행기에서 데크계단의 경사가 매우 가파르다고 기록했다.",
-          "sentiment": "caution",
-          "as_of": "2023-02",
-          "sources": [
-            "https://jangcheon.tistory.com/36",
-            "https://jangcheon.tistory.com/36?category=1058500"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "도림사-형제봉-배넘어재-동악산 원점회귀",
+          "route": "도림사 코스",
           "topic": "편의시설",
-          "text": "배넘어재에는 쉬어갈 수 있는 정자가 있으며, 2023년 산행기와 2026년 6월 산행 기록에서 모두 확인된다.",
+          "text": "2025년 1월 게시된 겨울 산행기에서는 도림사 아래 주차장 화장실이 동파 방지로 폐쇄돼 있었으며, 대신 도림사 경내 화장실을 이용할 수 있다고 안내했다.",
+          "sentiment": "caution",
+          "as_of": "2025-01",
+          "sources": [
+            "https://pp02.proprietor01.com/299",
+            "https://pp02.proprietor01.com/299?category=1222703"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "도림사 코스",
+          "topic": "위험구간",
+          "text": "도림사에서 올라 능선에 도착한 뒤 시루봉 정상석까지는 암릉이 이어지며, 2025년 1월 게시 산행기에서는 이 구간에 눈이 남아 있어 아이젠이 필요하다고 강조했다.",
+          "sentiment": "caution",
+          "as_of": "2025-01",
+          "sources": [
+            "https://pp02.proprietor01.com/299",
+            "https://pp02.proprietor01.com/299?category=1222703"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "도림사 코스",
+          "topic": "주차·교통",
+          "text": "2025년 1월 게시 산행기에서는 도림사 아래 화장실 옆 주차공간을 이용했으며, 주차비는 무료였다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2026-06",
+          "as_of": "2025-01",
           "sources": [
-            "https://jangcheon.tistory.com/36",
-            "https://jangcheon.tistory.com/36?category=1058500",
-            "https://lovemountains.tistory.com/entry/%EB%8F%99%EC%95%85%EC%82%B0%EA%B3%A1%EC%84%B1-%EB%8F%84%EB%A6%BC%EC%82%AC%EA%B3%84%EA%B3%A1-%EB%81%BC%EA%B3%A0-%ED%95%9C%EB%B0%94%ED%80%B4-%EB%8F%8C%EC%95%84%EB%B3%B4%EA%B8%B0"
+            "https://pp02.proprietor01.com/299",
+            "https://pp02.proprietor01.com/299?category=1222703"
           ],
           "verify": {
             "level": "single",
@@ -5798,32 +5721,12 @@
           "scope": "route",
           "route": "도림사 코스",
           "topic": "조망·볼거리",
-          "text": "도림사로 이어지는 청류동계곡은 맑은 물과 계곡 경관이 여러 산행기에서 반복해서 호평된 구간이다.",
+          "text": "정상 접근 능선에서 시야가 열리는 점은 두 산행기에서 공통으로 좋게 평가됐다. 2025년 11월 기록에서는 정상 약 600m 전부터 바위 능선과 함께 조망이 열렸다고 설명한다.",
           "sentiment": "good",
-          "as_of": "2025-08",
+          "as_of": "2025-11",
           "sources": [
-            "https://wg57.tistory.com/11829",
-            "https://jangcheon.tistory.com/36?category=1058500",
-            "https://ajw580701.tistory.com/1352"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "도림사 코스",
-          "topic": "조망·볼거리",
-          "text": "신선바위는 넓은 바위 위에서 주변 산줄기를 조망하며 쉬는 지점으로, 2025년과 2026년 산행기에서 공통으로 호평했다.",
-          "sentiment": "good",
-          "as_of": "2026-06",
-          "sources": [
-            "https://bibuius.tistory.com/4712658",
-            "https://ajw580701.tistory.com/1352",
-            "https://lovemountains.tistory.com/entry/%EB%8F%99%EC%95%85%EC%82%B0%EA%B3%A1%EC%84%B1-%EB%8F%84%EB%A6%BC%EC%82%AC%EA%B3%84%EA%B3%A1-%EB%81%BC%EA%B3%A0-%ED%95%9C%EB%B0%94%ED%80%B4-%EB%8F%8C%EC%95%84%EB%B3%B4%EA%B8%B0"
+            "https://saninthe.tistory.com/517",
+            "https://pp02.proprietor01.com/299?category=1222703"
           ],
           "verify": {
             "level": "single",
@@ -5836,12 +5739,12 @@
           "scope": "route",
           "route": "도림사-형제봉-배넘어재-동악산 원점회귀",
           "topic": "난이도",
-          "text": "2023년 2월 산행기에서는 도림사 국민관광지주차장에서 깃대봉을 거쳐 형제봉으로 오르는 2.7km에 쉬지 않고 약 1시간 30분이 걸렸으며, 전체 산행 중 가장 힘든 구간으로 평가했다.",
+          "text": "2025년 7월 20일 산행기에서는 돌탑군에서 형제봉까지 약 2km가 급경사 오르막으로 기록됐다. 높은 습도와 오르막 부담 때문에 작성자는 동악산 정상 방문을 포기하고 배넘어재에서 하산했다.",
           "sentiment": "neutral",
-          "as_of": "2023-02",
+          "as_of": "2025-07",
           "sources": [
-            "https://jangcheon.tistory.com/36",
-            "https://jangcheon.tistory.com/36?category=1058500"
+            "https://lyj1749.tistory.com/730",
+            "https://lyj1749.tistory.com/m/730"
           ],
           "verify": {
             "level": "single",
@@ -5853,12 +5756,12 @@
         {
           "scope": "route",
           "route": "도림사 코스",
-          "topic": "계절·시기",
-          "text": "2026년 6월 27일 산행 기록에서 배넘어재 아래로 도림사계곡 방향 하산길을 따라 수국 화원이 펼쳐진 모습이 확인된다.",
+          "topic": "난이도",
+          "text": "2025년 11월 30일 산행기에서는 도림사 위 배넘어재 갈림길에서 정상 방향으로 오른 약 1.5km가 계속되는 오르막과 계단이라 힘들었다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2026-06",
+          "as_of": "2025-11",
           "sources": [
-            "https://lovemountains.tistory.com/entry/%EB%8F%99%EC%95%85%EC%82%B0%EA%B3%A1%EC%84%B1-%EB%8F%84%EB%A6%BC%EC%82%AC%EA%B3%84%EA%B3%A1-%EB%81%BC%EA%B3%A0-%ED%95%9C%EB%B0%94%ED%80%B4-%EB%8F%8C%EC%95%84%EB%B3%B4%EA%B8%B0"
+            "https://saninthe.tistory.com/517"
           ],
           "verify": {
             "level": "single",
@@ -5872,20 +5775,19 @@
     {
       "id": "doraksan",
       "name": "도락산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "내궁기마을-신선봉삼거리-도락산",
+          "route": "상선암-채운봉-도락산-제봉 원점회귀",
           "topic": "위험구간",
-          "text": "내궁기 코스에는 안전봉을 잡고 오르는 암릉과 급경사 철계단이 이어진다. 실제 후기는 최단 코스여도 가파르고 험해 쉽지 않다고 평가했다.",
+          "text": "채운봉~검봉 사이는 안부까지 내려간 뒤 거친 급경사길을 다시 오르는 구간으로, 2025년 9월 산행기에서 반복되는 급경사와 계단이 확인된다.",
           "sentiment": "caution",
-          "as_of": "2026-04",
+          "as_of": "2025-09",
           "sources": [
-            "https://maxcamp.tistory.com/280",
-            "https://sanvital.tistory.com/765?category=948231"
+            "https://dada9094.tistory.com/12529262"
           ],
           "verify": {
             "level": "single",
@@ -5896,13 +5798,13 @@
         },
         {
           "scope": "route",
-          "route": "내궁기마을-신선봉삼거리-도락산",
-          "topic": "주차·교통",
-          "text": "내궁기 들머리 접근 과정에서 약 10분간 좁은 외길을 올라가며, 맞은편 차량과 교행할 때 주의해야 한다는 후기가 있다.",
+          "route": "상선암-채운봉-도락산-제봉 원점회귀",
+          "topic": "위험구간",
+          "text": "2026년 11월 21일에는 신선봉의 넓은 암반 위 웅덩이 여러 곳이 얼어 있었다고 산행기에 기록돼 있다.",
           "sentiment": "caution",
-          "as_of": "2026-04",
+          "as_of": "2026-11",
           "sources": [
-            "https://maxcamp.tistory.com/280"
+            "https://dolgeobook.tistory.com/390"
           ],
           "verify": {
             "level": "single",
@@ -5913,15 +5815,15 @@
         },
         {
           "scope": "route",
-          "route": "상선암-신선봉-도락산 왕복",
+          "route": "상선암-채운봉-도락산-제봉 원점회귀",
           "topic": "조망·볼거리",
-          "text": "신선봉의 넓은 바위 지대와 주변 능선 조망은 두 산행기에서 공통으로 호평한 지점이다.",
+          "text": "신선봉의 넓은 암반과 트인 시야는 2024년과 2026년 산행기에서 공통으로 좋게 평가됐다.",
           "sentiment": "good",
-          "as_of": "2024-05",
+          "as_of": "2026-11",
           "sources": [
             "https://sanvital.tistory.com/765",
-            "https://sanvital.tistory.com/765?category=948231",
-            "https://ssvg.tistory.com/m/277"
+            "https://ssvg.tistory.com/m/277",
+            "https://dolgeobook.tistory.com/390"
           ],
           "verify": {
             "level": "single",
@@ -5931,15 +5833,14 @@
           }
         },
         {
-          "scope": "mountain",
-          "route": null,
-          "topic": "조망·볼거리",
-          "text": "도락산 정상석 주변은 나무에 둘러싸여 조망이 제한된다는 내용이 2024년 5월의 두 산행기에서 일치한다.",
+          "scope": "route",
+          "route": "상선암-채운봉-도락산-제봉 원점회귀",
+          "topic": "편의시설",
+          "text": "2024년 5월 15일 산행기에서는 상선암주차장에서 화장실을 이용한 뒤 산행을 시작했다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2024-05",
           "sources": [
             "https://ssvg.tistory.com/277",
-            "https://sanvital.tistory.com/765?category=948231",
             "https://ssvg.tistory.com/m/277"
           ],
           "verify": {
@@ -5953,12 +5854,11 @@
           "scope": "route",
           "route": "상선암-채운봉-도락산-제봉 원점회귀",
           "topic": "난이도",
-          "text": "2024년 5월 후기는 약 6.5km 원점회귀에 약 5시간이 걸렸으며, 여러 봉우리를 오르내리는 반복 구간 때문에 거리보다 체력 부담이 컸다고 평가했다.",
+          "text": "2026년 11월 21일 산행기에서는 가파른 오르내림이 계속됐으며, 상선암주차장~검봉~채운봉~정상~제봉 원점회귀 7.5km에 4시간 50분이 걸렸다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2024-05",
+          "as_of": "2026-11",
           "sources": [
-            "https://sanvital.tistory.com/765",
-            "https://sanvital.tistory.com/765?category=948231"
+            "https://dolgeobook.tistory.com/390"
           ],
           "verify": {
             "level": "single",
@@ -5971,46 +5871,11 @@
           "scope": "route",
           "route": "상선암-채운봉-도락산-제봉 원점회귀",
           "topic": "주차·교통",
-          "text": "2024년 5월 후기는 상선암탐방지원센터 주차장을 대형버스·소형차 등을 합해 약 100여 대 주차할 수 있는 규모로 소개했다.",
+          "text": "2026년 11월 21일 토요일 산행기에서 상선암주차장 주차비는 5,000원으로 기록됐다.",
           "sentiment": "neutral",
-          "as_of": "2024-05",
+          "as_of": "2026-11",
           "sources": [
-            "https://sanvital.tistory.com/765",
-            "https://sanvital.tistory.com/765?category=948231"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "내궁기마을-신선봉삼거리-도락산",
-          "topic": "주차·교통",
-          "text": "2026년 4월 게시된 후기는 내궁기 들머리 주차공간을 약 5~7대 규모로 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
-          "sources": [
-            "https://maxcamp.tistory.com/280"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "내궁기마을-신선봉삼거리-도락산",
-          "topic": "편의시설",
-          "text": "2026년 4월 게시된 후기에서 내궁기 주차공간 아래쪽에 재래식 화장실이 있는 것으로 확인된다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
-          "sources": [
-            "https://maxcamp.tistory.com/280"
+            "https://dolgeobook.tistory.com/390"
           ],
           "verify": {
             "level": "single",
@@ -6024,7 +5889,7 @@
     {
       "id": "duryunsan",
       "name": "두륜산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -6032,28 +5897,12 @@
           "scope": "route",
           "route": "오소재-오심재-노승봉-가련봉",
           "topic": "위험구간",
-          "text": "노승봉 기슭 헬기장부터 본격적인 암릉과 급경사 계단이 이어지며, 2025년 9월 산행기는 특히 가련봉 주변 능선에서 주의가 필요하다고 기록했다.",
+          "text": "노승봉 직전부터 암릉이 나타나고, 노승봉과 가련봉 사이에는 계단과 바위 구간이 반복된다. 계단·밧줄을 잡고 이동해야 하는 지점이 산행 후기에 기록되어 있다.",
           "sentiment": "caution",
-          "as_of": "2025-09",
+          "as_of": "2022-07",
           "sources": [
-            "https://busormorme.tistory.com/616"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "대흥사-노승봉-가련봉-두륜봉 순환코스",
-          "topic": "위험구간",
-          "text": "두륜봉에서 진불암 근처로 내려가는 길은 경사가 급하고 바위가 많은 구간이다. 2025년 9월 산행기는 비가 내린 뒤 이 구간을 천천히 내려왔다고 기록했다.",
-          "sentiment": "caution",
-          "as_of": "2025-09",
-          "sources": [
-            "https://busormorme.tistory.com/616"
+            "https://maxcamp.tistory.com/354",
+            "https://security-song.tistory.com/223"
           ],
           "verify": {
             "level": "single",
@@ -6066,29 +5915,11 @@
           "scope": "route",
           "route": "케이블카-고계봉 전망 코스",
           "topic": "통제·예약",
-          "text": "한국관광공사 안내에는 두륜산케이블카가 악천후에 운행하지 않는다고 명시되어 있다.",
+          "text": "2025년 10월 현장 기사는 고계봉 일대가 입산금지 구역이므로 케이블카로 접근하고 지정된 데크길로만 이동해야 한다고 안내했다.",
           "sentiment": "caution",
-          "as_of": null,
+          "as_of": "2025-10",
           "sources": [
-            "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=80811"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "오소재-오심재-노승봉-가련봉",
-          "topic": "난이도",
-          "text": "오소재에서 오심재까지 약 1.6km는 완만하지만, 오심재에서 노승봉으로 오르는 구간부터 경사가 급해진다는 산행 후기가 있다.",
-          "sentiment": "neutral",
-          "as_of": "2026-09",
-          "sources": [
-            "https://www.ramblr.com/web/mymap/trip/1126758/9456301",
-            "https://maxcamp.tistory.com/354"
+            "https://www.mdilbo.com/detail/MBEzew/749136"
           ],
           "verify": {
             "level": "single",
@@ -6101,12 +5932,30 @@
           "scope": "route",
           "route": "오소재-오심재-노승봉-가련봉",
           "topic": "조망·볼거리",
-          "text": "노승봉 정상부와 가련봉 주변 암릉의 조망은 서로 다른 산행기에서 좋게 평가된다. 노승봉에서는 오심재 방향과 숲 속 대흥사를 내려다본 기록이 있다.",
+          "text": "노승봉에 올라서는 구간과 정상의 탁 트인 조망이 여러 산행 후기에서 좋게 언급된다. 노승봉의 조망이 가련봉보다 인상적이었다는 평가도 있다.",
           "sentiment": "good",
           "as_of": "2026-09",
           "sources": [
+            "https://dahyesanta.tistory.com/11",
             "https://maxcamp.tistory.com/354",
-            "https://busormorme.tistory.com/616"
+            "https://security-song.tistory.com/223"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "오소재-오심재-노승봉-가련봉",
+          "topic": "난이도",
+          "text": "오소재에서 오심재까지는 비교적 완만하지만, 오심재에서 노승봉으로 향하는 약 600m 구간부터 가파른 오르막이 시작된다는 산행 기록이 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-09",
+          "sources": [
+            "https://maxcamp.tistory.com/354"
           ],
           "verify": {
             "level": "single",
@@ -6119,7 +5968,7 @@
           "scope": "route",
           "route": "오소재-오심재-노승봉-가련봉",
           "topic": "주차·교통",
-          "text": "2026년 9월 12일 산행기에서 오소재쉼터 주차장은 무료로 이용한 것으로 기록되어 있다.",
+          "text": "2026년 9월 12일 산행 기록에서는 들머리인 오소재쉼터 주차장을 무료로 이용했다.",
           "sentiment": "neutral",
           "as_of": "2026-09",
           "sources": [
@@ -6136,7 +5985,7 @@
           "scope": "route",
           "route": "오소재-오심재-노승봉-가련봉",
           "topic": "편의시설",
-          "text": "오소재 약수터에서 약 50m 안쪽에 화장실이 있으며, 해당 산행기는 출발 전 이 화장실을 이용했다고 기록했다.",
+          "text": "오소재쉼터 약수터에서 약 50m 안쪽에 화장실이 있다는 현장 기록이 있다.",
           "sentiment": "neutral",
           "as_of": "2026-09",
           "sources": [
@@ -6152,12 +6001,29 @@
         {
           "scope": "route",
           "route": "케이블카-고계봉 전망 코스",
-          "topic": "계절·시기",
-          "text": "2025년 2월 6일 보도에서 고계봉 일대 상고대가 확인됐다. 기사에서는 기온이 오르는 낮에 상고대가 녹으므로 오전 방문이 유리하다고 안내했다.",
+          "topic": "난이도",
+          "text": "2025년 10월 현장 기사에서는 케이블카 상부 정류장에서 고계봉 전망 지점까지 나무 데크와 계단을 따라 약 10분 더 걸었다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2025-02",
+          "as_of": "2025-10",
           "sources": [
-            "https://www.newsis.com/view/NISX20250206_0003055758"
+            "https://www.mdilbo.com/detail/MBEzew/749136"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "대흥사-노승봉-가련봉-두륜봉 순환코스",
+          "topic": "주차·교통",
+          "text": "대흥사 유료주차장에 주차하더라도 일주문까지 약 15분을 더 걸어야 한다는 현장 기사 기록이 있다.",
+          "sentiment": "neutral",
+          "as_of": "2025-10",
+          "sources": [
+            "https://www.mdilbo.com/detail/MBEzew/749136"
           ],
           "verify": {
             "level": "single",
@@ -6171,21 +6037,38 @@
     {
       "id": "dutasan",
       "name": "두타산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "무릉계곡-두타산 코스",
-          "topic": "조망·볼거리",
-          "text": "무릉계곡의 쌍폭포·용추폭포는 산행 후기에서 핵심 볼거리로 꼽힌다. 동해시시설관리공단도 관리사무소에서 옥류동과 선녀탕을 거쳐 두 폭포를 찾는 관광코스를 안내한다.",
-          "sentiment": "good",
-          "as_of": null,
+          "route": "두타산-청옥산 종주 코스",
+          "topic": "위험구간",
+          "text": "2022년 6월 산행 기록에서는 연칠성령에서 칠성폭포 방향으로 내려서는 약 1.8km 구간에 밧줄이 설치된 급경사 내리막이 이어졌다.",
+          "sentiment": "caution",
+          "as_of": "2022-06",
           "sources": [
-            "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701823163",
-            "https://dajulkkoyam.tistory.com/323?category=772610",
-            "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701855774"
+            "https://mouner.tistory.com/2250"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "두타산 정상에서 바라보는 청옥산과 연결 능선의 풍경이 여러 산행기에 긍정적으로 언급된다.",
+          "sentiment": "good",
+          "as_of": "2024-08",
+          "sources": [
+            "https://onr1955.tistory.com/459",
+            "https://mouner.tistory.com/2250",
+            "https://leezzang.tistory.com/212"
           ],
           "verify": {
             "level": "single",
@@ -6203,7 +6086,7 @@
           "as_of": null,
           "sources": [
             "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701823163",
-            "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701855774"
+            "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701855792"
           ],
           "verify": {
             "level": "single",
@@ -6216,12 +6099,12 @@
           "scope": "route",
           "route": "무릉계곡-두타산 코스",
           "topic": "편의시설",
-          "text": "동해시시설관리공단은 무릉계곡 공중화장실을 총 6개소로 안내하며, 수세식 5개소와 간이화장실 1개소로 구분한다.",
+          "text": "무릉계곡 관리시설에는 공중화장실 6개소가 있으며, 수세식 5개소와 간이식 1개소로 구성되어 있다.",
           "sentiment": "neutral",
           "as_of": null,
           "sources": [
             "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701823163",
-            "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701855774"
+            "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTI3JnR5cGU9dG91cg%3D%3D%7C%7C&nav_code=new1701855792"
           ],
           "verify": {
             "level": "single",
@@ -6234,11 +6117,11 @@
           "scope": "route",
           "route": "댓재-통골재-두타산",
           "topic": "난이도",
-          "text": "댓재는 출발 고도가 약 810m지만 능선의 오르내림이 반복되어 체감 부담이 크다는 후기가 있다. 같은 길로 돌아오는 하산에서도 여러 차례 오르막을 다시 만났다고 기록했다.",
+          "text": "댓재 출발 고도와 정상의 단순 고도차는 약 500m이지만, 2025년 10월 후기는 왕복 약 12km 동안 고개를 반복해서 넘어 누적 상승고도가 1,000m를 넘었다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2026-07",
+          "as_of": "2025-10",
           "sources": [
-            "https://hike88.tistory.com/30"
+            "https://maxcamp.tistory.com/191"
           ],
           "verify": {
             "level": "single",
@@ -6251,28 +6134,11 @@
           "scope": "route",
           "route": "댓재-통골재-두타산",
           "topic": "난이도",
-          "text": "통골재 이후 약 700m의 급경사가 실제 산행에서 가장 힘든 구간으로 지목됐다.",
+          "text": "통골재 이후 정상 방향으로 약 700m 이어지는 큰 오르막이 힘든 구간으로 기록되어 있다.",
           "sentiment": "neutral",
-          "as_of": "2026-07",
+          "as_of": "2025-10",
           "sources": [
-            "https://hike88.tistory.com/30"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "댓재-통골재-두타산",
-          "topic": "혼잡",
-          "text": "2026년 7월 게시된 산행기에는 새벽 5시부터 댓재에 백두대간 종주팀 관광버스들이 도착했다고 기록되어 있다.",
-          "sentiment": "neutral",
-          "as_of": "2026-07",
-          "sources": [
-            "https://hike88.tistory.com/30"
+            "https://maxcamp.tistory.com/191"
           ],
           "verify": {
             "level": "single",
@@ -6285,11 +6151,28 @@
           "scope": "route",
           "route": "댓재-통골재-두타산",
           "topic": "주차·교통",
-          "text": "2026년 7월 게시된 산행기는 댓재주차장을 무료로 안내했다.",
+          "text": "2024년 8월 16일 산행 기록에서는 삼척시 하장면 두타로 680의 댓재휴게소를 찾아가 주차료 없이 주차했다.",
           "sentiment": "neutral",
-          "as_of": "2026-07",
+          "as_of": "2024-08",
           "sources": [
-            "https://hike88.tistory.com/30"
+            "https://leezzang.tistory.com/212"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "댓재-통골재-두타산",
+          "topic": "편의시설",
+          "text": "2025년 10월 게시된 후기는 댓재공원의 기존 화장실이 사용금지 상태였고, 등산로 진입로 옆에 간이화장실이 있었다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2025-10",
+          "sources": [
+            "https://maxcamp.tistory.com/191"
           ],
           "verify": {
             "level": "single",
@@ -6303,15 +6186,32 @@
     {
       "id": "eungbongsan",
       "name": "응봉산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
+          "route": "덕구온천·옛재능선-응봉산 정상",
+          "topic": "계절·시기",
+          "text": "2026년 3월 22일에도 정상 부근에 잔설이 남아 있었으며, 산행 기록의 14번 지점부터 정상까지는 눈과 얼음이 많아 아이젠을 착용했다.",
+          "sentiment": "caution",
+          "as_of": "2026-03",
+          "sources": [
+            "https://maxcamp.tistory.com/278"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
           "route": "덕구계곡·원탕 코스",
           "topic": "위험구간",
-          "text": "정상에서 원탕 방향으로 하산할 때 18번 지점 이후 급한 내리막이 나타난다. 2026년 3월 산행기는 이 구간의 마사토 흙길에서 미끄러짐을 주의하라고 기록했다.",
+          "text": "정상에서 원탕 방향으로 하산할 때 18번 지점 이후부터 계곡에 닿는 20번 지점 전까지 급경사가 이어지며, 마사토 흙길에서 미끄러짐을 주의해야 한다는 현장 기록이 있다.",
           "sentiment": "caution",
           "as_of": "2026-03",
           "sources": [
@@ -6326,49 +6226,13 @@
         },
         {
           "scope": "route",
-          "route": "능선 코스",
-          "topic": "계절·시기",
-          "text": "2026년 3월 22일 산행에서는 14번 지점부터 정상까지 눈과 얼음이 많이 남아 있어 아이젠을 착용했다.",
+          "route": "덕구계곡·원탕 코스",
+          "topic": "위험구간",
+          "text": "산림청 산행 안내는 온정골 등산로가 계곡을 따라 나 있으므로 비가 올 때는 산행을 삼가는 것이 좋다고 안내한다.",
           "sentiment": "caution",
-          "as_of": "2026-03",
+          "as_of": null,
           "sources": [
-            "https://maxcamp.tistory.com/278"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "능선 코스",
-          "topic": "난이도",
-          "text": "덕구온천에서 모랫재와 헬기장을 지나는 능선은 초반 흙길이 비교적 편하지만, 제2헬기장 이후에는 돌계단과 바위 구간이 늘어난다는 후기가 있다.",
-          "sentiment": "neutral",
-          "as_of": "2026-08",
-          "sources": [
-            "https://hike88.tistory.com/45",
-            "https://hike88.tistory.com/47"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "능선 코스",
-          "topic": "주차·교통",
-          "text": "2026년 8월 게시된 능선 산행 후기는 덕구온천 공영주차장을 무료로 안내했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-08",
-          "sources": [
-            "https://hike88.tistory.com/45",
-            "https://hike88.tistory.com/47"
+            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=02&fmmntSeq=72012&nowPage=1&preSrchArea=02&preSrchWrd=&srchArea=02&srchWrd="
           ],
           "verify": {
             "level": "single",
@@ -6381,12 +6245,12 @@
           "scope": "route",
           "route": "덕구계곡·원탕 코스",
           "topic": "조망·볼거리",
-          "text": "덕구계곡에는 금문교·하버교·노르망디교 등 세계 유명 교량을 축소한 12개 다리가 놓여 있다. 관광공사 안내와 현장 취재 기사 모두 원탕까지 걸으며 만나는 볼거리로 소개한다.",
+          "text": "덕구계곡의 용소폭포와 그 아래 용소는 산림청 안내와 실제 산행 후기에서 함께 볼거리로 꼽힌다.",
           "sentiment": "good",
-          "as_of": "2024-10",
+          "as_of": "2026-03",
           "sources": [
-            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8e973bb0-9322-4494-9ce5-11fd8fe10e9f",
-            "https://v.daum.net/v/20241031000943649"
+            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=02&fmmntSeq=72012&nowPage=1&preSrchArea=02&preSrchWrd=&srchArea=02&srchWrd=",
+            "https://maxcamp.tistory.com/278"
           ],
           "verify": {
             "level": "single",
@@ -6397,9 +6261,43 @@
         },
         {
           "scope": "route",
-          "route": "능선 코스",
+          "route": "덕구온천·옛재능선-응봉산 정상",
+          "topic": "난이도",
+          "text": "2026년 3월 후기는 능선 오름길이 험하지는 않지만 꾸준한 오르막이 길게 이어져 체력 소모와 지루함을 느꼈다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-03",
+          "sources": [
+            "https://maxcamp.tistory.com/278"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "덕구온천·옛재능선-응봉산 정상",
+          "topic": "주차·교통",
+          "text": "능선 들머리의 최상단 주차장에 차를 두고 덕구계곡으로 하산하면, 차량을 회수하려고 주차장까지 다시 올라가야 한다는 후기가 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-03",
+          "sources": [
+            "https://maxcamp.tistory.com/278"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "덕구온천·옛재능선-응봉산 정상",
           "topic": "편의시설",
-          "text": "덕구온천 쪽 최상단 주차장 안쪽에 능선 등산로 입구와 화장실이 있다는 현장 기록이 있다.",
+          "text": "능선 코스 최상단 주차장 안쪽에 화장실이 있다는 현장 기록이 있다.",
           "sentiment": "neutral",
           "as_of": "2026-03",
           "sources": [
@@ -6416,28 +6314,11 @@
           "scope": "route",
           "route": "덕구계곡·원탕 코스",
           "topic": "편의시설",
-          "text": "한국관광공사 안내에는 원탕 옆에 노천 족욕탕이 있다고 명시되어 있다.",
+          "text": "2026년 3월 산행 기록에서는 원탕의 족욕탕에 발을 담그고 쉬었다.",
           "sentiment": "neutral",
-          "as_of": null,
+          "as_of": "2026-03",
           "sources": [
-            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8e973bb0-9322-4494-9ce5-11fd8fe10e9f"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "덕구계곡·원탕 코스",
-          "topic": "난이도",
-          "text": "정상에 오르지 않고 덕구온천콘도 옆에서 원탕까지만 왕복하는 트레킹도 총 8km다. 한국관광공사는 이 구간 소요시간을 약 2시간 30분으로 안내한다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8e973bb0-9322-4494-9ce5-11fd8fe10e9f"
+            "https://maxcamp.tistory.com/278"
           ],
           "verify": {
             "level": "single",
@@ -6451,7 +6332,7 @@
     {
       "id": "gajisan",
       "name": "가지산",
-      "collected_at": "2026-11-22",
+      "collected_at": "2026-12-13",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -6459,7 +6340,7 @@
           "scope": "route",
           "route": "석남터널-중봉-가지산 정상",
           "topic": "위험구간",
-          "text": "석남터널 양쪽에서 올라온 길이 합류하므로 하산 때 주차한 쪽 분기를 확인해야 한다. 산행기에는 반대편으로 내려간 등산객들이 터널 안을 걸어 차량으로 돌아가는 모습을 봤다는 기록이 있다.",
+          "text": "석남터널 양쪽 들머리에서 올라온 길이 합류하므로 하산할 때 주차한 쪽 갈림길을 확인해야 한다. 잘못 내려온 뒤 차량을 회수하려고 터널 안을 걸어가는 등산객을 목격했다는 후기가 있다.",
           "sentiment": "caution",
           "as_of": "2025-03",
           "sources": [
@@ -6473,15 +6354,33 @@
           }
         },
         {
+          "scope": "route",
+          "route": "석남사-가지산 정상 코스",
+          "topic": "계절·시기",
+          "text": "2025년 2월 2일 석남사에서 중봉을 거쳐 정상으로 오른 산행 후기에는 눈꽃과 상고대가 기록되어 있으며, 겨울 산행 시 아이젠 준비를 강조한다.",
+          "sentiment": "caution",
+          "as_of": "2025-02",
+          "sources": [
+            "https://ds5kor.tistory.com/2122"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
           "scope": "mountain",
           "route": null,
           "topic": "조망·볼거리",
-          "text": "가지산 정상의 탁 트인 능선 조망은 석남터널 코스와 운문령 코스로 오른 서로 다른 산행기에서 모두 좋게 평가된다.",
+          "text": "정상 일대에서 바라보는 운문산 방향과 길게 이어진 능선의 조망이 여러 산행 후기에서 좋게 언급된다.",
           "sentiment": "good",
-          "as_of": "2025-05",
+          "as_of": "2026-04",
           "sources": [
-            "https://bobin4010.tistory.com/643",
-            "https://kylina.tistory.com/617"
+            "https://munjoolle.tistory.com/506",
+            "https://kylina.tistory.com/746",
+            "https://bobin4010.tistory.com/643"
           ],
           "verify": {
             "level": "single",
@@ -6494,28 +6393,12 @@
           "scope": "route",
           "route": "석남터널-중봉-가지산 정상",
           "topic": "난이도",
-          "text": "2025년 3월 산행기는 석남터널 쪽 초반보다 중봉으로 오르는 구간을 가장 힘든 곳으로 꼽았다. 파란 천막 옆 나무계단 이후 본격적인 중봉 오르막이 시작된다고 기록했다.",
+          "text": "긴 목재계단과 가파른 오르막이 이어지는 중봉 오름이 힘든 고비로 여러 산행 후기에 언급된다.",
           "sentiment": "neutral",
-          "as_of": "2025-03",
+          "as_of": "2026-04",
           "sources": [
-            "https://bobin4010.tistory.com/643"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "혼잡",
-          "text": "2025년 3월 산행기는 오전 11시 24분 정상에 도착한 뒤 정상석 인증사진 촬영 차례를 기다렸다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2025-03",
-          "sources": [
-            "https://bobin4010.tistory.com/643"
+            "https://bobin4010.tistory.com/643",
+            "https://kylina.tistory.com/746"
           ],
           "verify": {
             "level": "single",
@@ -6526,13 +6409,30 @@
         },
         {
           "scope": "route",
-          "route": "운문령-가지산 최단 코스",
+          "route": "석남터널-중봉-가지산 정상",
           "topic": "주차·교통",
-          "text": "2025년 5월 5일 오전 11시경 운문령에 도착한 산행기는 주차할 공간이 거의 없었고, 등산객들이 갓길에 주차하고 있었다고 기록했다.",
+          "text": "2026년 4월 11일 토요일 오전 11시경에는 석남터널 앞 주차 차량이 구 휴게소에 조금 못 미치는 지점까지 늘어서 있었다는 기록이 있다.",
           "sentiment": "neutral",
-          "as_of": "2025-05",
+          "as_of": "2026-04",
           "sources": [
-            "https://kylina.tistory.com/617"
+            "https://kylina.tistory.com/746"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "석남터널-중봉-가지산 정상",
+          "topic": "편의시설",
+          "text": "석남터널 산행 초입에는 식당가 아래쪽과 위쪽 끝부분에 화장실이 각각 1개씩, 총 2개 있다는 현장 기록이 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-04",
+          "sources": [
+            "https://kylina.tistory.com/746"
           ],
           "verify": {
             "level": "single",
@@ -6545,7 +6445,7 @@
           "scope": "route",
           "route": "운문령-가지산 최단 코스",
           "topic": "난이도",
-          "text": "운문령에서 쌀바위대피소까지는 정비된 임도를 따라가지만, 대피소 이후 정상에 가까워질수록 바위와 침목계단이 많아진다는 산행 기록이 있다.",
+          "text": "운문령에서 쌀바위대피소까지는 정비된 임도로 진행했지만, 대피소 이후 정상에 가까워질수록 바위와 계단이 많아져 힘들었다는 후기가 있다.",
           "sentiment": "neutral",
           "as_of": "2025-05",
           "sources": [
@@ -6561,12 +6461,12 @@
         {
           "scope": "route",
           "route": "운문령-가지산 최단 코스",
-          "topic": "계절·시기",
-          "text": "2024년 2월 24일 산행기에는 운문령 초입부터 눈길이었으며, 쌀바위로 이어지는 임도와 쌀바위 주변에서 상고대를 관찰한 기록이 있다.",
+          "topic": "주차·교통",
+          "text": "2025년 5월 5일 오전 11시경 운문령에 도착한 산행자는 주차할 빈 공간이 거의 없었고 갓길에 주차한 차량이 많았다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2024-02",
+          "as_of": "2025-05",
           "sources": [
-            "https://mkhur1004.tistory.com/3073"
+            "https://kylina.tistory.com/617"
           ],
           "verify": {
             "level": "single",
@@ -6576,14 +6476,14 @@
           }
         },
         {
-          "scope": "route",
-          "route": "운문령-가지산 최단 코스",
-          "topic": "편의시설",
-          "text": "2025년 5월 5일 산행기는 하산 중 쌀바위대피소에서 라면을 주문해 먹었다고 기록해, 당시 음식 판매가 운영되고 있었음을 확인할 수 있다.",
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2025년 3월 공개된 후기에는 오전 11시 24분 정상 도착 후 정상석 인증사진을 찍기 위해 기다렸다는 기록이 있다.",
           "sentiment": "neutral",
-          "as_of": "2025-05",
+          "as_of": "2025-03",
           "sources": [
-            "https://kylina.tistory.com/617"
+            "https://bobin4010.tistory.com/643"
           ],
           "verify": {
             "level": "single",
