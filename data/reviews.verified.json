@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:51:41.040Z",
+  "generated_at": "2026-12-17T18:52:37.833Z",
   "generator": "scripts/collect-reviews.mjs",
   "what_this_is": "공개된 산행기·후기·공지에서 확인된 현장 정보를 항목별로 정리한 요약입니다. 원문 후기를 그대로 옮긴 것이 아니며, 항목마다 출처 URL을 달아 두었습니다.",
   "method": "서로 독립적인 두 조사가 같은 질문에 각자 답한 뒤, 모인 주장 목록을 두 조사 모두에게 다시 돌려 웹 근거로 확인·반박·판단불가를 판정합니다. 반박이 하나라도 나온 항목은 싣지 않고, 확인 2표는 교차검증(verified), 1표는 단일확인(single)으로 표시합니다. 출처 URL이 없는 항목은 애초에 저장하지 않습니다.",
@@ -16,7 +16,7 @@
   ],
   "stats": {
     "mountains": 149,
-    "notes": 1122,
+    "notes": 1128,
     "verified": 0
   },
   "mountains": [
@@ -10015,21 +10015,38 @@
     {
       "id": "hambaeksan-taebaek",
       "name": "함백산(태백)",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
+          "route": "만항재-함백산 정상 코스",
+          "topic": "통제·예약",
+          "text": "국립공원공단 안내상 만항재에서 함백산 방향 입산 허용시간은 동절기 11~3월 04:00~16:00, 하절기 4~10월 03:00~17:00이다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198&parkId=122200",
+            "https://www.knps.or.kr/portal/main/contents.do?menuNo=8000198"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
           "route": "두문동재-은대봉-함백산 코스",
           "topic": "통제·예약",
-          "text": "2026년 가을철 통제 안내에는 두문동재~은대봉~함백산 능선이 11월 15일~12월 15일 통제 대상에 포함돼 있다.",
+          "text": "2026년 가을철 공식 안내는 11월 15일~12월 15일 두문동재~은대봉~중함백산~함백산 능선을 산불예방 통제 구간으로 지정했다.",
           "sentiment": "caution",
-          "as_of": "2026-11",
+          "as_of": "2026-10",
           "sources": [
-            "https://public.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsGrpCd=PNE01&pnewsId=PNEWSM035281&searchParkId=122200",
-            "https://gooutday.com/ko/hiking-closures/2026",
-            "https://pwkor.com/guides/hambaeksan-manhangjae-winter-hiking"
+            "https://knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsGrpCd=PNE01&pnewsId=PNEWSM035281&searchParkId=122200",
+            "https://www.knps.or.kr/front/portal/open/pnewsDtl.do?menuNo=8000517&pnewsGrpCd=PNE01&pnewsId=PNEWSM035281&searchParkId=122200"
           ],
           "verify": {
             "level": "single",
@@ -10041,26 +10058,8 @@
         {
           "scope": "route",
           "route": "만항재-함백산 정상 코스",
-          "topic": "주차·교통",
-          "text": "정선군은 2026년 9월 12일부터 만항재 쉼터 주변 불법 주정차 단속을 연중 확대한다고 발표했다. 단속 시간은 주말·공휴일 09:00~17:00이며, 유예 시간은 20분이다.",
-          "sentiment": "caution",
-          "as_of": "2026-09",
-          "sources": [
-            "https://kwnews.co.kr/article/20260905500112",
-            "https://mobile.newsis.com/view/NISX20260906_0003777876"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
           "topic": "위험구간",
-          "text": "2024년 1월 눈 산행 후기에서는 정상에 올라서자 바람이 강하게 불어 방한 대비가 필요했다고 기록했다.",
+          "text": "1월 눈꽃 산행 후기에서는 눈 덮인 길과 정상 방향 오르막을 걸어야 하므로 코스가 짧아도 아이젠을 챙겨야 한다고 강조했다.",
           "sentiment": "caution",
           "as_of": "2024-01",
           "sources": [
@@ -10077,11 +10076,11 @@
           "scope": "mountain",
           "route": null,
           "topic": "조망·볼거리",
-          "text": "정상부의 탁 트인 산 능선 조망이 여러 후기에서 좋은 점으로 언급된다. 2024년 5월 산행기에는 남쪽으로 태백산과 부쇠봉·문수봉 능선이 보였다고 기록돼 있다.",
+          "text": "정상과 정상 직전 데크 능선에서 펼쳐지는 주변 산줄기 조망이 여러 후기에서 호평받으며, 2026년 6월 후기에는 태백산도 보였다고 기록돼 있다.",
           "sentiment": "good",
-          "as_of": "2024-05",
+          "as_of": "2026-06",
           "sources": [
-            "https://ydk5118.tistory.com/16906387",
+            "https://opennote46.tistory.com/743",
             "https://min545454.tistory.com/75"
           ],
           "verify": {
@@ -10095,28 +10094,11 @@
           "scope": "route",
           "route": "만항재-함백산 정상 코스",
           "topic": "난이도",
-          "text": "만항재에서 KBS 중계소 입구까지는 큰 오르막이 없지만, 정상 가까이에서는 계단과 오르막이 이어져 쉬어가며 올랐다는 후기가 있다.",
+          "text": "2026년 6월 산행 후기는 안내도상 난이도가 ‘쉬움’이어도 함백산 등산로 입구 이후 정상 방향에 오르막이 이어진다고 전한다.",
           "sentiment": "neutral",
-          "as_of": "2024-01",
+          "as_of": "2026-06",
           "sources": [
-            "https://min545454.tistory.com/75"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "혼잡",
-          "text": "2024년 5월 18일 토요일 산행기에는 정상석 촬영을 기다리는 긴 줄이 생겨, 먼저 식사한 뒤 정상에 다시 오른 기록이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2024-05",
-          "sources": [
-            "https://ydk5118.tistory.com/16906387"
+            "https://opennote46.tistory.com/743"
           ],
           "verify": {
             "level": "single",
@@ -10129,7 +10111,7 @@
           "scope": "route",
           "route": "만항재-함백산 정상 코스",
           "topic": "주차·교통",
-          "text": "2024년 1월 게시 후기에는 주말 오전 10시 방문 당시 만항재 쉼터에 주차 자리가 없고, 차량이 아래쪽 갓길까지 길게 늘어서 있었다고 기록돼 있다.",
+          "text": "2024년 1월 후기에서는 주말 오전 10시 만항재 쉼터 주차공간이 차서 도로 갓길 아래쪽까지 차량이 길게 늘어섰다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2024-01",
           "sources": [
@@ -10146,11 +10128,11 @@
           "scope": "route",
           "route": "만항재-함백산 정상 코스",
           "topic": "편의시설",
-          "text": "만항재 들머리를 이용한 2024년 1월 후기에는 남녀가 구분된 화장실이 있다고 안내돼 있다.",
+          "text": "2026년 6월 방문 당시 함백산 소공원 노지 주차장 한쪽에 비수세식 화장실이 있었다.",
           "sentiment": "neutral",
-          "as_of": "2024-01",
+          "as_of": "2026-06",
           "sources": [
-            "https://min545454.tistory.com/75"
+            "https://opennote46.tistory.com/743"
           ],
           "verify": {
             "level": "single",
@@ -10347,37 +10329,20 @@
     {
       "id": "huiyangsan",
       "name": "희양산",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
-          "scope": "mountain",
-          "route": null,
-          "topic": "통제·예약",
-          "text": "문경 봉암사 방면은 사찰 수행 공간으로 일반 등산객의 출입이 통제된다. 지름티재에서도 봉암사 방향을 목책 울타리로 막아 놓은 모습이 취재됐다.",
-          "sentiment": "caution",
-          "as_of": "2026-05",
-          "sources": [
-            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20260528.22010005842&kid=2200",
-            "https://www.goesan.go.kr/tour/selectTourInfo.do?clgn=&key=884&tourNo=573"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
           "scope": "route",
           "route": "은티마을-지름티재-정상",
           "topic": "위험구간",
-          "text": "지름티재에서 정상 방향으로 오르면 미로바위 이후 약 200m 길이의 직벽 로프 구간을 지난다.",
+          "text": "지름티재 위 직벽은 발을 딛는 바위가 마모되어 미끄럽다는 후기가 있으며, 다른 산행 기록도 바위 사이로 흐르는 물 때문에 젖은 바위를 특히 조심하라고 경고한다.",
           "sentiment": "caution",
-          "as_of": "2026-05",
+          "as_of": "2026-06",
           "sources": [
-            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20260528.22010005842&kid=2200"
+            "https://maxcamp.tistory.com/307",
+            "https://www.ramblr.com/web/mymap/trip/522079/6084893"
           ],
           "verify": {
             "level": "single",
@@ -10389,31 +10354,13 @@
         {
           "scope": "mountain",
           "route": null,
-          "topic": "편의시설",
-          "text": "2022년 5월 산행 후기에는 은티마을 주차장에서 화장실과 수돗물을 이용할 수 있었다고 기록돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2022-05",
+          "topic": "통제·예약",
+          "text": "괴산군 관광안내는 봉암사 방면 등산로를 사찰 출입통제 구간으로 안내한다.",
+          "sentiment": "caution",
+          "as_of": null,
           "sources": [
-            "https://smileolleh.tistory.com/9?category=1020917",
-            "https://smileolleh.tistory.com/9"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "조망·볼거리",
-          "text": "정상으로 이어지는 암반 전망 구간의 조망이 산행 후기와 취재 기사에서 반복해 강조된다. 2026년 5월 기사에는 시루봉 갈림길 이후 전망대에서 구왕봉·대야산·속리산 등이 보인다고 소개돼 있다.",
-          "sentiment": "good",
-          "as_of": "2026-05",
-          "sources": [
-            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20260528.22010005842&kid=2200",
-            "https://smileolleh.tistory.com/9"
+            "https://www.goesan.go.kr/tour/selectTourInfo.do?clgn=&key=884&tourNo=573",
+            "https://www.goesan.go.kr/tour/selectTourInfo.do?clgn=&key=885&tourNo=573"
           ],
           "verify": {
             "level": "single",
@@ -10425,12 +10372,12 @@
         {
           "scope": "route",
           "route": "은티마을-희양산성-정상 코스",
-          "topic": "난이도",
-          "text": "산성 갈림길에서 희양폭포 쪽으로 하산하는 길도 경사가 가파르며, 2026년 5월 취재 기사에는 폭포까지 약 35분 걸렸다고 기록돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2026-05",
+          "topic": "위험구간",
+          "text": "2026년 6월 후기는 희양산성 성터 방면 하산길도 가파른 편이라고 기록했다.",
+          "sentiment": "caution",
+          "as_of": "2026-06",
           "sources": [
-            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20260528.22010005842&kid=2200"
+            "https://maxcamp.tistory.com/307"
           ],
           "verify": {
             "level": "single",
@@ -10443,11 +10390,81 @@
           "scope": "mountain",
           "route": null,
           "topic": "주차·교통",
-          "text": "은티마을 들머리 주차요금은 2026년 5월 취재 기준 소형 5,000원, 대형 10,000원으로 안내됐다.",
-          "sentiment": "neutral",
-          "as_of": "2026-05",
+          "text": "2026년 6월 후기는 등산로 들머리 옆 차량 2~3대 규모 공터가 마을 주민 회차 공간이므로 등산객 주차를 피하도록 안내했다.",
+          "sentiment": "caution",
+          "as_of": "2026-06",
           "sources": [
-            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20260528.22010005842&kid=2200"
+            "https://maxcamp.tistory.com/307"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상 주변 암릉은 여러 산행 후기에서 조망이 좋은 지점으로 언급되며, 넓은 바위 쉼터에서 경치를 보며 쉬었다는 기록이 있다.",
+          "sentiment": "good",
+          "as_of": "2026-06",
+          "sources": [
+            "https://seawolf507.tistory.com/16867386",
+            "https://maxcamp.tistory.com/307",
+            "https://www.ramblr.com/web/mymap/trip/522079/6084893"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "은티마을-지름티재-정상",
+          "topic": "난이도",
+          "text": "2026년 6월 6일 산행 후기는 지름티재 위 직벽 구간에서 약 20분간 로프를 오르며 팔힘을 많이 썼고, 여섯 번째 로프 부근부터 특히 힘들었다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-06",
+          "sources": [
+            "https://maxcamp.tistory.com/307"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "주차·교통",
+          "text": "2026년 7월 4일 산행 기록에는 은티마을 주차요금이 5,000원으로 적혀 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-07",
+          "sources": [
+            "https://www.ramblr.com/web/mymap/trip/1270045/10765704"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "편의시설",
+          "text": "2026년 6월 방문 후기에는 은티마을 희양산휴게소의 무료 화장실이 재래식 간이 화장실로 기록돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-06",
+          "sources": [
+            "https://maxcamp.tistory.com/307"
           ],
           "verify": {
             "level": "single",
@@ -10461,7 +10478,7 @@
     {
       "id": "hwaaksan-gapyeong",
       "name": "화악산(가평)",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -10469,47 +10486,12 @@
           "scope": "mountain",
           "route": null,
           "topic": "통제·예약",
-          "text": "화악산 주봉은 군사시설 때문에 일반 등산객의 접근이 제한되며, 공식 산행 안내와 현장 후기에서는 중봉을 산행 목적지로 삼는다.",
+          "text": "산림청 안내에 따르면 정상 주변은 군사지역으로 출입이 금지되며, 정상 서남쪽 약 1km의 중봉을 일반 산행 목적지로 삼는다.",
           "sentiment": "caution",
-          "as_of": "2026-10",
+          "as_of": null,
           "sources": [
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=01&fmmntSeq=72037&nowPage=1&preSrchArea=01&srchArea=01",
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=01&fmmntSeq=72037&nowPage=1&preSrchArea=01&preSrchWrd=&srchArea=01&srchWrd=",
-            "https://new-world-challenge.tistory.com/354"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "화악터널-중봉 코스",
-          "topic": "위험구간",
-          "text": "중봉까지 0.2km 남았다는 표지 이후에는 넓은 임도가 끝나고 좁은 돌길로 바뀌며, 밧줄과 기둥을 잡고 올라야 했다는 현장 후기가 있다.",
-          "sentiment": "caution",
-          "as_of": "2026-10",
-          "sources": [
-            "https://new-world-challenge.tistory.com/354"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "화악터널-중봉 코스",
-          "topic": "통제·예약",
-          "text": "2026년 10월 3일 후기에는 쌈지공원 위쪽 주차 지점에서 더 위로 차량 진입이 제한돼, 이후 구간을 걸어서 올라갔다고 기록돼 있다.",
-          "sentiment": "caution",
-          "as_of": "2026-10",
-          "sources": [
-            "https://new-world-challenge.tistory.com/354"
+            "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mntnId=20000679&mn=AR02_02_01",
+            "https://www.forest.go.kr/kfsweb/kfi/kfs/foreston/main/contents/ClbngManage/selectMntnInfoDetail.do?mn=AR02_02_05_01&mntnId=20000679&orgId=fon"
           ],
           "verify": {
             "level": "single",
@@ -10521,13 +10503,64 @@
         {
           "scope": "route",
           "route": "관청리-중봉 코스",
-          "topic": "난이도",
-          "text": "관청리에서 오르면 샘터 아우라지 이후 잣나무숲의 급사면을 올라 임도를 가로지르는 구간이 나온다고 산림청 숲나들e가 안내한다.",
-          "sentiment": "neutral",
-          "as_of": null,
+          "topic": "위험구간",
+          "text": "2026년 4월 산행 후기는 중봉에서 관청리 방향으로 내려서는 구간의 급경사가 길게 이어지고, 통나무 계단이 끝난 뒤에도 미끄러운 내리막이 계속됐다고 기록했다.",
+          "sentiment": "caution",
+          "as_of": "2026-04",
           "sources": [
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=01&fmmntSeq=72037&nowPage=1&preSrchArea=01&srchArea=01",
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=01&fmmntSeq=72037&nowPage=1&preSrchArea=01&preSrchWrd=&srchArea=01&srchWrd="
+            "https://landyplay.com/%ED%99%94%EC%95%85%EC%82%B0-%EA%B1%B4%EB%93%A4%EB%82%B4-%EC%A4%91%EB%B4%89-%EA%B4%80%EC%B2%AD%EB%A7%88%EC%9D%84-%ED%9E%98%EB%93%A0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "화악터널-중봉 코스",
+          "topic": "주차·교통",
+          "text": "2026년 10월 3일 방문 당시 화악터널 쌈지공원 위쪽 주차지점에서 상단 도로로의 차량 진입이 제한되어 이후에는 걸어 올라갔다는 후기가 있다.",
+          "sentiment": "caution",
+          "as_of": "2026-10",
+          "sources": [
+            "https://new-world-challenge.tistory.com/354"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "화악터널-중봉 코스",
+          "topic": "계절·시기",
+          "text": "2024년 3월 1일 산행 후기에는 포장도로에 눈이 많이 남아 있었고 고도가 높아질수록 빙판이 나타났다고 기록돼 있다.",
+          "sentiment": "caution",
+          "as_of": "2024-03",
+          "sources": [
+            "https://dahyesanta.tistory.com/9"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "화악터널-중봉 코스",
+          "topic": "난이도",
+          "text": "화악터널 쪽의 긴 포장도로 구간 뒤 중봉 직전 약 200m는 밧줄을 잡고 바위를 오르는 구간으로 바뀌어 체감 난도가 높아진다는 후기가 반복된다.",
+          "sentiment": "neutral",
+          "as_of": "2026-10",
+          "sources": [
+            "https://dahyesanta.tistory.com/9",
+            "https://new-world-challenge.tistory.com/354"
           ],
           "verify": {
             "level": "single",
@@ -10540,12 +10573,12 @@
           "scope": "mountain",
           "route": null,
           "topic": "조망·볼거리",
-          "text": "중봉에서 겹겹이 이어지는 산 능선을 내려다보는 조망이 공식 안내와 2026년 10월 산행 후기에서 공통으로 좋은 점으로 소개된다.",
+          "text": "중봉 정상과 정상 직전 구간에서 겹겹이 이어지는 산 능선을 멀리 바라보는 조망이 여러 후기에서 좋게 평가된다.",
           "sentiment": "good",
           "as_of": "2026-10",
           "sources": [
             "https://new-world-challenge.tistory.com/354",
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=01&fmmntSeq=72037&nowPage=1&preSrchArea=01&preSrchWrd=&srchArea=01&srchWrd="
+            "https://dahyesanta.tistory.com/9"
           ],
           "verify": {
             "level": "single",
@@ -10558,7 +10591,7 @@
           "scope": "route",
           "route": "화악터널-중봉 코스",
           "topic": "편의시설",
-          "text": "화악터널 앞 쌈지공원에는 재래식 화장실이 있으며, 2026년 10월 3일 산행자가 출발 전에 이용했다고 기록했다.",
+          "text": "2026년 10월 방문 후기에는 화악터널 앞 쌈지공원에 재래식 화장실이 있어 산행 전에 이용했다고 기록돼 있다.",
           "sentiment": "neutral",
           "as_of": "2026-10",
           "sources": [
@@ -10575,7 +10608,7 @@
           "scope": "mountain",
           "route": null,
           "topic": "혼잡",
-          "text": "2026년 10월 3일 방문 후기에는 중봉 정상석 주변 데크 공간이 좁아 등산객들이 몰리자 금세 복잡해졌고, 인증사진만 찍고 내려왔다고 기록돼 있다.",
+          "text": "2026년 10월 3일 후기는 중봉 정상석 주변 데크가 넓지 않아 등산객 무리가 도착하자 금세 붐볐고, 인증사진을 찍은 뒤 내려왔다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2026-10",
           "sources": [
@@ -10593,19 +10626,19 @@
     {
       "id": "hwangaksan",
       "name": "황악산",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "직지사 원점회귀 코스",
+          "route": "괘방령-운수봉-비로봉-신선봉-직지사",
           "topic": "위험구간",
-          "text": "2024년 12월 28일 산행기에는 정상 약 400m 전 구간의 이정목이 윗부분만 보일 정도로 눈에 묻혀 있었다고 기록돼 있다.",
+          "text": "2025년 6월 종주 후기는 신선봉에서 직지사로 이어지는 약 3km 하산길이 가파르고 내려갈수록 노면이 거칠어졌다고 기록했다.",
           "sentiment": "caution",
-          "as_of": "2024-12",
+          "as_of": "2025-06",
           "sources": [
-            "https://sane8253.tistory.com/2011"
+            "https://khcbohome.tistory.com/11807523"
           ],
           "verify": {
             "level": "single",
@@ -10616,14 +10649,14 @@
         },
         {
           "scope": "route",
-          "route": "직지사 원점회귀 코스",
-          "topic": "난이도",
-          "text": "숲나들e는 전체 산세를 완만하다고 소개하지만, 2024년 12월 후기에는 운수암 갈림길에서 능선 갈림길까지 약 800m를 가파르게 올랐다고 기록돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2024-12",
+          "route": "운수암-백운봉-비로봉",
+          "topic": "조망·볼거리",
+          "text": "백운봉~비로봉 능선에서 시야가 열리는 지점들이 조망 장소로 호평받으며, 정상 직전 능선에서 김천 시내와 주변 산줄기를 볼 수 있다는 후기가 있다.",
+          "sentiment": "good",
+          "as_of": "2026-10",
           "sources": [
-            "https://sane8253.tistory.com/2011",
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=05&fmmntSeq=72041&nowPage=1&preSrchArea=05&preSrchWrd=&srchArea=05&srchWrd="
+            "https://kang0246.tistory.com/18",
+            "https://2002ych.tistory.com/241"
           ],
           "verify": {
             "level": "single",
@@ -10634,31 +10667,13 @@
         },
         {
           "scope": "route",
-          "route": "괘방령 종주 코스",
+          "route": "운수암-백운봉-비로봉",
           "topic": "난이도",
-          "text": "괘방령에서 여시골산·운수봉을 거쳐 비로봉으로 가는 구간은 오르내림이 반복돼, 고개에서 출발해도 정상까지 계속 완만하게 이어지는 길은 아니라는 후기가 있다.",
+          "text": "2026년 10월 산행 후기는 운수암에서 오른 뒤 괘방령 갈림길부터 경사가 본격적으로 가팔라지고 계단과 돌길의 된비알이 이어진다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2026-10",
           "sources": [
-            "https://yellowhite.tistory.com/41?category=1311512",
-            "https://yellowhite.tistory.com/41"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "직지사 원점회귀 코스",
-          "topic": "주차·교통",
-          "text": "2024년 12월 28일 산행기에는 직지사 정문 앞 주차장의 주차비와 직지사 입장료가 모두 무료였다고 기록돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2024-12",
-          "sources": [
-            "https://sane8253.tistory.com/2011"
+            "https://kang0246.tistory.com/18"
           ],
           "verify": {
             "level": "single",
@@ -10671,7 +10686,24 @@
           "scope": "route",
           "route": "운수암-백운봉-비로봉",
           "topic": "주차·교통",
-          "text": "2025년 4월 후기에는 내비게이션으로 운수암 주차장을 바로 찾기 어려워, 직지사 주차장에서 운수암 방향 진입로를 다시 확인했다고 기록돼 있다.",
+          "text": "2026년 10월 산행기는 운수암 입구 공터를 소형차 주차가 가능한 협소한 공간으로 소개했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-10",
+          "sources": [
+            "https://kang0246.tistory.com/18"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "운수암-백운봉-비로봉",
+          "topic": "주차·교통",
+          "text": "2025년 4월 후기는 운수암 주차장 주소를 내비게이션에 입력해도 사명대사공원 등 다른 길로 안내되어, 직지사에서 운수암 방향 진입로를 다시 확인해야 했다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2025-04",
           "sources": [
@@ -10686,13 +10718,13 @@
         },
         {
           "scope": "route",
-          "route": "직지사 원점회귀 코스",
+          "route": "운수암-백운봉-비로봉",
           "topic": "편의시설",
-          "text": "2025년 4월 산행 후기에는 직지사 주차장에서 화장실을 이용할 수 있었다고 기록돼 있다.",
+          "text": "2023년 5월 방문 기록에는 직지사에서 운수암 주차장으로 올라가는 도중 극락전 인근 길가에 화장실이 있었다고 적혀 있다.",
           "sentiment": "neutral",
-          "as_of": "2025-04",
+          "as_of": "2023-05",
           "sources": [
-            "https://2002ych.tistory.com/241"
+            "https://ollagaja.tistory.com/9"
           ],
           "verify": {
             "level": "single",
@@ -10703,13 +10735,13 @@
         },
         {
           "scope": "route",
-          "route": "직지사 원점회귀 코스",
-          "topic": "계절·시기",
-          "text": "직지사 서쪽 약 200m 지점의 천룡대부터 이어지는 능여계곡은 봄철 진달래·벚꽃·산목련을 볼 수 있는 구간으로 산림청 숲나들e에 소개돼 있다.",
+          "route": "괘방령 종주 코스",
+          "topic": "난이도",
+          "text": "괘방령에서 비로봉으로 오를 때 여시골산과 운수봉을 차례로 넘어야 해, 고개에서 출발해도 오르내림이 반복된다는 산행 후기가 있다.",
           "sentiment": "neutral",
-          "as_of": null,
+          "as_of": "2026-11",
           "sources": [
-            "https://www.foresttrip.go.kr/pot/cc/hm/selectHndfmsmtnMngmeDtl.do?fmmntArcd=05&fmmntSeq=72041&nowPage=1&preSrchArea=05&preSrchWrd=&srchArea=05&srchWrd="
+            "https://yellowhite.tistory.com/41"
           ],
           "verify": {
             "level": "single",
@@ -10723,49 +10755,15 @@
     {
       "id": "hwangjangsan",
       "name": "황장산",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
           "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
-          "topic": "통제·예약",
-          "text": "국립공원공단의 황장산 탐방로 예약 안내에는 운영기간이 9월 1일~11월 30일, 예약정원이 370명으로 표시돼 있으며 인터넷 예약과 현장접수를 안내한다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B11&prdDvcd=T&vrteId=TB111XXX02"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
-          "topic": "통제·예약",
-          "text": "공단 예약 안내에 표시된 탐방 운영시간은 09:00~18:00이며 입장마감은 14:00이다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B11&prdDvcd=T&vrteId=TB111XXX02"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
           "topic": "위험구간",
-          "text": "맷등바위 오름에는 철계단이 있고, 바위 옆을 가로지르는 데크길 한쪽은 벼랑이다.",
+          "text": "2021년 4월 산행기에서 맷등바위 옆을 가로지르는 데크길의 한쪽이 벼랑으로 확인된다.",
           "sentiment": "caution",
           "as_of": "2021-04",
           "sources": [
@@ -10781,12 +10779,46 @@
         {
           "scope": "route",
           "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
-          "topic": "계절·시기",
-          "text": "2025년 2월 9일 산행기에는 정상까지 600m가 남은 능선 갈림길 이후 허벅지까지 쌓인 눈에서 앞선 발자국을 따라 진행했다는 기록이 있다.",
+          "topic": "통제·예약",
+          "text": "공단 예약시스템은 안생달~황장산 원점회귀 탐방로의 예약제 운영기간을 9월 1일~11월 30일로 안내한다.",
           "sentiment": "caution",
-          "as_of": "2025-02",
+          "as_of": null,
           "sources": [
-            "https://record8033.tistory.com/26"
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B11&prdDvcd=T&vrteId=TB111XXX02"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
+          "topic": "통제·예약",
+          "text": "황장산 탐방예약제 이용안내의 입장 마감 시각은 14시다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B11&prdDvcd=T&vrteId=TB111XXX02"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
+          "topic": "통제·예약",
+          "text": "공단 이용안내는 호우·태풍 등 기상특보 발효 시 황장산 탐방을 통제한다고 명시한다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B11&prdDvcd=T&vrteId=TB111XXX02"
           ],
           "verify": {
             "level": "single",
@@ -10799,12 +10831,12 @@
           "scope": "route",
           "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
           "topic": "조망·볼거리",
-          "text": "맷등바위와 정상 사이 0.4km 능선은 여러 산행기에서 주요 조망 지점으로 소개된다. 도락산의 바위봉우리와 멀리 소백산을 바라본 기록이 있다.",
+          "text": "맷등바위와 정상 사이 약 0.4km 능선이 주변 산줄기를 감상하는 조망 지점으로 반복 소개된다.",
           "sentiment": "good",
-          "as_of": "2025-02",
+          "as_of": "2026-10",
           "sources": [
             "https://zznz.co.kr/archives/15510",
-            "https://record8033.tistory.com/26"
+            "https://yellowhite.tistory.com/42"
           ],
           "verify": {
             "level": "single",
@@ -10816,8 +10848,25 @@
         {
           "scope": "route",
           "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
+          "topic": "난이도",
+          "text": "국립공원공단 구간 안내에서는 전망대~능선갈림길 0.7km를 45분 소요되는 ‘어려움’ 구간으로 분류한다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=121400&vcursId=121400V032"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
           "topic": "주차·교통",
-          "text": "국립공원공단은 황장산 탐방로 이용 주차 위치를 경북 문경시 동로면 생달리 347-1로 안내한다.",
+          "text": "국립공원 예약 안내에 주차 위치가 경북 문경시 동로면 생달리 347-1로 명시돼 있다.",
           "sentiment": "neutral",
           "as_of": null,
           "sources": [
@@ -10831,14 +10880,14 @@
           }
         },
         {
-          "scope": "route",
-          "route": "안생달-작은차갓재-맷등바위-황장산 정상-안생달",
-          "topic": "난이도",
-          "text": "2021년 4월 산행기에서는 정상 아래 ‘황장산 하단’에서 안생달 주차장까지 2.2km 하산길의 초반에 급경사 데크와 긴 너덜지대가 이어졌다고 기록했다.",
+          "scope": "mountain",
+          "route": null,
+          "topic": "편의시설",
+          "text": "2026년 1월 게시된 산행 후기에서 생달 공영주차장의 화장실을 산행 전에 이용한 기록이 확인된다.",
           "sentiment": "neutral",
-          "as_of": "2021-04",
+          "as_of": "2026-01",
           "sources": [
-            "https://zznz.co.kr/archives/15510"
+            "https://maxcamp.tistory.com/230"
           ],
           "verify": {
             "level": "single",
@@ -10852,7 +10901,7 @@
     {
       "id": "hwangmaesan",
       "name": "황매산",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -10860,12 +10909,47 @@
           "scope": "route",
           "route": "모산재주차장-모산재-황매평전-황매산 정상",
           "topic": "위험구간",
-          "text": "모산재주차장에서 돛대바위로 오르는 길에는 급경사 암릉의 밧줄 구간과 가파른 계단이 있다.",
+          "text": "모산재주차장에서 돛대바위로 오르는 길에는 로프 구간과 가파른 계단 구간이 나온다.",
           "sentiment": "caution",
           "as_of": "2026-05",
           "sources": [
-            "https://lhj9438v.tistory.com/1483",
-            "https://new-world-challenge.tistory.com/m/321"
+            "https://new-world-challenge.tistory.com/321"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "위험구간",
+          "text": "바위 위에 있는 기존 정상석으로 올라가 인증사진을 찍는 행동은 2026년 5월 후기에서 안전상 주의가 필요한 것으로 지적됐다.",
+          "sentiment": "caution",
+          "as_of": "2026-05",
+          "sources": [
+            "https://new-world-challenge.tistory.com/321"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "황매평전의 넓은 억새밭과 그 너머로 겹치는 산등성이 풍경이 산행기와 한국관광공사 현장 기사에서 반복 소개된다.",
+          "sentiment": "good",
+          "as_of": "2026-12",
+          "sources": [
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?con_type=11300&cotid=cee40513-17ba-42b0-8a29-3dda137abfb2",
+            "https://kingcima.tistory.com/214",
+            "https://access.visitkorea.or.kr/cos/detail.do?cotId=90e25695-9939-4af7-a75b-a33c004203aa"
           ],
           "verify": {
             "level": "single",
@@ -10876,13 +10960,32 @@
         },
         {
           "scope": "route",
-          "route": "산청 미리내파크-황매산 정상",
-          "topic": "위험구간",
-          "text": "미리내파크 코스 안내는 갈림길의 정상 지름길이 인적이 드물고 군데군데 정비되지 않은 산길이라고 설명한다.",
-          "sentiment": "caution",
-          "as_of": null,
+          "route": "오토캠핑장-황매산 정상 코스",
+          "topic": "난이도",
+          "text": "황매평전은 완만하지만 황매산성 이후 은하수봉으로 오르는 계단은 짧고 매우 가파르다는 산행 기록이 반복된다.",
+          "sentiment": "neutral",
+          "as_of": "2026-05",
           "sources": [
-            "https://ohiking.today/course/view/343"
+            "https://kingcima.tistory.com/214",
+            "https://kingcima.tistory.com/311"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "오토캠핑장-황매산 정상 코스",
+          "topic": "편의시설",
+          "text": "정상주차장의 장애인 전용 주차구역 인근에는 경사로로 연결되는 장애인 화장실이 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-12",
+          "sources": [
+            "https://access.visitkorea.or.kr/opentour/detail.do?cotId=91c5c6c1-3fbd-48a8-ae6e-12c5d942b392",
+            "https://access.visitkorea.or.kr/cos/detail.do?cotId=90e25695-9939-4af7-a75b-a33c004203aa"
           ],
           "verify": {
             "level": "single",
@@ -10895,12 +10998,28 @@
           "scope": "route",
           "route": "모산재주차장-모산재-황매평전-황매산 정상",
           "topic": "난이도",
-          "text": "2026년 5월 5일 산행자는 모산재에서 철쭉군락지로 넘어가며 급하게 내려갔다가 다시 오르는 구간을 이날 체력적으로 가장 힘든 구간으로 꼽았다.",
+          "text": "2026년 5월 5일 후기에서는 모산재를 지난 뒤 철쭉군락지로 향하면서 급하게 내려갔다 다시 올라가는 구간을 체력적으로 가장 힘들었던 곳으로 꼽았다.",
           "sentiment": "neutral",
           "as_of": "2026-05",
           "sources": [
-            "https://new-world-challenge.tistory.com/321",
-            "https://new-world-challenge.tistory.com/m/321"
+            "https://new-world-challenge.tistory.com/321"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2026년 5월 5일 산행 당시 정상석 인증사진을 찍으려는 줄이 길게 이어졌다는 기록이 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-05",
+          "sources": [
+            "https://new-world-challenge.tistory.com/321"
           ],
           "verify": {
             "level": "single",
@@ -10911,14 +11030,13 @@
         },
         {
           "scope": "route",
-          "route": "모산재주차장-모산재-황매평전-황매산 정상",
+          "route": "오토캠핑장-황매산 정상 코스",
           "topic": "주차·교통",
-          "text": "2026년 5월 5일 방문자는 모산재주차장에 이른 아침 도착했지만 이미 거의 만차여서 남은 공간에 겨우 주차했다고 기록했다.",
+          "text": "2026년 5월 4일 오전 5시 40분경 도착한 산행자는 정상주차장이 이미 만차여서 아래쪽 은행나무주차장에 주차했다고 기록했다.",
           "sentiment": "neutral",
           "as_of": "2026-05",
           "sources": [
-            "https://new-world-challenge.tistory.com/321",
-            "https://new-world-challenge.tistory.com/m/321"
+            "https://kingcima.tistory.com/311"
           ],
           "verify": {
             "level": "single",
@@ -10931,47 +11049,11 @@
           "scope": "mountain",
           "route": null,
           "topic": "계절·시기",
-          "text": "2026년 5월 5일 후기에서는 철쭉 1군락지는 낙화 진행, 2·3군락지는 약 70% 개화, 4군락지는 개화 시작으로 기록돼 군락지별 개화 상태에 차이가 있었다.",
+          "text": "2026년 5월 5일 관찰에서는 제1철쭉군락지는 낙화 중이고 제2·3군락지는 약 70% 개화, 제4군락지는 개화 시작 단계로 군락지별 차이가 있었다.",
           "sentiment": "neutral",
           "as_of": "2026-05",
           "sources": [
-            "https://new-world-challenge.tistory.com/321",
-            "https://new-world-challenge.tistory.com/m/321"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "모산재주차장-모산재-황매평전-황매산 정상",
-          "topic": "조망·볼거리",
-          "text": "돛대바위는 기암과 주변 산줄기를 내려다보는 조망이 여러 후기에서 호평된다. 2023년 4월 28일 산행기에는 이곳에서 운해와 일출을 함께 관찰한 기록도 있다.",
-          "sentiment": "good",
-          "as_of": "2026-05",
-          "sources": [
-            "https://lhj9438v.tistory.com/1483",
-            "https://new-world-challenge.tistory.com/m/321"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "산청 미리내파크-황매산 정상",
-          "topic": "편의시설",
-          "text": "미리내파크 코스 안내에는 제1주차장에 화장실이 표시돼 있다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://ohiking.today/course/view/343"
+            "https://new-world-challenge.tistory.com/321"
           ],
           "verify": {
             "level": "single",
@@ -10985,20 +11067,19 @@
     {
       "id": "hwangseoksan",
       "name": "황석산",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
         {
           "scope": "route",
-          "route": "유동마을-황석산-거망산-용추사 일주문",
+          "route": "우전마을 코스",
           "topic": "위험구간",
-          "text": "2025년 9월 3일 산행기에서는 거망산 아래 갈림길에서 용추계곡까지 이어지는 지장골 3.3km 하산길에 등로가 훼손된 위험구간이 보고됐다. 작성자는 큰비가 내린 뒤에는 지장골 등로를 이용하지 않는 편이 좋겠다고 적었다.",
+          "text": "2024년 10월 8일 후기에서는 피바위를 지난 뒤 나오는 너덜길이 전날 내린 비로 젖어 있어 조심스러운 구간으로 기록됐다.",
           "sentiment": "caution",
-          "as_of": "2025-09",
+          "as_of": "2024-10",
           "sources": [
-            "https://sane8253.tistory.com/2208",
-            "https://sane8253.tistory.com/v/2208"
+            "https://kingcima.tistory.com/211"
           ],
           "verify": {
             "level": "single",
@@ -11008,15 +11089,33 @@
           }
         },
         {
-          "scope": "mountain",
-          "route": null,
+          "scope": "route",
+          "route": "유동마을-황석산-거망산-용추사 일주문",
+          "topic": "위험구간",
+          "text": "2025년 5월 4일 후기에서는 지장골 계곡 횡단 때 물이 많아 통과에 주의가 필요했다고 기록했다. 현장 안내판에도 물이 많을 때는 태장골을 이용하라는 안내가 있었다.",
+          "sentiment": "caution",
+          "as_of": "2025-05",
+          "sources": [
+            "https://lovemountains.tistory.com/entry/%ED%99%A9%EC%84%9D%EC%82%B0-%EA%B1%B0%EB%A7%9D%EC%82%B0%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%96%91-%EB%B9%BC%EC%96%B4%EB%82%A8%EA%B3%BC-%EC%A4%91%ED%9B%84%ED%95%A8"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "황석산-거망산 종주 코스",
           "topic": "조망·볼거리",
-          "text": "황석산 정상에서 바라보는 남봉의 암릉과 산성 능선은 2025년과 2026년 산행기에서 거듭 사진과 함께 소개되는 조망 지점이다.",
+          "text": "거북바위 일대에서 황석산 정상 암봉을 돌아보는 풍경이 여러 산행기에서 조망 지점으로 소개된다.",
           "sentiment": "good",
           "as_of": "2026-06",
           "sources": [
+            "https://sane8253.tistory.com/460",
             "https://duga.tistory.com/4712",
-            "https://sane8253.tistory.com/v/2208"
+            "https://lovemountains.tistory.com/entry/%ED%99%A9%EC%84%9D%EC%82%B0-%EA%B1%B0%EB%A7%9D%EC%82%B0%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%96%91-%EB%B9%BC%EC%96%B4%EB%82%A8%EA%B3%BC-%EC%A4%91%ED%9B%84%ED%95%A8"
           ],
           "verify": {
             "level": "single",
@@ -11029,11 +11128,12 @@
           "scope": "route",
           "route": "우전마을 코스",
           "topic": "주차·교통",
-          "text": "2025년 9월 19일 산행자는 우전마을회관을 지나 사방댐까지 올라가면 차량 약 10대를 주차할 공간이 있다고 기록했다.",
+          "text": "우전마을회관에서 사방댐 주차공간으로 올라가는 임도는 차량 한 대가 겨우 지날 정도로 좁다고 기록돼 있다.",
           "sentiment": "neutral",
-          "as_of": "2025-09",
+          "as_of": "2024-10",
           "sources": [
-            "https://ohiking.today/story/view/6815"
+            "https://okgolf0820.tistory.com/5466265",
+            "https://kingcima.tistory.com/211"
           ],
           "verify": {
             "level": "single",
@@ -11046,7 +11146,7 @@
           "scope": "route",
           "route": "유동마을 코스",
           "topic": "난이도",
-          "text": "2026년 6월 산행기에서는 유동마을에서 황석산 정상까지 4km이며, 본격적인 산길에 들어선 뒤 올라갈수록 경사가 심해진다고 설명했다.",
+          "text": "유동마을에서 황석산 정상까지는 약 4km이며, 2026년 6월 산행기는 위로 올라갈수록 경사가 가팔라지는 구간으로 설명한다.",
           "sentiment": "neutral",
           "as_of": "2026-06",
           "sources": [
@@ -11063,7 +11163,7 @@
           "scope": "route",
           "route": "유동마을-황석산-거망산-용추사 일주문",
           "topic": "난이도",
-          "text": "2026년 6월 9일 유동마을에서 황석산·거망산을 거쳐 지장골과 용추사 일주문으로 내려온 기록은 약 13km, 휴식 포함 6시간 40분이었다.",
+          "text": "2026년 6월 9일 유동마을~황석산~거망산~지장골~용추사 일주문 산행은 약 13km에 휴식 포함 6시간 40분이 걸렸다.",
           "sentiment": "neutral",
           "as_of": "2026-06",
           "sources": [
@@ -11080,7 +11180,7 @@
           "scope": "route",
           "route": "유동마을-황석산-거망산-용추사 일주문",
           "topic": "주차·교통",
-          "text": "2026년 6월 9일 산행자는 용추사 일주문에서 15:00 버스를 타고 유동마을로 돌아가 차량을 회수했다. 해당 기록에는 다음 버스가 16:30으로 적혀 있다.",
+          "text": "2026년 6월 9일 산행자는 용추사 일주문에서 15시 출발 버스를 타고 유동마을로 돌아갔으며, 다음 편은 16시 30분으로 기록했다.",
           "sentiment": "neutral",
           "as_of": "2026-06",
           "sources": [
@@ -11097,7 +11197,7 @@
           "scope": "route",
           "route": "유동마을-황석산-거망산-용추사 일주문",
           "topic": "편의시설",
-          "text": "2026년 6월 산행기에는 거망산에 오르기 전 왼쪽으로 약 30m 내려가면 거망샘이 있다는 기록이 있다.",
+          "text": "거망산 정상에 이르기 전 능선에서 왼쪽으로 약 30m 내려가면 거망샘이 있다는 현장 기록이 있다.",
           "sentiment": "neutral",
           "as_of": "2026-06",
           "sources": [
@@ -11115,7 +11215,7 @@
     {
       "id": "hwawangsan",
       "name": "화왕산",
-      "collected_at": "2026-11-26",
+      "collected_at": "2026-12-17",
       "checked_by": 1,
       "verified": 0,
       "notes": [
@@ -11123,82 +11223,12 @@
           "scope": "route",
           "route": "자하곡 코스",
           "topic": "위험구간",
-          "text": "자하곡 제1등산로에는 바위를 잡고 오르는 암릉 구간이 있다.",
+          "text": "자하정 이후 1등산로에는 가파른 암릉과 로프를 잡고 오르는 구간이 이어진다.",
           "sentiment": "caution",
-          "as_of": "2026-04",
+          "as_of": "2026-10",
           "sources": [
-            "https://heepick2025.tistory.com/55",
-            "https://new-world-challenge.tistory.com/319?category=1080860"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "자하곡 코스",
-          "topic": "계절·시기",
-          "text": "2026년 4월 11일 산행기에는 허준세트장 앞 진달래군락지에서 능선을 따라 진달래가 흐드러지게 핀 모습을 관찰한 기록이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
-          "sources": [
-            "https://new-world-challenge.tistory.com/319",
-            "https://new-world-challenge.tistory.com/319?category=1080860"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "mountain",
-          "route": null,
-          "topic": "조망·볼거리",
-          "text": "정상 분지의 넓은 평원과 이를 둘러싼 화왕산성을 따라 걷는 풍경이 취재 기사와 방문 후기에서 반복해서 호평된다. 가을 후기에서는 특히 서문에서 정상 방향으로 바라보는 억새밭을 인상적인 지점으로 꼽았다.",
-          "sentiment": "good",
-          "as_of": "2025-10",
-          "sources": [
-            "https://heepick2025.tistory.com/55",
-            "https://www.nongmin.com/-/raw/srv-nongmin/data1/srv-nongmin/resources/banner/file/banner_file_18-31%20%EB%A1%9C%EC%BB%AC%20%ED%83%90%EA%B5%AC_%EC%B0%BD%EB%85%95_8BuMG.pdf"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "자하곡 코스",
-          "topic": "난이도",
-          "text": "현장 취재 기사에서는 서문~환장고개~체육공원으로 내려오는 자하곡 제2코스가 최단 거리의 주등산로이지만 하산도 만만치 않았다고 평가했다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://www.nongmin.com/-/raw/srv-nongmin/data1/srv-nongmin/resources/banner/file/banner_file_18-31%20%EB%A1%9C%EC%BB%AC%20%ED%83%90%EA%B5%AC_%EC%B0%BD%EB%85%95_8BuMG.pdf"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "관룡사-화왕산성 코스",
-          "topic": "난이도",
-          "text": "2025년 4월 13일 산행기에서는 관룡사~용선대~관룡산 구간이 바위가 있는 오르막이고, 관룡산 이후 옥천삼거리까지는 걷기 좋은 능선길, 삼거리에서 동문까지는 임도라고 구분했다.",
-          "sentiment": "neutral",
-          "as_of": "2025-04",
-          "sources": [
-            "https://damoang.net/hike/3046"
+            "https://maxcamp.tistory.com/361",
+            "https://torisstory.tistory.com/289"
           ],
           "verify": {
             "level": "single",
@@ -11210,12 +11240,13 @@
         {
           "scope": "route",
           "route": "옥천매표소-관룡사-용선대-화왕산 정상",
-          "topic": "주차·교통",
-          "text": "2024년 4월 14일 일요일 09:45에 도착한 산행자는 관룡사 바로 아래 주차장이 이미 만차여서 조금 아래 석장승 주변 주차장에 주차했다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2024-04",
+          "topic": "위험구간",
+          "text": "용선대를 지난 뒤 관룡산으로 오르는 길은 가파른 암릉과 바위 오르막이 이어지는 구간으로 기록돼 있다.",
+          "sentiment": "caution",
+          "as_of": "2025-10",
           "sources": [
-            "https://4000nom.tistory.com/1258"
+            "https://woojonghee.tistory.com/16520369",
+            "https://jungwa686.tistory.com/15974412"
           ],
           "verify": {
             "level": "single",
@@ -11228,11 +11259,47 @@
           "scope": "route",
           "route": "자하곡 코스",
           "topic": "편의시설",
-          "text": "2025년 10월 방문 후기에는 입구 쪽 화왕산군립공원 제1공영주차장에 공용화장실이 있으며 청결 상태가 좋았다고 기록돼 있다.",
-          "sentiment": "neutral",
-          "as_of": "2025-10",
+          "text": "2026년 10월 3일 산행 당시 1등산로 최상단 화장실은 폐쇄돼 있었다.",
+          "sentiment": "caution",
+          "as_of": "2026-10",
           "sources": [
-            "https://heepick2025.tistory.com/55"
+            "https://maxcamp.tistory.com/361"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "자하곡 코스",
+          "topic": "조망·볼거리",
+          "text": "자하곡 1등산로 암릉의 전망바위에서 내려다보는 창녕읍과 주변 산줄기 풍경이 여러 산행기에서 반복 호평된다.",
+          "sentiment": "good",
+          "as_of": "2026-10",
+          "sources": [
+            "https://cjsk1126.tistory.com/15453464",
+            "https://maxcamp.tistory.com/361",
+            "https://la-mt3903.tistory.com/2880"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "자하곡 코스",
+          "topic": "난이도",
+          "text": "2026년 10월 3일 후기에서는 자하곡 1등산로를 가파른 암릉 코스, 3등산로를 비교적 완만하고 걷기 편한 흙길 코스로 구분했다.",
+          "sentiment": "neutral",
+          "as_of": "2026-10",
+          "sources": [
+            "https://maxcamp.tistory.com/361"
           ],
           "verify": {
             "level": "single",
@@ -11245,11 +11312,45 @@
           "scope": "mountain",
           "route": null,
           "topic": "혼잡",
-          "text": "2025년 10월 연휴 방문 후기에는 등산객이 많았으며 정상 억새평원에서도 사진을 찍는 사람이 많았다고 기록돼 있다.",
+          "text": "2025년 10월 25일 토요일 산행기에는 정상석 인증사진을 찍는 사람들이 줄을 서 있었다고 기록돼 있다.",
           "sentiment": "neutral",
           "as_of": "2025-10",
           "sources": [
-            "https://heepick2025.tistory.com/55"
+            "https://la-mt3903.tistory.com/2880"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "자하곡 코스",
+          "topic": "주차·교통",
+          "text": "2026년 10월 3일 산행 후기에서 자하곡 주차장의 주차요금은 무료로 확인된다.",
+          "sentiment": "neutral",
+          "as_of": "2026-10",
+          "sources": [
+            "https://maxcamp.tistory.com/361"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 1,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "2026년 10월 3일 산행기에는 화왕산성 주변 억새꽃이 만개한 모습이 기록돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-10",
+          "sources": [
+            "https://maxcamp.tistory.com/361"
           ],
           "verify": {
             "level": "single",
