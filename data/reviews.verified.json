@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:52:37.833Z",
+  "generated_at": "2026-12-18T19:04:13.628Z",
   "generator": "scripts/collect-reviews.mjs",
   "what_this_is": "공개된 산행기·후기·공지에서 확인된 현장 정보를 항목별로 정리한 요약입니다. 원문 후기를 그대로 옮긴 것이 아니며, 항목마다 출처 URL을 달아 두었습니다.",
   "method": "서로 독립적인 두 조사가 같은 질문에 각자 답한 뒤, 모인 주장 목록을 두 조사 모두에게 다시 돌려 웹 근거로 확인·반박·판단불가를 판정합니다. 반박이 하나라도 나온 항목은 싣지 않고, 확인 2표는 교차검증(verified), 1표는 단일확인(single)으로 표시합니다. 출처 URL이 없는 항목은 애초에 저장하지 않습니다.",
@@ -16,8 +16,8 @@
   ],
   "stats": {
     "mountains": 149,
-    "notes": 1128,
-    "verified": 0
+    "notes": 1179,
+    "verified": 100
   },
   "mountains": [
     {
@@ -11364,58 +11364,28 @@
     {
       "id": "ilwolsan",
       "name": "일월산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 14,
       "notes": [
         {
-          "scope": "route",
-          "route": "윗대티 원점회귀 코스",
-          "topic": "주차·교통",
-          "text": "31번 국도에서 윗대티 주차장까지 약 500m 진입로는 좁은 1차로이며, 산행기에서는 버스 진입이 쉽지 않다고 설명한다.",
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "일월산 실제 정상부와 주능선에는 공군 레이더 기지 등 군사시설과 KBS 중계소가 있어 출입이 통제된다. 탐방객은 이를 우회해 일자봉과 월자봉을 정상으로 삼아 오른다.",
           "sentiment": "caution",
-          "as_of": "2024-07",
+          "as_of": "2022-01",
           "sources": [
-            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20140530.22028184427",
+            "https://namu.wiki/w/%EC%9D%BC%EC%9B%94%EC%82%B0",
+            "https://brillante1105.tistory.com/entry/%EC%9D%BC%EC%9B%94%EC%82%B0-%EC%9D%BC%EC%B6%9C%EA%B3%BC-%EC%9B%94%EC%B6%9C%EC%9D%84-%EA%B0%80%EC%9E%A5-%EB%A8%BC%EC%A0%80-%EB%B3%B4%EB%8A%94-%EC%82%B0",
+            "https://bungburi.tistory.com/12868718",
+            "https://yncho52.tistory.com/443"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "윗대티 원점회귀 코스",
-          "topic": "위험구간",
-          "text": "너덜지대를 지나 월자봉 갈림길로 오르는 침목계단에서 비와 이끼 때문에 심하게 미끄러졌다는 2024년 7월 현장 기록이 있다.",
-          "sentiment": "caution",
-          "as_of": "2024-07",
-          "sources": [
-            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "자생화공원 코스",
-          "topic": "위험구간",
-          "text": "일자봉에서 자생화공원으로 내려가는 능선은 처음에는 완만하지만 점차 급경사로 바뀌며, 산행기에서 심하게 미끄러운 하산 구간을 지적했다.",
-          "sentiment": "caution",
-          "as_of": "2024-07",
-          "sources": [
-            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11423,16 +11393,139 @@
           "scope": "mountain",
           "route": null,
           "topic": "통제·예약",
-          "text": "2024년 6월 산행기에서는 실제 최고점에 공군부대가 있어 접근할 수 없고, 부대 밖 일자봉이 정상을 대신한다고 설명한다.",
+          "text": "군부대 안의 원래 정상에는 출입할 수 없어 일반 탐방에서는 일자봉 해맞이공원의 덱 전망대를 정상 대신 이용한다.",
           "sentiment": "caution",
-          "as_of": "2024-06",
+          "as_of": "2025-09",
           "sources": [
-            "https://lovemountains.tistory.com/entry/%EC%9D%BC%EC%9B%94%EC%82%B0%EA%B2%BD%EB%B6%81-%EC%98%81%EC%96%91-%EC%A3%BD%EB%A7%88%EA%B3%A0%EC%9A%B0%EB%93%A4%EA%B3%BC-%EA%B0%80%EC%84%B1%EB%B9%84-%EB%B0%B1%ED%8C%A8%ED%82%B9"
+            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20250904.22012008237",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20250904.22012008237",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20140530.22028184427"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "영양군은 2026년 기준 가을철 산불조심기간을 11월 1일부터 12월 31일까지 운영하며 산불 취약지역 감시와 화기 단속을 강화한다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://www.kbsm.net/news/view.php?idx=540326",
+            "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4089688",
+            "https://www.dailydgnews.com/news/article.html?no=268056"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "윗대티 원점회귀 코스",
+          "topic": "위험구간",
+          "text": "너덜지대에서 월자봉 갈림길로 오르는 약 300m 구간에서는 비와 이끼로 젖은 침목 계단을 밟다가 미끄러졌다는 현장 기록이 있다.",
+          "sentiment": "caution",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "자생화공원 코스",
+          "topic": "위험구간",
+          "text": "일자봉에서 자생화공원으로 내려가는 능선길은 초반 이후 급경사로 바뀌며, 산행기에 심한 미끄러짐을 주의해야 하는 구간이 있다고 기록돼 있다.",
+          "sentiment": "caution",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "등산로 곳곳, 특히 쿵쿵목이 주변에는 임산물 채취 금지 및 입산 금지 현수막과 팻말이 다수 걸려 있다. 산나물·임산물 채취와 지정 등산로 외 출입을 삼가야 한다.",
+          "sentiment": "caution",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "윗대티 원점회귀 코스",
+          "topic": "주차·교통",
+          "text": "31번 국도에서 윗대티 주차장까지 약 500m 진입로는 좁은 1차로여서 대형 버스 진입이 쉽지 않고 교행 시 주의가 필요하다.",
+          "sentiment": "caution",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "윗대티 원점회귀 코스",
+          "topic": "위험구간",
+          "text": "습한 산 특성상 이끼가 많아 비 온 뒤 월자봉 갈림길 직전 비스듬한 침목 계단이 매우 미끄럽다. 초반 화엄정사 부근 계곡은 징검다리가 없어 수량이 많을 때 건너기 어렵다.",
+          "sentiment": "caution",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "자생화공원 코스",
+          "topic": "위험구간",
+          "text": "일자봉에서 자생화공원으로 내려가는 능선길(약 4.1km)은 초반엔 완만하지만 갈수록 가파른 급경사와 미끄러운 구간이 이어진다.",
+          "sentiment": "caution",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11440,18 +11533,37 @@
           "scope": "mountain",
           "route": null,
           "topic": "조망·볼거리",
-          "text": "일자봉에는 일출을 바라보는 넓은 전망대가 조성돼 있으며, 일자봉의 조망이 좋다는 평가가 여러 산행 기록에 나온다.",
+          "text": "일자봉 해맞이공원에서는 동쪽 낙동정맥과 백암산 방향으로 겹겹의 능선이 펼쳐지며, 맑은 날에는 동해도 보인다고 현장 기사에서 소개한다.",
           "sentiment": "good",
-          "as_of": "2026-09",
+          "as_of": "2025-09",
           "sources": [
-            "https://dolgeobook.tistory.com/221",
-            "https://dolgeobook.tistory.com/221?category=627318",
-            "https://www.ramblr.com/web/mymap/trip/1241010/11000659"
+            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20250904.22012008237",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20250904.22012008237",
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "자생화공원 코스",
+          "topic": "편의시설",
+          "text": "31번 국도변의 일월산 자생화공원은 별도 이용료가 없으며 주차장과 화장실이 마련되어 있다.",
+          "sentiment": "neutral",
+          "as_of": "2017-09",
+          "sources": [
+            "https://www.ktriptips.com/kor/tourspot/3038644",
+            "https://www.wegive.co.kr/contents/wetownDetail/3038693",
+            "https://www.yeongnam.com/web/view.php?key=20170929.010360736020001"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11459,16 +11571,33 @@
           "scope": "route",
           "route": "윗대티 원점회귀 코스",
           "topic": "난이도",
-          "text": "2024년 7월 산행기에서는 큰골 등산로 합류 이후 중계소 방향으로 약 1.3km 이어지는 오르막을 가장 힘든 구간으로 기록했다.",
+          "text": "큰골에서 올라오는 길과 합류한 뒤 중계소 방향으로 약 1.3km의 가파른 오르막이 이어진다고 산행기에 기록돼 있다.",
           "sentiment": "neutral",
           "as_of": "2024-07",
           "sources": [
             "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "윗대티 원점회귀 코스",
+          "topic": "주차·교통",
+          "text": "31번 국도에서 윗대티 주차장으로 들어가는 약 500m 진입로는 좁은 1차로로, 산행기에서는 버스 진입이 쉽지 않다고 설명한다.",
+          "sentiment": "neutral",
+          "as_of": "2024-07",
+          "sources": [
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11476,16 +11605,16 @@
           "scope": "route",
           "route": "윗대티 원점회귀 코스",
           "topic": "편의시설",
-          "text": "2026년 9월 원점회귀 산행 기록에는 대티마을 주차장과 KBS중계소 앞에 간이화장실이 있다고 안내돼 있다.",
+          "text": "윗대티 주차장에는 화장실이 있으며, 해당 산행기에서는 다른 편의시설은 없었다고 기록했다.",
           "sentiment": "neutral",
-          "as_of": "2026-09",
+          "as_of": "2024-07",
           "sources": [
-            "https://www.ramblr.com/web/mymap/trip/1241010/11000659"
+            "https://landyplay.com/%EC%98%81%EC%96%91-%EC%9D%BC%EC%9B%94%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4-%EC%9D%BC%EC%9E%90%EB%B4%89-%EC%9B%94%EC%9E%90%EB%B4%89-%EB%BF%8C%EB%A6%AC%EC%83%98"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -11494,79 +11623,48 @@
     {
       "id": "jaeyaksan",
       "name": "재약산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 13,
       "notes": [
         {
-          "scope": "route",
-          "route": "표충사-재약산 코스",
-          "topic": "조망·볼거리",
-          "text": "층층폭포는 여러 층으로 떨어지는 물줄기와 아래 골짜기의 경관이 산행기에서 반복해서 좋게 평가되는 지점이다.",
-          "sentiment": "good",
-          "as_of": "2025-02",
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "재약산은 안전 문제가 불거져 2024년부터 울산 울주군 ‘영남알프스 완등 인증사업’ 대상 봉우리에서 문복산과 함께 제외되어 7봉 체제로 운영되고 있다.",
+          "sentiment": "caution",
+          "as_of": "2025-01",
           "sources": [
-            "https://ddangddangei.tistory.com/m/473",
-            "https://sunny09-story.tistory.com/90?category=899865",
-            "https://ddangddangei.tistory.com/473"
+            "https://www.iusm.co.kr/news/articleView.html?idxno=1035006",
+            "https://www.hankyung.com/article/2026060839571",
+            "https://www.hankookilbo.com/news/article/A2024111313590001945",
+            "https://www.munhwa.com/article/11481135",
+            "http://san.chosun.com/news/articleView.html?idxno=24271"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "표충사-재약산 코스",
-          "topic": "난이도",
-          "text": "난이도를 중하로 적은 2022년 4월 후기에서도 사자평 억새군락지를 지난 뒤 수미봉으로 오르는 긴 계단 구간을 산행의 주된 고비로 꼽았다.",
-          "sentiment": "neutral",
-          "as_of": "2022-04",
-          "sources": [
-            "https://sunny09-story.tistory.com/90",
-            "https://sunny09-story.tistory.com/90?category=899865"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "표충사-재약산 코스",
-          "topic": "주차·교통",
-          "text": "2025년 2월 9일 산행자는 표충사 주차장에서 차량 주차비 4,000원을 지불했다고 기록했으며, 차량 크기에 따라 요금이 다를 수 있다고 덧붙였다.",
-          "sentiment": "neutral",
-          "as_of": "2025-02",
-          "sources": [
-            "https://ddangddangei.tistory.com/m/473",
-            "https://ddangddangei.tistory.com/473"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "얼음골 케이블카-사자봉-재약산 코스",
-          "topic": "난이도",
-          "text": "2023년 11월 연계산행 후기에서는 데크로 접근하는 천황산보다 바위와 돌이 많은 재약산 정상 접근 구간이 훨씬 힘들었다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2023-11",
+          "topic": "통제·예약",
+          "text": "얼음골케이블카는 편도 탑승권을 판매하지 않으며 상부승강장에서는 매표할 수 없다고 안내한다.",
+          "sentiment": "caution",
+          "as_of": null,
           "sources": [
-            "https://outdoor-explorer.tistory.com/48"
+            "https://www.ohiking.today/course/view/400",
+            "http://icevalleycablecar.com/sub/sub02_01.php",
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=92cc9cbc-f141-4381-b24b-c75e340e42f4",
+            "https://www.ohiking.today/course/view/399"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11574,16 +11672,56 @@
           "scope": "route",
           "route": "얼음골 케이블카-사자봉-재약산 코스",
           "topic": "혼잡",
-          "text": "2023년 11월 26일 산행 기록에는 오전 11시 16분 재약산 정상 도착 후 인증사진 촬영에 12분을 기다린 것으로 적혀 있다.",
-          "sentiment": "neutral",
-          "as_of": "2023-11",
+          "text": "얼음골케이블카 하부승강장 주차장은 무료지만, 10~11월 억새철과 주말에는 매우 혼잡해 일찍 출발하고 서둘러 하산하는 것이 좋다.",
+          "sentiment": "caution",
+          "as_of": "2024-10",
           "sources": [
-            "https://outdoor-explorer.tistory.com/48"
+            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348",
+            "http://san.chosun.com/news/articleView.html?idxno=26181",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348",
+            "https://yun-blog.tistory.com/2171"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "얼음골 케이블카-사자봉-재약산 코스",
+          "topic": "통제·예약",
+          "text": "영남알프스얼음골케이블카는 사전 예약을 받지 않고 하부승강장 매표소에서만 왕복 승차권(대인 17,000원, 2024년 9월 적용)을 당일 선착순 판매한다. 편도권은 판매하지 않으며 상부승강장에서는 매표할 수 없다.",
+          "sentiment": "caution",
+          "as_of": "2025-10",
+          "sources": [
+            "https://jaebak.kr/%EB%B0%80%EC%96%91-%EC%96%BC%EC%9D%8C%EA%B3%A8-%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4-%EC%9A%94%EA%B8%88-%ED%95%A0%EC%9D%B8-%EC%98%88%EC%95%BD-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-2026",
+            "http://icevalleycablecar.com/sub/sub02_01.php",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "위험구간",
+          "text": "2024년 2월 관계기관 합동 안전점검에서는 재약산 정상부 바위 비탈면의 낙석과 추락 위험이 지적됐다.",
+          "sentiment": "caution",
+          "as_of": "2024-02",
+          "sources": [
+            "https://www.iusm.co.kr/news/articleView.html?idxno=1035006",
+            "https://www.ksilbo.co.kr/news/articleView.html?idxno=992830"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11591,50 +11729,165 @@
           "scope": "route",
           "route": "얼음골 케이블카-사자봉-재약산 코스",
           "topic": "편의시설",
-          "text": "2023년 11월 산행기에서는 케이블카 상부승강장 화장실을 천황산·재약산 연계산행 중 마지막으로 이용할 수 있는 화장실로 안내했다.",
-          "sentiment": "neutral",
-          "as_of": "2023-11",
+          "text": "천황산 등산안내도와 이정표에 ‘샘물상회’가 여전히 표기되어 있으나 실제로는 철거되어 없다. 식수와 간식을 미리 챙기고 이정표는 방향 참고용으로만 확인해야 한다.",
+          "sentiment": "caution",
+          "as_of": "2024-10",
           "sources": [
-            "https://outdoor-explorer.tistory.com/48"
+            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
-          "route": "배내고개-능동산-천황산-재약산 정상",
-          "topic": "난이도",
-          "text": "2026년 10월 4일 배내고개에서 능동산·천황산·재약산을 넘고 표충사 상가주차장까지 하산한 기록은 약 15.7km, 점심과 휴식을 포함해 6시간 45분이었다.",
-          "sentiment": "neutral",
-          "as_of": "2026-10",
+          "route": "표충사-재약산 코스",
+          "topic": "조망·볼거리",
+          "text": "층층폭포는 약 30m 암벽에서 두 단으로 떨어지는 폭포로, 표충사 계곡길의 대표 경관으로 여러 탐방 기사에서 소개된다.",
+          "sentiment": "good",
+          "as_of": "2021-06",
           "sources": [
-            "https://4000nom.tistory.com/1352"
+            "https://ecotour.go.kr/front/tour/choice/detail/89",
+            "http://www.rcnews.co.kr/news/articleView.html?idxno=6021",
+            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20210701.22012007451&kid=2222",
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=92cc9cbc-f141-4381-b24b-c75e340e42f4"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
-          "route": "배내고개-능동산-천황산-재약산 정상",
+          "route": "표충사-재약산 코스",
           "topic": "주차·교통",
-          "text": "2026년 10월 4일 오전 8시 30분경 배내고개 주변에는 갓길 주차 차량이 많았으나, 터널 위 유료주차장에는 여유가 있었다고 기록됐다.",
+          "text": "KTX 밀양역에서 표충사 종점까지 직행하는 22번 시내버스는 하루 3회 운행하며, 2024년 3월부터 도심 정차지가 10곳에서 18곳으로 확대되었다.",
           "sentiment": "neutral",
-          "as_of": "2026-10",
+          "as_of": "2024-10",
           "sources": [
-            "https://4000nom.tistory.com/1352"
+            "https://mobile.newsis.com/view_amp.html?ar_id=NISX20240315_0002662269",
+            "https://mobile.newsis.com/view/NISX20240315_0002662269",
+            "https://gopeak.tistory.com/712",
+            "https://www.idomin.com/news/articleView.html?idxno=906487"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "재약산 남동쪽 사면 해발 750m 부근의 사자평습지는 면적 약 0.58㎢로 국내 최대 산지습지이며 2006년 습지보호지역으로 지정되었다. 인근에는 약 40만㎡ 규모의 복원 억새밭과 데크 쉼터, 사자평 억새길 생태탐방로가 조성되어 있다.",
+          "sentiment": "good",
+          "as_of": "2024-10",
+          "sources": [
+            "https://ecotour.go.kr/front/tour/choice/detail/89",
+            "https://www.ecotour.go.kr/front/tour/choice/detail/89",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "얼음골 케이블카-사자봉-재약산 코스",
+          "topic": "난이도",
+          "text": "케이블카로 약 10분 만에 해발 1,020m 상부승강장에 오르면 천황산(사자봉)까지 고도차가 169m에 불과해 산길이 완만하다. 상부승강장에서 천황산·천황재·재약산·사자평 억새길을 도는 원점회귀 코스는 약 10.8km로 5시간 안팎 걸린다.",
+          "sentiment": "good",
+          "as_of": "2024-10",
+          "sources": [
+            "https://kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348",
+            "https://fmtview.com/285",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20241024.22012006348"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "표충사-재약산 코스",
+          "topic": "난이도",
+          "text": "표충사계곡 길은 계단과 너덜길이 많은 코스로 안내되며, 사자평 쪽 분기점을 지난 뒤에도 정상 방향으로 계단이 이어진다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.ohiking.today/course/view/399",
+            "https://ohiking.today/course/view/399"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "표충사-재약산 코스",
+          "topic": "편의시설",
+          "text": "표충사계곡 코스 안내에는 출발 지점인 표충사에 화장실이 표시돼 있다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.ohiking.today/course/view/399",
+            "https://ohiking.today/course/view/399"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "얼음골 케이블카-사자봉-재약산 코스",
+          "topic": "주차·교통",
+          "text": "한국관광공사 안내상 얼음골케이블카 운행 간격은 20분이다.",
+          "sentiment": "neutral",
+          "as_of": "2026-12",
+          "sources": [
+            "https://access.visitkorea.or.kr/ms/detail.do?cotId=d0c405a8-1c26-4dd4-804b-915e05322ca0"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "얼음골 케이블카-사자봉-재약산 코스",
+          "topic": "계절·시기",
+          "text": "얼음골케이블카 하행 막차는 2025년 10월 적용 기준 10월 1일~11월 15일 주말·공휴일 18:50(평일 17:50), 12~2월 16:50이다. 강풍·폭우·번개 등 기상이변 시 운행이 자동 중지돼 도보로 하산할 수 있다.",
+          "sentiment": "caution",
+          "as_of": "2025-10",
+          "sources": [
+            "http://icevalleycablecar.com/sub/sub02_01.php"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 1,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -11643,98 +11896,26 @@
     {
       "id": "jangansan",
       "name": "장안산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 14,
       "notes": [
         {
           "scope": "route",
           "route": "무룡고개-장안산 코스",
-          "topic": "위험구간",
-          "text": "2025년 12월 26일 산행에서는 등산로의 코코넛 매트 위에 눈이 얼어 상당히 미끄러웠으며, 산행자는 아이젠을 착용하고 이동했다.",
-          "sentiment": "caution",
-          "as_of": "2025-12",
-          "sources": [
-            "https://maxcamp.tistory.com/240",
-            "https://maxcamp.tistory.com/240?category=1192228"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "무룡고개-장안산 코스",
-          "topic": "조망·볼거리",
-          "text": "억새밭과 전망대 주변의 탁 트인 능선 조망이 여러 산행기에서 좋게 평가되며, 현장 기사에서는 특히 첫 번째 전망대 주변을 억새 풍경이 좋은 곳으로 꼽았다.",
-          "sentiment": "good",
-          "as_of": "2024-10",
-          "sources": [
-            "https://www.kmib.co.kr/article/view.asp?arcid=1729584070",
-            "https://v.daum.net/v/9nidYN1mJo",
-            "https://mingdaengg.tistory.com/27"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "무룡고개-장안산 코스",
-          "topic": "난이도",
-          "text": "2025년 12월 산행자는 최단코스임에도 정상까지 2~3차례 오르내림이 반복돼 예상보다 체력 소모가 있었다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2025-12",
-          "sources": [
-            "https://maxcamp.tistory.com/240",
-            "https://maxcamp.tistory.com/240?category=1192228"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "무룡고개-장안산 코스",
           "topic": "혼잡",
-          "text": "2024년 10월 현장 기사에서는 무룡고개 주차장이 억새철 주말에는 일찍 가득 찬다고 안내했다.",
-          "sentiment": "neutral",
+          "text": "억새철 주말에는 무룡고개 주차장이 이른 시간에 가득 찬다고 현장 여행기사에서 설명한다.",
+          "sentiment": "caution",
           "as_of": "2024-10",
           "sources": [
-            "https://www.kmib.co.kr/article/view.asp?arcid=1729584070",
-            "https://v.daum.net/v/9nidYN1mJo"
+            "https://fiesta.sano.co.kr/%EC%9E%A5%EC%88%98-%EC%9E%A5%EC%95%88%EC%82%B0-%EA%B0%80%EC%9D%84-%EC%96%B5%EC%83%88-%EB%AC%BC%EA%B2%B0-%EB%AC%B4%EB%A3%A1%EA%B3%A0%EA%B0%9C-%EB%93%B1%EC%82%B0%EB%A1%9C%EB%A1%9C-%EB%A7%8C%EB%82%98",
+            "https://ncms.nculture.org/mountain-n-spring/story/8227",
+            "https://www.kmib.co.kr/article/20241024500202"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "무룡고개-장안산 코스",
-          "topic": "주차·교통",
-          "text": "무룡고개에는 무료주차장이 마련돼 있다고 2024년 10월 기사에서 확인된다.",
-          "sentiment": "neutral",
-          "as_of": "2024-10",
-          "sources": [
-            "https://www.kmib.co.kr/article/view.asp?arcid=1729584070",
-            "https://v.daum.net/v/9nidYN1mJo"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11742,17 +11923,240 @@
           "scope": "route",
           "route": "무룡고개-장안산 코스",
           "topic": "편의시설",
-          "text": "2025년 12월 방문 당시 제1주차장 화장실은 동계 폐쇄 상태였으며, 제2주차장 화장실을 이용하라는 안내문이 있었다.",
-          "sentiment": "neutral",
-          "as_of": "2025-12",
+          "text": "무룡고개 주차장에 공중(간이)화장실이 마련되어 있으나, 등산로 중간 샘터는 물이 얕고 흐려 마시기 어렵고 매점도 없어 식수를 충분히 준비해야 한다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
           "sources": [
-            "https://maxcamp.tistory.com/240",
-            "https://maxcamp.tistory.com/240?category=1192228"
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283",
+            "https://dchoidy.tistory.com/12861149"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "덕산계곡 코스",
+          "topic": "위험구간",
+          "text": "정상에서 연주·범연동(덕산계곡) 방향으로 내려가는 하산길은 가파른 내리막에 흙이 많이 패이고 노면이 반질반질해 미끄럽다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283",
+            "https://w55ri5.tistory.com/1617"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "덕산계곡 코스",
+          "topic": "난이도",
+          "text": "장안산 정상 이정표에는 연주마을까지 3.4km로 적혀 있으나 장수군 걷기안내도(5.7km) 및 실제 GPS 기록(5.5km 이상)과 차이가 크므로 하산 시간을 여유 있게 잡아야 한다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283",
+            "https://w55ri5.tistory.com/1617"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "위험구간",
+          "text": "국립공원공단이 지리산과 덕유산을 오가는 반달가슴곰이 장안산 주변에서 확인되고 있다고 안내하며 무룡고개 제2주차장에 주의 안내판을 설치해 두었다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "덕산계곡 코스",
+          "topic": "위험구간",
+          "text": "덕산계곡 방화동생태길에서 계곡 너머로 오가는 목재다리는 안전 문제로 모두 폐쇄되어 있으며, 임도 끝에서 징검다리를 건너 용소로 가는 길은 돌길이라 주의해야 한다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "덕산계곡 코스",
+          "topic": "주차·교통",
+          "text": "덕산계곡 날머리인 연주마을(742번 지방도) 버스정류장에 하루 2회 시간표가 붙어 있으나 실제로는 몇 년 전 버스가 단선되어 운행하지 않는다. 대중교통 이용객은 택시를 불러야 하며, 장안산군립공원 주차장에서 장수 시내까지 약 15분(요금 약 13,000원) 걸린다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "무룡고개-장안산 코스",
+          "topic": "통제·예약",
+          "text": "무룡고개(장수 계남면 장안리~번암면 동화리)는 겨울철 폭설 시 교통이 통제될 수 있으며, 2025년 설 연휴 폭설 당시 1월 28일부터 2월 4일까지 통제되었다.",
+          "sentiment": "caution",
+          "as_of": "2025-02",
+          "sources": [
+            "https://news.tf.co.kr/read/national/2176060.htm"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "무룡고개-장안산 코스",
+          "topic": "조망·볼거리",
+          "text": "첫 번째 전망대 주변 억새밭은 현장 기사와 산행 후기에서 반복해서 좋은 감상 지점으로 꼽힌다.",
+          "sentiment": "good",
+          "as_of": "2026-09",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283",
+            "https://www.kmib.co.kr/article/20241024500202",
+            "https://www.ramblr.com/web/mymap/trip/973397/11010271"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상에서는 덕유산과 백운산, 지리산 방향의 산줄기가 펼쳐지며 여러 산행기에서 탁 트인 조망을 좋게 평가한다.",
+          "sentiment": "good",
+          "as_of": "2026-09",
+          "sources": [
+            "https://landyplay.com/%EC%9E%A5%EC%95%88%EC%82%B0-%EB%AC%B4%EB%A3%A1%EA%B3%A0%EA%B0%9C-%EC%B5%9C%EB%8B%A8%EC%BD%94%EC%8A%A4-%EC%99%95%EB%B3%B5-%EC%82%B0%ED%96%89",
+            "http://san.chosun.com/news/articleView.html?idxno=26283",
+            "https://www.ramblr.com/web/mymap/trip/973397/11010271"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "무룡고개-장안산 코스",
+          "topic": "계절·시기",
+          "text": "2017년 여행기사는 억새 절정을 10월 중순~하순으로 안내하며, 11월에도 볼 수 있지만 바람에 꽃이 떨어져 풍성함이 줄어든다고 설명한다.",
+          "sentiment": "neutral",
+          "as_of": "2017-12",
+          "sources": [
+            "https://www.maeili.com/cms/contents/contentsView.do?categoryCd1=13&categoryCd2=3&categoryCd3=0&gubn=&idx=2354&reCome=1",
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=67944539-2d81-482e-be60-e5283d1608f6",
+            "https://www.maeili.com/cms/contents/contentsView.do?categoryCd1=13&categoryCd2=3&categoryCd3=0&gubn=0&idx=2354&reCome=1"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "무룡고개-장안산 코스",
+          "topic": "난이도",
+          "text": "들머리인 무룡고개(지방도 743번 정점)가 해발 920m로 정상(1,237m)과의 고도차가 약 300m에 불과하다. 부드러운 능선 따라 약 40분이면 억새 전망대에 닿으며, 왕복 약 6.3km(2시간 20분 안팎)로 초보자도 비교적 수월하다.",
+          "sentiment": "good",
+          "as_of": "2026-11",
+          "sources": [
+            "https://sanguidekorea.com/ko/course/jangansan-muryeonggogae-wangbok",
+            "http://san.chosun.com/news/articleView.html?idxno=26283",
+            "https://dchoidy.tistory.com/12861149"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상은 작은 운동장처럼 평탄하고 사방이 트여 북쪽으로 덕유산 서봉·남덕유산, 동쪽으로 백두대간 백운산과 지리산 능선, 서쪽으로 금남호남정맥 산줄기가 조망된다.",
+          "sentiment": "good",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "억새는 10월 초에도 능선 전망대 일대에 넓게 펼쳐지며, 장안산 단풍은 10월 하순에 절정을 이룬다.",
+          "sentiment": "good",
+          "as_of": "2026-11",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=26283",
+            "http://san.chosun.com/news/articleView.html?idxno=26283"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -11761,42 +12165,45 @@
     {
       "id": "jeamsan",
       "name": "제암산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 12,
       "notes": [
         {
           "scope": "mountain",
           "route": null,
-          "topic": "통제·예약",
-          "text": "2026년 4월 19일 산행기에서 정상 임금바위에 암벽등반 금지 경고판이 붙어 있는 것이 확인됐다.",
+          "topic": "위험구간",
+          "text": "제암산 정상 임금바위(높이 약 30m)는 수직에 가까운 거친 암릉으로 고정 로프나 계단 같은 안전시설이 전혀 없으며, 바위 하단에 ‘암벽등반금지’ 경고문이 붙어 있다.",
           "sentiment": "caution",
-          "as_of": "2026-04",
+          "as_of": "2024-06",
           "sources": [
-            "https://editor8515.tistory.com/174"
+            "https://san.chosun.com/news/articleView.html?idxno=23712",
+            "http://san.chosun.com/news/articleView.html?idxno=23712",
+            "https://bungburi.tistory.com/12868896",
+            "https://m.newssearch.kr/news/view/1065588027763881"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "mountain",
           "route": null,
-          "topic": "편의시설",
-          "text": "임금바위 위 정상석과 별도로 바위 아래에도 정상 표지석이 있어, 암벽을 오르지 않고 기념사진을 남길 수 있다고 2026년 4월 산행기에서 확인된다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
+          "topic": "위험구간",
+          "text": "2023년 4월 현장 기록에서 정상 임금바위는 경사가 급하고 측면에 암벽등반 금지 안내판이 설치돼 있었다. 바위에 오르지 않는 탐방객을 위한 정상석이 아래쪽 우회 등산로에도 있다.",
+          "sentiment": "caution",
+          "as_of": "2023-04",
           "sources": [
-            "https://editor8515.tistory.com/174",
-            "https://kingcima.tistory.com/310"
+            "https://m.newssearch.kr/news/view/1065588027763881",
+            "https://newssearch.kr/news/view/1065582867666023"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11804,68 +12211,39 @@
           "scope": "route",
           "route": "제암산-사자산 철쭉 능선코스",
           "topic": "조망·볼거리",
-          "text": "곰재에서 철쭉평원·간재를 거쳐 사자산으로 이어지는 능선은 철쭉과 주변 조망을 함께 즐기는 구간으로 여러 산행기에서 좋게 평가됐다.",
+          "text": "간재에서 곰재산을 넘어 곰재로 이어지는 능선의 철쭉군락은 여러 현장 기사에서 대표 감상 구간으로 소개된다.",
           "sentiment": "good",
-          "as_of": "2026-04",
+          "as_of": "2018-05",
           "sources": [
-            "https://kingcima.tistory.com/310",
-            "https://bungburi.tistory.com/12868896"
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20040430.22029155149",
+            "http://san.chosun.com/news/articleView.html?idxno=11808",
+            "https://www.seoul.co.kr/news/life/travel-news/2010/05/13/20100513017005",
+            "https://www.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0002429337&SRS_CD=0000011756"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
-          "scope": "route",
-          "route": "곰재 최단코스",
-          "topic": "주차·교통",
-          "text": "2025년 11월 10일 산행기에서는 휴양림 안 곰재 주차장을 약 7대 주차할 수 있는 규모로 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2025-11",
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상부에서는 장흥·보성 들판과 남해 방향 조망이 펼쳐지며, 관광 안내와 현장 기사에서 반복해서 소개된다.",
+          "sentiment": "good",
+          "as_of": "2023-04",
           "sources": [
-            "https://kai36.tistory.com/564"
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20040430.22029155149",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20140502.22028184917",
+            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c8e2694e-9cfe-4e34-9f5a-9c5d7f5d383d",
+            "https://newssearch.kr/news/view/1065588027763881"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "곰재 최단코스",
-          "topic": "주차·교통",
-          "text": "보성군 관광 안내에는 제암산자연휴양림 소형 차량의 당일 주차요금이 3,000원으로 표시돼 있다.",
-          "sentiment": "neutral",
-          "as_of": null,
-          "sources": [
-            "https://www.boseong.go.kr/tour/theme/coursetour1/touristzone?idx=222&mode=view&search_board_id=LODG&search_cate1=01&search_type=title"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "제암산-사자산 철쭉 능선코스",
-          "topic": "난이도",
-          "text": "곰재에서 사자산까지는 오르내림이 있으며, 2026년 4월 후기에서는 철쭉평원을 지난 뒤 사자산으로 올라가는 구간에 오르막이 있다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-04",
-          "sources": [
-            "https://kingcima.tistory.com/310"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11873,16 +12251,164 @@
           "scope": "route",
           "route": "제암산-사자산 철쭉 능선코스",
           "topic": "계절·시기",
-          "text": "2023년 4월 30일에는 곰재산 일대 철쭉군락이 거의 만개했으나 냉해로 시든 꽃도 많았고, 제암산 정상에서 곰재로 향하는 등산로의 철쭉은 막 피기 시작한 상태였다.",
-          "sentiment": "neutral",
-          "as_of": "2023-04",
+          "text": "대규모 철쭉 군락지(철쭉평원)는 제암산 정상 주변이 아니라 곰재~곰재산~간재로 이어지는 약 1km 능선(수령 50년 이상 자연산 철쭉 약 10만 그루)에 형성되어 있으며, 보통 5월 초에 절정을 맞는다.",
+          "sentiment": "good",
+          "as_of": "2024-06",
           "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=23712",
+            "http://san.chosun.com/news/articleView.html?idxno=23712",
+            "http://san.chosun.com/news/articleView.html?idxno=11808",
+            "https://cms7832.tistory.com/522"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "제암산에는 정상석이 두 개 있어 임금바위 꼭대기에 ‘해발 807m’ 정상석이 있고, 암릉 등반이 어려운 탐방객을 위해 약 50m 떨어진 아래쪽 우회로에도 장흥군이 설치한 인증용 정상석이 있다.",
+          "sentiment": "neutral",
+          "as_of": "2024-06",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=23712",
+            "http://san.chosun.com/news/articleView.html?idxno=23712",
+            "https://m.newssearch.kr/news/view/1065588027763881"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "제암산-사자산 철쭉 능선코스",
+          "topic": "난이도",
+          "text": "제암산자연휴양림에서 제암산 정상으로 오르는 초반부(약 2시간)는 가파른 오르막이 계속 이어지지만, 제암산 이후 사자산으로 향하는 능선길은 고도차가 크지 않고 대체로 완만하다.",
+          "sentiment": "neutral",
+          "as_of": "2024-06",
+          "sources": [
+            "https://san.chosun.com/news/articleView.html?idxno=23712",
+            "http://san.chosun.com/news/articleView.html?idxno=23712",
+            "https://bungburi.tistory.com/12868896"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "편의시설",
+          "text": "제암산자연휴양림 내 잔디광장과 숲속휴양관 옆 건물에 화장실·식당·매점이 있으며, 지정 장소 예약자 외에는 취사가 금지된다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://mom-mom.net/travel/map/places/664bf6d613f2be67bf31f8db",
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d7fcc5d0-5487-4f64-91b0-ec198d2c7c09",
+            "https://mom-mom.net/travel/places/664bf6d613f2be67bf31f8db"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰재 최단코스",
+          "topic": "주차·교통",
+          "text": "보성군 관광 안내에는 제암산자연휴양림의 소형 차량 당일 주차요금이 3,000원으로 기재돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-12",
+          "sources": [
+            "https://www.boseong.go.kr/tour/theme/coursetour?idx=222&mode=view",
+            "https://www.badaon.or.kr/seantour_map/travel/destination/detail.do?destId=FCID111562"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰재 최단코스",
+          "topic": "난이도",
+          "text": "제암산자연휴양림 안쪽 곰재주차장에서 곰재사거리까지 도보 약 10분 거리이며, 곰재사거리에서 제암산 정상까지는 1.6km, 사자산까지는 2.3km로 능선 접근이 빠르다.",
+          "sentiment": "neutral",
+          "as_of": "2023-07",
+          "sources": [
+            "https://m.newssearch.kr/news/view/1065588027763881",
+            "http://www.sanaktour.com/mobile/mountain_infor.asp?catid=04&mtn_code=75"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰재 최단코스",
+          "topic": "난이도",
+          "text": "2004년 현장 산행기에서는 곰재에서 돌탑이 있는 형제바위 삼거리까지 약 30분 구간을 급경사 오르막으로 설명했다.",
+          "sentiment": "neutral",
+          "as_of": "2004-04",
+          "sources": [
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20040430.22029155149"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "제암산-사자산 철쭉 능선코스",
+          "topic": "계절·시기",
+          "text": "한국관광공사는 제암산 철쭉이 4월 하순부터 피기 시작해 5월 중순에 만개한다고 안내한다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c8e2694e-9cfe-4e34-9f5a-9c5d7f5d383d"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "제암산-사자산 철쭉 능선코스",
+          "topic": "계절·시기",
+          "text": "2023년 4월 말과 2024년 봄 산행기 모두 냉해로 철쭉 개화율이 예년보다 떨어지거나 이미 시든 꽃이 많았다고 전하므로, 방문 전 당해 개화 상황을 확인하는 것이 좋다.",
+          "sentiment": "caution",
+          "as_of": "2024-06",
+          "sources": [
+            "http://san.chosun.com/news/articleView.html?idxno=23712",
             "https://bungburi.tistory.com/12868896"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 1,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -11891,59 +12417,99 @@
     {
       "id": "jeoksangsan",
       "name": "적상산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 10,
       "notes": [
+        {
+          "scope": "route",
+          "route": "안국사-안렴대-향로봉",
+          "topic": "위험구간",
+          "text": "안렴대는 정상 남쪽의 층암절벽 위에 있으며, 무주군 안내는 주변이 깊은 낭떠러지라고 설명한다. 전망 지점의 절벽 가장자리에서 추락에 주의해야 한다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://tour.muju.go.kr/tour/selectTourCntntsDetail.do?key=470&tourNo=131",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEjzbQOSkJU7ljxjpf7J3DcZiGXN6T8jIgDYZc7XxAbi5YX4YR8kUw-nWeUsrqC756smA2DX2nu9gTjsorywOa3W8rLyOovYDSZ6wnN6LSAdR--xpVPhqeAdBde59YFCdpW2-ErzK0YapGLlsiA7hts-B0LXiVqQ6FOLKVoqKKXpqT291M8ggcGA==",
+            "https://tour.muju.go.kr/tour/selectTourCntntsDetail.do?ctgryNo=&key=723&pageIndex=51&searchCnd=all&searchKrwd=&sortTy=&tourNo=1324"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
         {
           "scope": "mountain",
           "route": null,
           "topic": "통제·예약",
-          "text": "적상산 기봉 정상부는 통신·홍수예보시설 때문에 접근이 제한되어 있으며, 산행 후기에서는 향로봉을 정상 인증 지점으로 안내한다.",
-          "sentiment": "caution",
-          "as_of": "2025-12",
-          "sources": [
-            "https://jungwa686.tistory.com/15974417",
-            "https://maxcamp.tistory.com/241"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "치목마을-송대폭포-안렴대-향로봉",
-          "topic": "위험구간",
-          "text": "송대폭포로 접근하며 수직 절벽 아래를 지나는 구간에 급경사지 낙석위험 경고문이 있었다고 기록돼 있다.",
-          "sentiment": "caution",
-          "as_of": "2025-10",
-          "sources": [
-            "https://jungwa686.tistory.com/15974417"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "치목마을-송대폭포-안렴대-향로봉",
-          "topic": "통제·예약",
-          "text": "2026년 산불조심기간 통제현황에는 치목~안국사가 통제구간으로 포함돼 있으며, 가을 통제기간은 11월 15일~12월 15일로 제시돼 있다.",
+          "text": "겨울철 도로 결빙과 해빙기 낙석 위험으로 머루와인동굴 상단 주차장에서 안국사·전망대 진입도로 약 7.3km가 2026년 11월 19일부터 2027년 4월 6일까지 통제된다. 기상 상황에 따라 기간이 변동될 수 있으며 허가받은 사찰 방문 등 관계자와 업무용 차량만 통행할 수 있다.",
           "sentiment": "caution",
           "as_of": "2026-11",
           "sources": [
-            "https://hiking.kworks.co.kr/file/2026%EB%85%84%20%EC%82%B0%EB%B6%88%EC%A1%B0%EC%8B%AC%EA%B8%B0%EA%B0%84%20%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90%20%ED%83%90%EB%B0%A9%EB%A1%9C%20%ED%86%B5%EC%A0%9C%20%ED%98%84%ED%99%A9.pdf"
+            "https://tour.muju.go.kr/tour/selectBbsNttView.do?bbsNo=9&integrDeptCode=&key=124&nttNo=15732&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH76C70oFldvjYugWQ0ybF69h0y9_T1h7ZBk-kvKQgHXnXQ_LXe92qnywBFOBsIeLE9-bkgxdeuNrcwYGTEua-OmuRzdtYgFwUQvV0Gw3qrWx3kPSS6wsRYbz8pRqMNzapzc029VG3_lCesXPFTqNkfBbyqzbdorigT7K8JeMxa12uCZ71mI1wRw0gQTLJH-YY_3hn9htuYm8f1a4T5inu6iJSgdqr6Wk-2INFIEBLWuGBrbn3hSAjHosDEPWvt0M47eJOAMhI=",
+            "https://tour.muju.go.kr/tour/selectBbsNttView.do?key=124&bbsNo=9&nttNo=15732"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "위험구간",
+          "text": "국립공원공단은 적상산을 낙석이 자주 발생하는 지역으로 안내하며, 주변을 살피면서 탐방하도록 주의를 당부한다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V005",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa-arw0d_eG06AZoQrYVRqsyC7Ogo6hjJsIpc-vOq9eNHrVn92DjQf9HS_eD0UN-0XpKQbP74FFD8sVceh2MUZGOkksLY03THqNmtUFzzuNPmUH2OZ3w0xD3UfXyo7_eUZAvGUaopWCcbb6A6J6Q=="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "서창마을-안국사-향로봉 코스",
+          "topic": "통제·예약",
+          "text": "공단 서창코스 안내의 입산 가능 시간은 11~3월 05~14시, 4~10월 04~15시다. 제한 시각은 사무소 운영에 따라 조정될 수 있다고 명시돼 있다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V005",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbd0e1Da5Wx99DlnLCqVLZmiHBPn7nUaijatJKjlPyOWlUokvpJmx-aKGTkmWmX1Omz70Pf0hQAV0IdXdq5q6PAdW83tXO-YdM2TkBANkDt2Joy4Oc95VHJziPsUhsIP1dnJ0pWCVPcJ13LxTOsTOqYNSj4TISkf4iZAfRr50RyX39hIdkum-d5UjGXQ=="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "주차·교통",
+          "text": "적상호와 안국사 주차장으로 오르는 진입도로는 양수발전소 작업로로 조성되어 경사가 심하고 구불구불하므로 노면이 미끄러울 때 주의가 필요하다.",
+          "sentiment": "caution",
+          "as_of": "2026-05",
+          "sources": [
+            "https://koreahike.com/%EC%A0%81%EC%83%81%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1bt0y63oMVxzZk7NwXMZGwlXUqTJU_Xd76tORsm3aI8OMK2u_AWDXuPwOJkUztnEYB4JskliQiWFBtrJvj0qqo6HCAwR5rtf6imQngMsrpk7PsBo0JWmAxTSo8bJW-YtLMerLLzhODy_qjmZkiKjzd9ca7e5RKbORwXlnV41FnbdFkNBBT48fejPqrg=="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -11951,69 +12517,169 @@
           "scope": "route",
           "route": "안국사-안렴대-향로봉",
           "topic": "조망·볼거리",
-          "text": "안렴대는 수목에 가리는 구간이 많은 적상산에서 시야가 트이는 곳으로, 여러 산행 후기에서 산행 중 가장 조망이 좋았던 지점으로 꼽힌다.",
+          "text": "안렴대는 덕유산 능선 조망 지점으로 공단 안내와 여행 기사에 함께 소개된다. 기사에서는 향적봉에서 남덕유산까지 이어지는 능선을 볼 수 있다고 설명한다.",
           "sentiment": "good",
-          "as_of": "2026-08",
+          "as_of": null,
           "sources": [
-            "https://naturis.tistory.com/3488",
-            "https://jungwa686.tistory.com/15974417",
-            "https://maxcamp.tistory.com/241"
+            "https://m.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01662966622583712",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhpqaNHMfZeM_gKFb5yLY0NKzN4ZqCNBoGNQ3si0mBMLvCUUBJfAfng6EKYaSnswHUpnos_iIjVY0DxObG7ulNR-UIeqJ_6XtgWdmSRfsLIW6_zT0J1PSD9uaR",
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V005",
+            "https://www.famtimes.co.kr/news/articleView.html?idxno=703103"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "암벽 주변 단풍나무가 붉게 물드는 가을 풍경이 국립공원공단과 무주군 안내에서 공통으로 강조된다.",
+          "sentiment": "good",
+          "as_of": null,
+          "sources": [
+            "https://tour.muju.go.kr/tour/selectTourCntntsDetail.do?key=470&tourNo=131",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPY-DK6EV3P33EvuYpOu2YMv5Fm6J8NeKwWAfhHObEuQiAnU31t4D9HGNToTRIWoDDRXlvFccVh-Q0dK8W9h4LNkcF_RDuHvnny8c2hCm4WjAUPw-PE2VTnIvf4zO9t81ajTgQfjcLI1rnG2I9LolhLBMsTY5GLaKntPVwQNoRybAUG1txQBpCJg==",
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V005",
+            "https://tour.muju.go.kr/tour/selectTourCntntsDetail.do?ctgryNo=&key=723&pageIndex=51&searchCnd=all&searchKrwd=&sortTy=&tourNo=1324"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "적상산 정상부(1,034m)는 통신시설이 위치해 일반 탐방로가 우회·출입 제한되므로, 등산객은 해발 1,024m 향로봉을 실질적인 정상으로 오른다.",
+          "sentiment": "neutral",
+          "as_of": "2023-11",
+          "sources": [
+            "https://koreahike.com/%EC%A0%81%EC%83%81%EC%82%B0-%EB%93%B1%EC%82%B0%EC%BD%94%EC%8A%A4",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5syljBZMQ74D-609pFkzNeuDlLoFctKLhPFq2JWZAjZA87U2FQXcNYR8sriOwRrIWt3imMfEgvzV730EajCIc5kk6dRxvQ7QIwT8aKqxMyFVh-m9fqBI2yrMT70EG-6ddtwz5EK0aJcPpBfX37YQ5NrQ6movjy9jjA81SZhN3jIB1brNh1RG2Xsu_P3g=",
+            "https://mountaintraveler.tistory.com/70",
+            "https://jameslim.tistory.com/16054094"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "서창마을-안국사-향로봉 코스",
-          "topic": "주차·교통",
-          "text": "2026년 8월 게시된 후기에서는 정오 무렵 서창마을의 작은 무료 주차장 주변에 갓길 주차 차량이 많았다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2026-08",
-          "sources": [
-            "https://naturis.tistory.com/3488"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "치목마을-송대폭포-안렴대-향로봉",
-          "topic": "주차·교통",
-          "text": "치목버스정류장 옆 주차장에서 마을을 통과해 등산로 입구까지 걸어서 약 8분이 걸렸다는 산행 기록이 있다.",
-          "sentiment": "neutral",
-          "as_of": "2025-10",
-          "sources": [
-            "https://jungwa686.tistory.com/15974417"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "치목마을-송대폭포-안렴대-향로봉",
           "topic": "난이도",
-          "text": "치목마을에서 안국사까지 고도를 급하게 올리는 반면, 안국사 이후 안렴대~향로봉 구간은 거의 평지처럼 완만했다는 후기다.",
+          "text": "공단은 서창코스를 보통 난이도로 안내하지만, 장도바위를 지나 적상산성 서문까지는 오르막이 이어진다. 서문을 지나면서 경사가 완만해진다.",
           "sentiment": "neutral",
-          "as_of": "2025-10",
+          "as_of": null,
           "sources": [
-            "https://jungwa686.tistory.com/15974417"
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120800&vcursId=120800V005",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZUhsRGoDxWf7cimME2e3nzJrQQ9btsilHULQNq5Qx9zVWYs_gF3Ic1Bv3H3rL8h1A6nuum3mclzil5Anh1MUed9iKQC7g05zn86BIMxOaA4H_VMBetpxU0FoYubxLHoE6iEQMvCiEXQcmztwz"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "치목마을-송대폭포-안렴대-향로봉",
+          "topic": "주차·교통",
+          "text": "무주군은 차량 접근 시 치목터널을 지난 약 300m 지점에서 치목마을로 좌회전하고, 마을에 주차한 뒤 송대폭포로 접근하도록 안내한다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://tour.muju.go.kr/reserveuser/selectTourCntntsDetail.do?key=487&tourNo=135",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_lejL23Z_aCYGrGKOZsLpNkktqodjqxtskj8n4fFI5KhqX2ec4UZ2A5lgFZwfkKbHVWFvAgO4a-PRyepdyOtenRrjj8bJUaXyW0bR_kbfKv-aaIbffTHNeK0N29U9S4Gjp8LgtNUDYHoh7B331CakN55DDWur69LHoHjXF0_o"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "안국사-안렴대-향로봉",
+          "topic": "조망·볼거리",
+          "text": "향로봉은 무주 방면 한쪽으로만 조망이 트이는 반면, 남쪽 층암절벽 위 안렴대는 덕유산 주능선과 진안 운장산·구봉산, 무주군 적상면 일대까지 탁 트인 조망을 볼 수 있다.",
+          "sentiment": "good",
+          "as_of": "2023-11",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBMGM1RrEjICfuHftwSdYag_CGRHJOV_9Umn2p0zuit4wshKRyGFlBaNAlZSCkor4UrbxCMxPAN9K8EORYJ-yWC4j1mRUNJXpQuwbLxI8squBkOf61td1rnsMSCgw=",
+            "https://mountaintraveler.tistory.com/70",
+            "https://jameslim.tistory.com/16054094"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 1,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "치목마을-송대폭포-안렴대-향로봉",
+          "topic": "조망·볼거리",
+          "text": "적상면 괴목리 치목마을에서 오르는 길에 자리한 송대폭포는 송림 사이 층층바위 암반 위로 물줄기가 떨어지며, 겨울철에는 빙벽이 형성되기도 한다.",
+          "sentiment": "good",
+          "as_of": "2018-01",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh3VQJxlznHurRiKkISrl2G3skZoBBJG3qkgvi9cP2dFSGkN62y3Hakbm_g_qih0KRD3YyklKX5-GSj9VUbrA8a0SohWWb5i5updI0OS7H0LZRb_SMvxV4zNl8VxmDj6fl-YW6hBu_krlT9SzCNM5HxaSZEgSePTcJ-eXOxn4Z",
+            "https://tour.muju.go.kr/tour/selectTourCntntsDetail.do?key=506&tourNo=135",
+            "https://jameslim.tistory.com/16054094"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "안국사-안렴대-향로봉",
+          "topic": "난이도",
+          "text": "안국사 주차장(들머리 고도 약 930m)에서 출발하면 향로봉까지 약 28분, 향로봉과 안렴대를 모두 돌아오는 거리가 약 4.22km(약 1시간 10분)로 산책 수준에 가까운 최단 코스다.",
+          "sentiment": "good",
+          "as_of": "2023-11",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFftPJIuKKKgTDSOK-CzvC0vaXcyHX8pThkcKbpj0X6HRRJgN5n5IgulYo_dV4_v2Jk79ZFmzx4Wpv8BTs8NPMG8csWbAW9WkJ6LPu0GS7Y2mTMu8Kw4_FYbrTHLHE=",
+            "https://mountaintraveler.tistory.com/70"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "서창마을-안국사-향로봉 코스",
+          "topic": "난이도",
+          "text": "서창공원지킴터에서 장도바위와 적상산성 서문을 지나 향로봉삼거리까지 오르는 길은 능선이 급해지는 구간에서 지그재그로 돌아 오르며, 주능선에 올라선 뒤 향로봉 구간은 거의 평지 수준이다.",
+          "sentiment": "neutral",
+          "as_of": "2018-01",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2LZtinOpjIF1ba3ULGya3ozXOR53Kw4oAHfLfnPlGEpC21KjBPOf3rH1RIx81j4HGxpFJLZ8wxji1pRuj2anPKUhEoZRFQmUUW5i7ISIKtRlf304zCC_RtQc=",
+            "https://jameslim.tistory.com/16054094"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -12022,109 +12688,27 @@
     {
       "id": "jeombongsan",
       "name": "점봉산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 14,
       "notes": [
         {
           "scope": "route",
-          "route": "곰배골 코스",
-          "topic": "통제·예약",
-          "text": "국립공원공단 곰배골 탐방로는 예약제로 운영하며 인터넷 예약 또는 현장 접수를 받는다. 예약정원은 350명이다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B03&prdDvcd=T"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
           "route": "곰배령 산림생태탐방 코스",
           "topic": "통제·예약",
-          "text": "산림청 탐방로는 예약자와 동행자 모두 신분증으로 예약정보를 확인한 뒤 입산허가증을 받아야 하며, 신분증이 없으면 탐방할 수 없다.",
+          "text": "산림청 관할 코스는 숲나들e에서 1일 인터넷 선착순 450명 사전 예약제로 무료 운영되며 매주 월·화요일은 휴무다. 예약자와 동행자 모두 신분증을 지참해야 점봉산산림생태관리센터에서 입산허가증을 받을 수 있고 미지참 시 탐방이 불가하다.",
           "sentiment": "caution",
-          "as_of": null,
+          "as_of": "2026-12",
           "sources": [
+            "https://www.foresttrip.go.kr/pot/rm/ug/selectRsrvtTermsView.do?hmpgId=ID05030005&menuId=004004003&ruleId=210",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcogHlIIOdOtBkjehs5nlxbJ0s2HDCXtc8P6_FJ--AY7pJ-WQfl0BUxYPV7PW-_9FMerOuzJt0WDN65hmw934f9-FM2sIWA5x0QvdKft1QLuiEe3aJYIEKFWuCT23MzC2RhNfM48vHkP6g-HTXHvqEbyI=",
+            "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID05030005",
             "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "곰배령 산림생태탐방 코스",
-          "topic": "난이도",
-          "text": "하산 전용 코스2는 편도 5.4km·약 2시간의 중상급 구간이다. 하산길에도 오르막과 내리막이 반복돼 공식 안내에서 안전사고 위험을 명시한다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "곰배령 산림생태탐방 코스",
-          "topic": "통제·예약",
-          "text": "산림청 탐방로로 올라간 뒤 곰배령 정상부에서 국립공원 곰배골 탐방로로 넘어가 하산하는 것은 통제된다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "곰배령 산림생태탐방 코스",
-          "topic": "계절·시기",
-          "text": "산림청은 2026년 11월 1일~12월 15일 가을철 산불조심기간에 곰배령 탐방을 전면 통제한다고 공지했다.",
-          "sentiment": "caution",
-          "as_of": "2026-10",
-          "sources": [
-            "https://www.foresttrip.go.kr/pot/cc/nm/selectNticBbrssDtlView.do?bbrssMsterId=BBRSSMSTER_00000051&hmpgId=ID05030005&menuId=005001&twbbsId=278127"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "곰배령 산림생태탐방 코스",
-          "topic": "위험구간",
-          "text": "산림청 탐방로는 겨울철 아이젠 미착용자의 입산을 허용하지 않는다고 공식 유의사항에 명시한다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12132,33 +12716,152 @@
           "scope": "route",
           "route": "점봉산분소-곰배골-곰배령",
           "topic": "주차·교통",
-          "text": "공단 안내의 출발지는 인제군 인제읍 곰배골길 203 점봉산분소이며, 주차시설은 점봉산분소 주차장으로 안내돼 있다.",
-          "sentiment": "neutral",
+          "text": "곰배골 출발지인 점봉산분소(인제읍 곰배골길 203, 자체 주차장 보유)는 산림청 점봉산산림생태관리센터(기린면 곰배령길 20)와 위치가 다르므로 예약한 코스의 주소를 확인해 이동해야 한다.",
+          "sentiment": "caution",
           "as_of": null,
           "sources": [
-            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B03&prdDvcd=T"
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B03",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGchlddtqy2ZYK5TTRiH1n-tsEdqt0GYtoYo_YA94k1TvA3X07g_K8F2zB85HU2eVgqpRe5Vhk-hhGnR2AU-cu71Om0RmQa5wWpikyKZa2czIec92o2hjCbdPgCXymHAVfkE84f42OfOMX66hMSiRkvtk=",
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?prdDvcd=T&parkId=B03",
+            "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID05030005"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
-          "route": "곰배골 코스",
-          "topic": "난이도",
-          "text": "2023년 4월 30일 후기에서는 곰배령까지 900m 남은 제2쉼터 이후 급한 오르막이 시작됐고, 정상까지 약 30분 동안 여러 차례 쉬어야 했다고 기록했다.",
-          "sentiment": "neutral",
-          "as_of": "2023-04",
+          "route": "곰배령 산림생태탐방 코스",
+          "topic": "통제·예약",
+          "text": "산림청 탐방로는 출발 전 점봉산산림생태관리센터에서 예약정보와 신분증을 확인해 입산허가증을 받는다. 신분증을 지참하지 않으면 탐방할 수 없다.",
+          "sentiment": "caution",
+          "as_of": null,
           "sources": [
-            "https://tks042.tistory.com/12362794"
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002008001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ7ampjtP9_WZ2gASIYmd7XkBiTtYpWrSAZmh_BIHZpXffKappcLbVJF1DdHWq_4DfxR77Xhti8hhSIf6-iLcblmu33j_4UFlsCgEDsJ8kEHgDH_KnL9v50DpFWxHD2Lh27EvhP6zE063TkKgBQOwlPqqD9hsFXGj608OOqchmNnd_gQ==",
+            "https://foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002002001"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰배령 산림생태탐방 코스",
+          "topic": "통제·예약",
+          "text": "산림청 탐방로로 올라간 뒤 곰배령에서 국립공원 곰배골 탐방로로 넘어가 하산하는 것은 통제된다. 출발한 산림청 관리센터 방향으로 돌아와야 한다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002008001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTMYq7zOq3IGya5WG7LS3aX--1fAmnZB8-lWtJW9y6UX8L8H_e4JZSBeq0xqwIpXSr1A9a1B3YizYOiNLV9tFdy8sNTjM_J58S6rkplDM2HUqmbfDYgvcy0kTlr9Qlvv2H9L4gHSqRGvM9jQsjo7Ki4DF6g_be_ZtIG8UJ16pc2Y-8YhvSdxrh",
+            "https://foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002002001"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰배령 산림생태탐방 코스",
+          "topic": "통제·예약",
+          "text": "강선마을을 지난 1코스 중간초소에서는 낮 12시부터 곰배령 방향 입산을 통제한다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002008001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA2cciRUDH0LV7c7KcOqMBBaaDbNKcV6ABrh2xqRonnkNufNTcZqgEs2BMYsYKPVooGtISjXBe_2OTXvU4YZNakCTuLvR4hzH_XVLrpS_cEvH4HqqB5SnO0v_8-jylL1bWI3snwe-bifceQvgMFFEesn3KnxBp8pofvoKLBBV8M8TbGQ==",
+            "https://foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002002001"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "점봉산은 1987년부터 산림유전자원보호구역으로 지정되어 연중 입산이 통제되며, 지정된 곰배령 생태탐방 구간만 사전 예약을 통해 출입할 수 있다.",
+          "sentiment": "caution",
+          "as_of": "2024-06",
+          "sources": [
+            "https://www.hankyung.com/article/2024071536391",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJIdvuIWnf_8OzxvcGJyx97a571zcS32s0gA68CMThK6I0Z4962atwk-LsV8ZazODtqoli-viGFgziY-AILJ9-smL2HZ5SU4SABE90cpwhCnmHO1zIC3FMTLjJgzthJk69Qj3NHUK21HP47pgXDEgy_xRSh9l9_fKDHHVHLK6mEZnwN8uYvEp9_OqccmCv6WyQxnIox-s=",
+            "http://www.news-report.co.kr/news/articleView.html?idxno=3175"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "계절·시기",
+          "text": "곰배령 탐방로는 가을철 산불조심기간(11월 1일~12월 15일)에 산림청과 국립공원 구간 모두 출입이 전면 통제되며, 폭설 등 기상특보 시에도 통제된다(2026년 12월 16~20일 폭설로 통제).",
+          "sentiment": "caution",
+          "as_of": "2026-12",
+          "sources": [
+            "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID05030005",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5_31No7rDRZS7ilZGjT489Xm1qBPtraHs2E6CuL4iwbzJROs2zAN1HrVq9-dTPVWK_6nz5lhSPLtYTszro9FMHeP68cL54TYtwQcFB81Efc5ASA==",
+            "https://www.ytn.co.kr/_ln/0115_202611131026263053"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰배령 산림생태탐방 코스",
+          "topic": "통제·예약",
+          "text": "입산 시작 시각은 하절기(4월 21일~10월 31일) 9·10·11시, 동절기(12월 16일~2월 28일) 10·11시이며 코스1 중간초소는 12시 이후 입산이 통제된다. 곰배령 정상부는 코스1 14시, 코스2 13시 30분에 마감되고 설악산 곰배골로의 교차 하산은 통제된다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002008001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1z01g_jVTdenGtyy-c9zgryhCq4JY9kk5KQzzLAMDqX8-DRJVclbQRVuV_CVORwah5yIgbE52tSs6DoUZQ_q62F2LgPVWEkdjh6bGb2u76n8IaAFO6iGw_Izgj9tlXEEOQtzt8sehPMuVmHQJ4BTEa26l9FH0hH-AUDcERXoTUD4CEAquHpc=",
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰배령 산림생태탐방 코스",
+          "topic": "위험구간",
+          "text": "하산 전용인 코스2(편도 5.4km, 약 2시간, 중상급)는 오르막과 내리막이 반복되어 안전사고 위험이 있으므로, 체력에 따라 완만한 코스1(편도 5.1km, 중급)으로 하산할 수 있다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002008001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5ejpud3Eg2iAzyqvfiwELCUMQRtFUCmTfPn1LD-W4mtIYhcNZSkmBB1Hk2BAcIpL-TdE26UL4aT_VNbElfoQ1_PfE7_ek0b3PcQbIQABtMPGGpNoAkyZXtVltuk3PUECt85WvebGvFbCoapgI4R4vu8MTYjb5Q4O3HQeOvrhVUjbG",
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12166,33 +12869,93 @@
           "scope": "route",
           "route": "곰배령 산림생태탐방 코스",
           "topic": "편의시설",
-          "text": "숲나들e 공식 안내는 출발 후 약 4시간의 탐방 동안 화장실이 없으므로 출발 전에 이용하도록 안내한다.",
-          "sentiment": "neutral",
+          "text": "출발 후 탐방하는 약 4시간(왕복 10.5km) 동안 화장실이 없으므로 출발 전 미리 이용해야 한다.",
+          "sentiment": "caution",
           "as_of": null,
           "sources": [
+            "https://www.foresttrip.go.kr/pot/rm/ug/selectRsrvtTermsView.do?hmpgId=ID05030005&menuId=004005&ruleId=208",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYkwNUeQ4QT8zrG2-SiHAAaLQoS5WS4AfynqPjoUsGfZ35drR2Tb_18c5l2foWpSkYlWVLIEnwgEa-Hg-UaJSYZprEm4f1jKF2cqO2B5DYjEkBvPNRGzCd2_ueCMvCZXIJ46YmnQ1v9Kw2ZcX7K6lZPtPwJDoMegyW8xunA8nmspqqWg==",
             "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "점봉산분소-곰배골-곰배령",
+          "topic": "통제·예약",
+          "text": "설악산국립공원 관할 곰배골 탐방로(편도 3.7km, 왕복 4시간)는 국립공원공단 예약시스템에서 별도로 접수(인터넷 예약·현장 접수, 정원 350명)하며, 매주 월·화요일과 산불방지기간을 제외하고 9~14시(입장마감 11시)에 운영된다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B03",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ofW-mjcKqsKu3lFmo00dRXo9voEH0WYSR3NNdsDSny-bqAcg0NxcUWsMmdadVAokeXAIEDC46hFqgUjTzUh3qU5_TiT-KeDaW39ajlKYSwpWxpQ30lnQm0vyVRWZrhR2BIWfOocRgDrb40GxexAJ0ejJH5-_tkyhMAT4YZtiqDuSoLs=",
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?prdDvcd=T&parkId=B03"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰배골 코스",
+          "topic": "통제·예약",
+          "text": "국립공원 곰배골 탐방은 공단 예약시스템의 인터넷 예약과 현장 접수로 운영되며, 예약정원은 350명이다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://reservation.knps.or.kr/contents/T/serviceGuide.do?parkId=B03",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt9iWxqcvmooiDTMb_pGj4CRtwew-r_ABfNoUXd6UrT2Kua_NF8RoDp0vh2n6mJrxQ9_edgzGsenVygzW6YSMytBCGNJwrFDh0HreXpR1SOEhVrBCzDpuKi-ucKeBHHYd5DyAU2rqm3Ugng-MkXv5Yl05AZVt_l1k6hIfFzKkIaYN498w="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "곰배령 산림생태탐방 코스",
-          "topic": "주차·교통",
-          "text": "숲나들e 안내상 현리시외버스터미널~진동2리 설피밭 버스는 하루 3회 운행한다. 해당 버스로는 입산 마감인 11시 이전 관리센터 도착이 불가능해 대중교통 당일 탐방이 어렵다고 설명한다.",
+          "topic": "난이도",
+          "text": "하산전용 2코스는 내려가기만 하는 길이 아니라 오르막과 내리막이 반복된다. 산림청은 5.4km·약 2시간·중상급으로 안내해, 1코스의 중급보다 높게 분류한다.",
           "sentiment": "neutral",
           "as_of": null,
           "sources": [
-            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=FRTRL"
+            "https://www.foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002008001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWzKm52lZGMI7NJ3ZizGA_hxenGo0IrBA9go0SJz6rabsOeUuK578z2ERw_-ZJAJOFX63u5a1zYuEOjXm8HJg2DqW-ef2SPdCOuNOQm6p5SeB0TF54CNn85dDYL7cMtE9oZwdVyZYsO08RcJFvT5JRmA0_qcZeFlUqR2-JYwUCcSOWb6ms_xDULGXe6PeY3-jImIGOiEg=",
+            "https://foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002002001"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "곰배령 산림생태탐방 코스",
+          "topic": "조망·볼거리",
+          "text": "해발 1,164m 곰배령 정상부의 초원과 야생화 군락은 산림청 안내와 한국관광공사 탐방 기사에서 공통으로 소개하는 관찰 지점이다.",
+          "sentiment": "good",
+          "as_of": null,
+          "sources": [
+            "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=f0a321dc-625d-43cf-a5de-212146590ede",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB_2imQz7Ij2FHd7i2gGVt-FoJgRe8p4WtXABbbkZDHZdnV0e0ws5uKL-u8zwgcmPM61s1CQJo4VL68u1VKWfvgWIc81j9cw6tAbQap6kzUp0tDz8lLmDCWRhUZt6C1Fu9bmuK1jHmVR_LASPnaNDXQibWRiO0HyYtSL-ZWUKg5XBBEWKeOFOACIgFSEK46e_ibty98g==",
+            "https://foresttrip.go.kr/pot/frtrl/et/selectEcoTravelDtl1.do?hmpgId=ID05030005&menuId=002002001"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -12201,24 +12964,26 @@
     {
       "id": "jinaksan",
       "name": "진악산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 10,
       "notes": [
         {
           "scope": "route",
-          "route": "개삼터공원-정상 코스",
+          "route": "수리넘어재-정상 코스",
           "topic": "위험구간",
-          "text": "정상에서 개삼터 방향으로 내려가는 초반은 고도를 약 300m 낮추는 급경사이며 밧줄 구간이 있다고 기록돼 있다.",
+          "text": "진악산광장 코스는 초입이 완만하지만 정상부에 다가갈수록 경사가 심해지고 바위와 돌이 많아 발밑 주의가 필요하다.",
           "sentiment": "caution",
-          "as_of": "2026-09",
+          "as_of": "2024-04",
           "sources": [
-            "https://busormorme.tistory.com/676"
+            "https://www.yeongnam.com/web/view.php?key=20160819.010380821460001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb_IDigPE6Q85MQW4jPdGJPDu2mAY3PiNl8O8E7064PG4jwcs8Q1sK-gqPGK-g4MJboHvnSodlZym0F7n2n9NMe-NytmTRYWlszP7fZV9z6mbdY1MeV_C1NiEUzOi7kZve7uy0TP2Oqr9ASzF_hFyk_sFlmWEMtDHi3f6PVSSN5U9YBzfUztAub-8BB5mQmJ3-hAsvCpx-IN0k2NBe-uQ=",
+            "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0002079854&menuNo=500190&layerType=all&edate=2025-05-08&sdate=2024-05-08&pageIndex=1"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12226,52 +12991,90 @@
           "scope": "route",
           "route": "개삼터공원-정상 코스",
           "topic": "위험구간",
-          "text": "2026년 11월 21일 후기에서는 정상에서 개삼터로 하산하는 계단에 낙엽이 쌓여 미끄러웠다고 기록했다.",
+          "text": "정상에서 개삼저수지로 내려가는 비조봉 능선은 가파르고 바윗길이 섞여 있어, 현장 산행 기사에서도 주의 구간으로 지목한다.",
           "sentiment": "caution",
-          "as_of": "2026-11",
+          "as_of": "2022-01",
           "sources": [
-            "https://ckc12190.tistory.com/673"
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWf9R7lcoeENZ1-IJOGiDp_Ohwv_WOgH4qdf5zaNT618lt2PkC8AtMfpuZAtJPN56_pcIWBwdlScAQ1rPISXsQN_jPwzRCW4EVKToojm6fukXTyXDAoxFD0zKoOWMuiwLHO1n54AEVNiDa6hE6U3q3IOs-9GEFErx-ixIprPEFqtK9HtgB6qUHQwY="
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "보석사-도구통바위-진악산 정상-진악광장",
-          "topic": "조망·볼거리",
-          "text": "도구통바위~물굴봉~정상 능선은 시야가 트이는 구간으로 반복 언급된다. 금산군은 개삼터와 천등산·대둔산 조망을 소개하고, 현장 후기는 정상보다 능선길 조망이 더 좋았다고 평가했다.",
-          "sentiment": "good",
-          "as_of": "2026-09",
+          "topic": "위험구간",
+          "text": "2016년 산행 기록에서는 도구통바위에서 보석사 계곡 방향으로 이어지는 사면길이 너덜길이라 발 디딤을 조심해야 한다고 설명한다.",
+          "sentiment": "caution",
+          "as_of": "2016-08",
           "sources": [
-            "https://geumsan.go.kr/tour/html/sub02/020603.html",
-            "https://busormorme.tistory.com/676"
+            "https://www.yeongnam.com/web/view.php?key=20160819.010380821460001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo76FJHPVL4FORLG5bFYdH-Z_-2Tp8WpmtbAAY6R-m87XdnjLtrXKXbO-0aBJnALmFgXjERQh5oMAhJDYHzVkP4IErWchAO9W8I-tMNYOI-dyqDt5BvqqzHUr3O3Z_3Gr3io9TftFtFlcQMVnYium65gW61eYLV3o="
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
-          "route": "보석사-도구통바위-진악산 정상-진악광장",
-          "topic": "조망·볼거리",
-          "text": "보석사의 천연기념물 은행나무는 지자체 안내와 산행 후기에서 반복적으로 소개된다. 2026년 현장 후기는 수령 1,100년 이상, 밑동 둘레 10m 이상인 나무로 기록했다.",
-          "sentiment": "good",
-          "as_of": "2026-09",
+          "route": "개삼터공원-정상 코스",
+          "topic": "위험구간",
+          "text": "정상에서 개삼터 방향으로 내려가는 비조봉 능선은 경사가 가파르고 바윗길이 나오며, 물굴봉~정상 능선 좌우도 가파른 산비탈과 바위절벽이어서 주의해야 한다.",
+          "sentiment": "caution",
+          "as_of": "2022-01",
           "sources": [
-            "https://busormorme.tistory.com/676",
-            "https://geumsan.go.kr/tour/html/sub02/020603.html"
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtaZMDq24y2o3OjG_eJqXziXCFNYVHMtGs28u7nXGumRuxlbDDBSiumZVJAUNsB-1M_iiWRZh7ltSE0ZwGi4t6UGsC4pyWfdpUbDIU-PSaSZwvgIPYZmJKxjDjLB5PSQpf8AGQpm5jOs9a5WFm36K8NZam1DDytAM5BMyFRqrFyrHwULcwPPsOSZM5"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상과 주능선의 탁 트인 조망은 두 산행 기사에서 공통으로 좋은 점으로 꼽힌다. 정상에서는 금산읍과 개삼저수지를 내려다보고, 멀리 서대산·덕유산·대둔산 등의 산줄기를 조망한 기록이 있다.",
+          "sentiment": "good",
+          "as_of": "2022-01",
+          "sources": [
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFreHZ2DEH3kjwuCWifsBwgklindF9S91X3BqZSK4FnofeSjnBScoKLNaQTef0iRfKobL1wq1rK6dGFIFvStpUVpBd-0As5KFNsi3lZS3-OFFLhSOiD64-OwVKccGLxvMUzXXDJS52ePF8-JZbHT4v7CQS9GP7JOCrBsfNdpMSxjB10dQOryGOdm0o=",
+            "https://www.yeongnam.com/web/view.php?key=20160819.010380821460001"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "수리넘어재-정상 코스",
+          "topic": "난이도",
+          "text": "2016년 현장 산행 기사에서는 초반의 완만한 능선과 달리 정상 가까이에서 계단과 로프 구간이 많아지고, 숨을 고르며 올라야 하는 가파른 길이 나온다고 기록했다.",
+          "sentiment": "neutral",
+          "as_of": "2016-08",
+          "sources": [
+            "https://www.yeongnam.com/web/view.php?key=20160819.010380821460001",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAho3hrYDNhLtpG1nKfcNghYk3Gh3690IC1xxN04Y51RCR1iCwOp0ouVh08CNl4wjwwY0NF25MjOMayfg_aeHyToZtaeWkMosrgD_Vvrhf4tQsn0LW5ZkANVf-hDPndRGFKk5PtzbAO3Ss19UtPRO8igWz3UuM1u4="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12279,33 +13082,108 @@
           "scope": "route",
           "route": "개삼터공원-정상 코스",
           "topic": "주차·교통",
-          "text": "금산군 문화관광 안내에 따르면 개삼터주차장의 주차요금은 무료다.",
+          "text": "2022년 산행 기사는 개삼터 테마공원 주차비를 무료로 안내한다. 차량 목적지는 금산군 남이면 개삼로 101이다.",
+          "sentiment": "neutral",
+          "as_of": "2022-01",
+          "sources": [
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFenSJfOylNgNlGJ7TZfe_DFy8WAx8L5h3B5tVwWtCXd0KhoCuc4yLGuL5S-vsKLEHw0ytAjzwLSszILd2-S7aejgUjm-B7mmt90F--yTpmryA3lRuGjQPSawGL2-5Kv1XETNx3IwmRYg7h_0KDSN6KzmxeNXJcC1XGsSJFmZqyg72eye0qh558F7Fx"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "편의시설",
+          "text": "충남관광의 진악산 기본정보에는 화장실이 있는 것으로 안내돼 있다.",
           "sentiment": "neutral",
           "as_of": null,
           "sources": [
-            "https://geumsan.go.kr/tour/html/sub02/020603.html"
+            "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=308",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4rW7ezFJaZtQ7p22B_3jtJTTa-AO5KBK3aYclAunzb1kHgUpxEUnh4ES9qAvED3ANGVqYZqgDpGtFB0ZQprgI4vpnd14skMuN_u-GJQK9G2G-jj3LqsBJXz56VdTax1xBKZQOqsktqKm_jd-IwCU1uJ3pHKlYZAPIaahVMOPwFDA="
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "조망·볼거리",
+          "text": "정상에서 광장 방향으로 약 3분 내려간 갈림길에서 오른쪽 덱 계단으로 170m 내려가면 깎아지른 암벽 중간에 폭 약 3m·길이 약 4m 규모의 자연 석굴인 관음굴이 있다.",
+          "sentiment": "good",
+          "as_of": "2022-01",
+          "sources": [
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9U2MXhXAE5r-L_BzsxEO0I-AiDhuyyjVUSMbFU0_pyl-aHP51jWYtvXFMdW0xa--hjLOWUb0_d0uUQyaspNcVXv-5agepWleZ8TgqZfbkQOt-rmiNzQKcYfOVrX7JUJ5xbDTrYw42qKB62xeBNH43CD_UKDFW03KODzwbY6fsR-S-Wn9Qvbc14Gcf"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "개삼터공원-정상 코스",
-          "topic": "편의시설",
-          "text": "개삼터에는 등나무 아래에 고정식 탁자와 의자 두 세트가 마련돼 있다.",
+          "topic": "주차·교통",
+          "text": "개삼터 테마공원 주차장은 무료다. 금산터미널에서 성곡정류장 방면 버스는 운행 횟수가 제한적이고 하산 시 정류장 도착 시각이 일정하지 않아 승용차 이용이 수월하다.",
           "sentiment": "neutral",
-          "as_of": null,
+          "as_of": "2022-01",
           "sources": [
-            "https://geumsan.go.kr/tour/html/sub02/020603.html"
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFenSJfOylNgNlGJ7TZfe_DFy8WAx8L5h3B5tVwWtCXd0KhoCuc4yLGuL5S-vsKLEHw0ytAjzwLSszILd2-S7aejgUjm-B7mmt90F--yTpmryA3lRuGjQPSawGL2-5Kv1XETNx3IwmRYg7h_0KDSN6KzmxeNXJcC1XGsSJFmZqyg72eye0qh558F7Fx"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "수리넘어재-정상 코스",
+          "topic": "난이도",
+          "text": "산중턱 고개(수리넘어재)의 진악산광장에서 출발하면 정상까지 약 2km(약 1시간 20분)로 최단 코스이며, 초반만 오르면 능선 위주로 이어져 초보자도 비교적 수월하다.",
+          "sentiment": "good",
+          "as_of": "2024-04",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF4tFYFne3RanceC_w0V2bYU1wiuj722a-XN8ls9zxX7VJ2n7tWWD6K_a9m91IYk80Tkl6lOfb9CZhXlZtJSK6krsY380aFlXdSMz_rWEB9_dO4TDxQhk95S-nPnnkH8rpZ4fmkoMSEaYtPPtrDes6Dx0hij30BLwl47CGaGaxKRJrl_yeD07MU7Oyftshty-pfwiP9LPMMwLJQEI4c-s0TtcUC47tc_oyoOHB_QoQoofR0NLXjQMIKZKeaoaYCPAQHMLSfsGXVdd7OP9WHsruBQ==",
+            "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0002079854&menuNo=500190&layerType=all&edate=2025-05-08&sdate=2024-05-08&pageIndex=1",
+            "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2200&key=20220106.22012001255"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 1,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "수리넘어재-정상 코스",
+          "topic": "편의시설",
+          "text": "진악산광장에는 넓은 주차장과 화장실이 갖춰져 있으며, 광장 내 카페(휴게소) 시설은 2024년 4월 방문 기준 운영하지 않았다.",
+          "sentiment": "neutral",
+          "as_of": "2024-04",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSL4HWxQDYS_axBUqhyZtkmD8tUClgTUUZzGoKt-lwQ_zVyclfei3mP8msn2irpDIAyhjUW9mPF4UCzGnjNtOHaH5Xcgb9l5XyOPucNFkmS-bfHfUv6cKL9-mq_R_Ev-sK5rC4msMsixa9d4R2kVnLYgRKu1GHul-5IOS4xd0OCjFt8Aoe0XCuLxKubcnH-csO4-ys1wWpUO6sjYSt-5xTZYVwnGzWqEHMmL2dZmnORV1_1FUrhOcPu_J6CMPG9PQ0Klj7VRUO2QqQDFd0_JsW",
+            "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0002079854&menuNo=500190&layerType=all&edate=2025-05-08&sdate=2024-05-08&pageIndex=1"
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12313,16 +13191,35 @@
           "scope": "route",
           "route": "개삼터공원-정상 코스",
           "topic": "난이도",
-          "text": "2026년 11월 후기의 개삼터 출발 경로는 도구통바위까지 오르막 돌계단을 거치고, 물굴봉을 지난 뒤에도 내려갔다 다시 올라 진악산 정상에 도착하는 구성이다.",
-          "sentiment": "neutral",
-          "as_of": "2026-11",
+          "text": "금산군이 2024년 5월 개삼저수지~마당바위~물굴봉 구간 약 1.5km 등산로를 정비하면서 진악산 회귀코스가 기존 1개에서 3개로 늘었다.",
+          "sentiment": "good",
+          "as_of": "2024-05",
           "sources": [
-            "https://ckc12190.tistory.com/673"
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAPCehZnkMpIgut5UKMBYabcjl4gNL8DWz1aChIOTnj0ILddiwAz3DsL31abvGf---TSd4iyHaP1O3nSTsY8x5ISzvZ66_1QHDMYL4ZEbZMNUlXj3-PccuC73jic8ICxGSZ_rbd5DTBnw0wvypW0WK1Qsaupw=",
+            "https://www.localtoday.co.kr/news/articleView.html?idxno=302650"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 1,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "보석사-도구통바위-진악산 정상-진악광장",
+          "topic": "계절·시기",
+          "text": "들머리인 보석사 앞 천연기념물 제365호 은행나무는 10월 하순~11월 중순에 노란 은행잎이 절정이며, 9월 말~10월 초에는 꽃무릇이 핀다.",
+          "sentiment": "good",
+          "as_of": "2025-10",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy4XtnZ9WDIRvIw9FUwLJ9v8MbOiQaSqk36StffOnBdN13NEm9X1N1yJBnMDtb2mLMp9BaLxIs_IN_pqL45ozRrrwTzjmVSW6F_x0DcMEOEePKxW8gDa4CuA0usOwHrwMWDqBpnxeVXQoY75WiMyYNVtXgWI_rdlW7W5qs-PGhAAMYueukbodM5D4U1ovBWOiZXe4QydCM5nTsBkUWvASYXU9NNgwyn_4H9dwRUuq9jP5h5X2YWOtu5AbHL1nxZQL2rrbN7PLZRO4G55fgx7KAyQ==",
+            "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003252990&menuNo=500168&pageIndex="
+          ],
+          "verify": {
+            "level": "single",
+            "confirmed": 1,
+            "checked_by": 2,
             "found_by": 1
           }
         }
@@ -12331,60 +13228,84 @@
     {
       "id": "jirisan",
       "name": "지리산",
-      "collected_at": "2026-11-27",
-      "checked_by": 1,
-      "verified": 0,
+      "collected_at": "2026-12-18",
+      "checked_by": 2,
+      "verified": 13,
       "notes": [
         {
-          "scope": "route",
-          "route": "화엄사-노고단-천왕봉-대원사 화대종주",
+          "scope": "mountain",
+          "route": null,
           "topic": "통제·예약",
-          "text": "2026년 11월 15일~12월 15일 산불예방 통제구간에 노고단고개~장터목 주능선이 포함돼 있어 이 기간에는 해당 구간을 연결하는 화대종주를 할 수 없다.",
+          "text": "노고단고개~노고단 정상(0.5km) 탐방예약제는 2027년 1월 1일부터 주말·공휴일(1일 정원 1,870명)에만 운영되고 평일에는 예약 없이 이용할 수 있다. 탐방 시간은 5~17시이며 입장 마감은 16시다.",
           "sentiment": "caution",
           "as_of": "2026-11",
           "sources": [
-            "https://hiking.kworks.co.kr/file/2026%EB%85%84%20%EC%82%B0%EB%B6%88%EC%A1%B0%EC%8B%AC%EA%B8%B0%EA%B0%84%20%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90%20%ED%83%90%EB%B0%A9%EB%A1%9C%20%ED%86%B5%EC%A0%9C%20%ED%98%84%ED%99%A9.pdf",
-            "https://m.everytrail.co.kr/hiking/jirisan/weather"
+            "https://reservation.knps.or.kr/community/board/notice/boardDetail.do?seq=29237",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgHEkZ8tKB-pcofc5XDN_a9ERrgWlcmvdQf5KTPwj-90ButnnCP26tsdndIEiZFzrb587WyytQYHB3mitA9ydoDu0DpPwpPn0ZuBxy_UHquI2Xo5jOnqfCsNGht6_AjQz_qDVnmkRTQMY6_C9vfuk=",
+            "https://res.knps.or.kr/contents/T/serviceGuide.do?parkId=B01&prdDvCd=T&vrteId=TB013XXX01",
+            "https://www.gnnews.co.kr/news/articleView.html?idxno=650436"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "지리산 대피소에서 숙박하려면 인터넷으로 사전 예약해야 한다고 공단 탐방 안내에 명시돼 있다.",
+          "sentiment": "caution",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V011",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv97c1k88cF5sQs2_g5TPM_eqg2CcjGweAoixspEKh1f1IZ4xgMqheH60_DKpnOWu_GkjSvWFyvdz39XcOp_LOEYvmHLaaiQoT3CKb",
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V013"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "통제·예약",
+          "text": "노고단 탐방예약 확인용 QR코드는 타인 양도나 화면 캡처·출력본으로 사용할 수 없으며, 기상특보 발표 시 출입이 통제될 수 있다.",
+          "sentiment": "caution",
+          "as_of": "2026-11",
+          "sources": [
+            "https://reservation.knps.or.kr/community/board/notice/boardDetail.do?seq=29237",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ9MkicfVLcRrsj-J8Jb8ta4VdFLd8WJDQ-ZIr2KnBA8H7c9af3DL9GQvlJPyn9XvygFPgbvyTkmbQEp8RAdb8HhZEgVCbWFVl5qTcfyKxw-JBhFRVwCDk1S8CNMi1Bhbh7BbNy8L1wnR6vhEYfppoTuyl92cG8bVv3z07ju7SHYvysdc=",
+            "https://www.gnnews.co.kr/news/articleView.html?idxno=650436"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "성삼재-노고단-천왕봉 종주(화대종주)",
-          "topic": "통제·예약",
-          "text": "노고단고개~노고단 정상 0.5km 구간의 탐방예약제는 2027년 1월 1일부터 주말·공휴일에만 운영하도록 변경 공고됐다. 평일은 입산시간지정제에 따른다.",
+          "topic": "주차·교통",
+          "text": "성삼재 방향 구례군 군도 12호선(천은사 입구~성삼재~달궁삼거리 14km)은 동절기 상습결빙으로 모든 차량의 통행이 전면 통제될 수 있다(2026년 1월 23일~3월 31일 통제).",
           "sentiment": "caution",
-          "as_of": "2026-11",
+          "as_of": "2026-01",
           "sources": [
-            "https://res.knps.or.kr/community/board/notice/boardDetail.do?seq=29237",
-            "https://reservation.knps.or.kr/community/board/notice/boardDetail.do?seq=29237"
+            "https://reservation.knps.or.kr/community/board/notice/boardDetail.do?seq=28996",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1RKq-nmgIf-d8wBI_xCKi3f7b-Ln5nNlrlcZkDgZo0Yb4bt3HR_zNwAQITM8rQ2VfnkoLdmyR50nF3gwlIao32U4L9DwPUz2fm6sEjFJREqcBCCR3JORBbVrEjFtzjrTGJOTJ73EJ02v4VeSXbtkitb9ZuOLNv44Uf3c=",
+            "https://res.knps.or.kr/community/board/notice/boardDetail.do?seq=28996"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "중산리-천왕봉 코스",
-          "topic": "난이도",
-          "text": "중산리~칼바위~로타리대피소~천왕봉은 최단 접근 코스지만 공단 안내 난이도는 ‘상’이다. 왕복 10.8km·8시간으로 안내하며, 초반부터 암석과 비탈진 경사가 많다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V011"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12392,33 +13313,17 @@
           "scope": "route",
           "route": "중산리-천왕봉 코스",
           "topic": "위험구간",
-          "text": "천왕샘을 지난 뒤 천왕봉으로 오르는 마지막 약 100m는 급경사에 암석 돌계단이 많아 주의가 필요한 구간으로 공식 안내돼 있다.",
+          "text": "천왕샘을 지난 뒤 천왕봉에 오르는 마지막 약 100m는 급경사와 암석 돌계단이 집중돼 있어 주의가 필요하다.",
           "sentiment": "caution",
           "as_of": null,
           "sources": [
-            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V011"
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V011",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDbS5S3IB6SDNja7g40GZjUuRZTqwoI3nfKMs0L4WlbactGYP6YfZxLRJrreYScIo51gHg69CgqNNN-SxdASTCT4VyLq2Emjo5wOkzDsMlAgX693o5-g6a8YDU4EaoQ2RSQ7IRomu7krDisTk1XCb7CZHGxPrqPEpvpQ4ViVhT6VV6C9cXWNkllREC1lII3J6UYpIWJw=="
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
-            "found_by": 1
-          }
-        },
-        {
-          "scope": "route",
-          "route": "백무동-천왕봉 코스",
-          "topic": "난이도",
-          "text": "백무동탐방지원센터~소지봉 약 3km는 돌계단이 이어지는 구간으로 약 2시간이 소요된다. 공단은 초반 경사가 있고 하산할 때 무릎에 무리가 많이 가는 코스로 설명한다.",
-          "sentiment": "caution",
-          "as_of": null,
-          "sources": [
-            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V013"
-          ],
-          "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12426,16 +13331,17 @@
           "scope": "route",
           "route": "백무동-천왕봉 코스",
           "topic": "편의시설",
-          "text": "백무동에서 약 2.6km 오른 지점의 참샘은 수질 기준 초과로 음용할 수 없다고 공단이 안내한다.",
+          "text": "백무동에서 약 2.6km 지점의 참샘은 공단 안내상 수질 기준 초과로 음용할 수 없다. 백무동~장터목 사이에서 식수 보충을 기대하기 어려워 출발 전에 충분히 준비해야 한다.",
           "sentiment": "caution",
           "as_of": null,
           "sources": [
-            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V013"
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V013",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGwTVTOVbm2YbMho8yQiTmRNEWTBS1GWeqtUWUbUfTaJGg5chEhpXhXezSfwHJ7NsBRUjEiPZQ5M54DMcdpg-F2Af3gUp99DOKkl_4dzWXvzilGhb8FdJ4ipa93iLGgkNb20_5zO6cK5ex5wTrQAVsSPABz3cCCPo="
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
@@ -12443,34 +13349,146 @@
           "scope": "route",
           "route": "백무동-천왕봉 코스",
           "topic": "조망·볼거리",
-          "text": "장터목~천왕봉 사이 제석봉 주변은 고사목과 능선 경관이 어우러지는 지점으로 반복 소개된다. 현장 후기에서도 이 구간 중 제석봉 근처의 경치가 가장 좋았다고 평가했다.",
+          "text": "장터목에서 천왕봉으로 오르는 길의 제석봉은 고사목과 능선 경관이 어우러지는 지점으로, 공단의 백무동·중산리 탐방 안내에서 반복해서 좋은 경관으로 소개한다.",
           "sentiment": "good",
-          "as_of": "2025-07",
+          "as_of": null,
           "sources": [
-            "https://naturis.tistory.com/3461",
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V010",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_zeUKJnN5nbdhamS0P_Z_VmS1DMxiIHTHTb-O6YZcCXkZsUhwRaoHV3d5iFmcf4ZASicRkc438fRt7XteJveEWxaA7Z6KeyAhoXeUTVYmsqRsPQsDW1JTf5erhR6Zys2IoB5CKI2JNBv0nxOvNI1WyDkiuaeBQ4n1j369JkZEWtlGGbTdDNDKqapC0aQnmVS_HAs_R0EpISedFGQzNQRuyiLBTB0=",
             "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V013"
           ],
           "verify": {
-            "level": "single",
-            "confirmed": 1,
-            "checked_by": 1,
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
             "found_by": 1
           }
         },
         {
           "scope": "route",
           "route": "중산리-천왕봉 코스",
-          "topic": "주차·교통",
-          "text": "2025년 7월 게시된 후기에서는 평일 오전 8시 50분 무렵 중산리주차장에 빈자리가 많았다고 기록했다.",
+          "topic": "편의시설",
+          "text": "법계사 아래 로타리대피소는 예약 가능 정원 18명(대기 2명), 이용료 주중 20,000원·주말 및 집중수요기간(7~8월, 10월~11월 15일) 30,000원이며 생수·햇반·아이젠·헤드랜턴 등을 판매한다.",
           "sentiment": "neutral",
-          "as_of": "2025-07",
+          "as_of": null,
           "sources": [
-            "https://naturis.tistory.com/3461"
+            "https://reservation.knps.or.kr/contents/S/serviceGuide.do?deptId=B011004&parkId=B01",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCJPMBVR4C2wc21_fln0CV9FIUy5MYrFw5ZzOWlnTrtSZiFe0LL_cfwVC48SP-R01dLX3R9FkFVWRFDo5HOtYNnJ9_WAUrOcI9Slo1C1zMh1Z5RBuCwSZjnqwtSXKMc2DC3HgT7Xq2QO3b2FYd4I1BQc9tJYOX9T3tLDgYaTorcnE=",
+            "https://res.knps.or.kr/contents/S/serviceGuide.do?parkId=B01&deptId=B011004"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "중산리-천왕봉 코스",
+          "topic": "난이도",
+          "text": "천왕봉 최단 접근 코스로 소개되지만, 중산리주차장~로타리대피소 3.4km부터 공단 난이도가 상이다. 암석과 비탈진 경사가 많아 짧은 거리만으로 수월한 코스로 판단하기 어렵다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V011",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxtPGsOhBFK95_WMROAc4OcG2isocTTX8UgARngWFNG9-ZRTt_txpbEjkMuCBXOBSGP2qlCMbyGfPgDiMqRZJGmGbwh68_guThlIik860X4pXel_NE"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "백무동-천왕봉 코스",
+          "topic": "난이도",
+          "text": "백무동에서 소지봉까지 약 3km는 초반부터 경사가 있는 돌계단 구간이다. 특히 참샘을 지난 뒤 경사가 더 급해져 소지봉까지 약 30분을 힘들게 올라가는 구간으로 안내된다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V013",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAkDLh8pTXU-b9nk9z20lyM9GRa-Nk0hsRZqBtpzS4GwsqO8wcSSxFRHZlrl6SPiWJea_SNEVC29mi5LZMipXydZEnlSHbSd7wDHJZmHVRG8c45CIYFtP54Xh5cm1211KuAFGFcoM-f_qOanhYfaYH3lUs3MFWPjs="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "화엄사-노고단-천왕봉-대원사 화대종주",
+          "topic": "난이도",
+          "text": "화엄사에서 오르는 초반부는 중재부터 경사진 돌밭길로 바뀌며, 무넹기 약 1km 전부터 급경사가 이어진다. 코재에 이르러 경사가 가장 심해지는 구간으로 공단이 안내한다.",
+          "sentiment": "neutral",
+          "as_of": null,
+          "sources": [
+            "https://www.knps.or.kr/front/portal/visit/visitCourseGuide.do?parkId=120100&vcursId=120100V006",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJcTogNXjrbZcVsYgJxC34TXer-KKRWnyY1hK8WOVe6FqjQtJgTHtDRNsLqXc9a1YJLjClvzRE4nySISlQGm6ggC8VoZ2zo9PlUY1bV320p8GqifpJNmSdoyGHlvGMbOoRhyqhU-9l2gpSlfk="
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "성삼재-노고단-천왕봉 종주(화대종주)",
+          "topic": "난이도",
+          "text": "2022년 6월 성삼재 출발 종주 후기에서는 후반 장터목~천왕봉 1.7km에서 체력이 고갈돼 한 걸음씩 겨우 올랐다고 기록했다. 긴 능선 산행 뒤에 이 마지막 오르막이 남는다는 점이 체감 부담으로 드러난다.",
+          "sentiment": "neutral",
+          "as_of": "2022-06",
+          "sources": [
+            "https://kimsunho.com/2022-jirisan-seongjoong-hike",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDFk2FABx2-W_U81sQw8n_dPw5prRE6oho_l3FxT5zC2TFR0CK5KJuYWsS9MvdU-YUZmtXscpwhZ8hyYMF38cINJ_TCZdVhtZjcwASf8g81otnSa37fq4CJb8kVOr54G6SO8ZbDk7x"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "mountain",
+          "route": null,
+          "topic": "혼잡",
+          "text": "2026년 10월 4일 연휴 산행 기사에는 천왕봉 정상석 인증 대기줄이 정상 아래 계단까지 이어졌다고 기록돼 있다.",
+          "sentiment": "neutral",
+          "as_of": "2026-10",
+          "sources": [
+            "https://www.mediagn.co.kr/news/articleView.html?idxno=30082",
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0o_mMVuSg6SEy45T6sChzk9AuK1wyEsHefYdWltiPkTpRLLu_ZMr4GipMnpfVF30g9qUhvkxZHsyvHL5f7NCcnpHcQ_FWn6Fwwk6Aj_3wTFsROCiLjiVi69Bkr25RmUiREbNXReyrZevaU70IkUF9"
+          ],
+          "verify": {
+            "level": "verified",
+            "confirmed": 2,
+            "checked_by": 2,
+            "found_by": 1
+          }
+        },
+        {
+          "scope": "route",
+          "route": "중산리-천왕봉 코스",
+          "topic": "위험구간",
+          "text": "칼바위 갈림길~로타리대피소 약 2km와 법계사 이후가 급경사이며, 천왕봉 직전·직하 구간에는 가파른 철계단과 계단길이 이어져 하산 시에도 무릎 부담이 크다.",
+          "sentiment": "caution",
+          "as_of": "2023-05",
+          "sources": [
+            "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhbNu4fBqyskd_6EY7EX_mbk8IpvkxP95Xxq9tSgT4nOq-Ey7MIt19rv54zuzCTUVvUKTXYVaYPJgbS_vdVXVx5vcWOfL1OR6Ae8Gw19y7Xr8FPxe7m7Z1cRdI",
+            "https://fgkorea.tistory.com/entry/%EB%82%B4%EB%A5%99-%EC%B5%9C%EA%B3%A0%EB%B4%89-%EC%A7%80%EB%A6%AC%EC%82%B0-%EC%B2%9C%EC%99%95%EB%B4%89-%EB%8C%80%EC%A4%91%EA%B5%90%ED%86%B5%EC%9C%BC%EB%A1%9C-%EB%8B%A4%EB%85%80%EC%98%A4%EA%B8%B0%EB%B0%B1%EB%AC%B4%EB%8F%99-%EB%93%B1%EC%82%B0-%EC%A4%91%EC%82%B0%EB%A6%AC-%ED%95%98%EC%82%B0",
+            "https://www.omate.kr/news/articleView.html?idxno=24803"
           ],
           "verify": {
             "level": "single",
             "confirmed": 1,
-            "checked_by": 1,
+            "checked_by": 2,
             "found_by": 1
           }
         }
